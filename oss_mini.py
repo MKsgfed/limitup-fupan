@@ -1,1 +1,143 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi57qv5qCH5YeG5bqTIE9TUyDmnIDlsI/lrqLmiLfnq6/vvIhWMSDnrb7lkI3vvInvvIzlhbzlrrkgYWxpeXVuX2hhbmRsZXIucHkg55So5Yiw55qEIG9zczIg5o6l5Y+j44CCCgrku4Xkvp3otZYgUHl0aG9uIOagh+WHhuW6k++8jOmBv+WFjSBGQyDlhoXnva7ov5DooYzml7bmnKrlronoo4UgcmVxdWlyZW1lbnRzLnR4dCDlr7zoh7QgNTAy44CCCuaUr+aMgSBBSy9TSyDkuI4gU1RTIOS4tOaXtuWHreivge+8iHgtb3NzLXNlY3VyaXR5LXRva2Vu77yJ77yM5pSv5oyB5YaF572RIEVuZHBvaW5044CCCiIiIgppbXBvcnQgYmFzZTY0CmltcG9ydCBlbWFpbC51dGlscwppbXBvcnQgaGFzaGxpYgppbXBvcnQgaG1hYwppbXBvcnQgdXJsbGliLnBhcnNlCmltcG9ydCB1cmxsaWIucmVxdWVzdAppbXBvcnQgeG1sLmV0cmVlLkVsZW1lbnRUcmVlIGFzIEVUCgoKY2xhc3MgX0NyZWRlbnRpYWxzOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGFrLCBzaywgdG9rZW49Tm9uZSk6CiAgICAgICAgc2VsZi5hayA9IGFrCiAgICAgICAgc2VsZi5zayA9IHNrCiAgICAgICAgc2VsZi50b2tlbiA9IHRva2VuCgoKZGVmIEF1dGgoYWssIHNrKToKICAgIHJldHVybiBfQ3JlZGVudGlhbHMoYWssIHNrLCBOb25lKQoKCmRlZiBTdHNBdXRoKGFrLCBzaywgdG9rZW4pOgogICAgcmV0dXJuIF9DcmVkZW50aWFscyhhaywgc2ssIHRva2VuKQoKCmNsYXNzIF9PYmplY3RSZXN1bHQ6CiAgICBkZWYgX19pbml0X18oc2VsZiwgZGF0YSk6CiAgICAgICAgc2VsZi5fZGF0YSA9IGRhdGEKCiAgICBkZWYgcmVhZChzZWxmKToKICAgICAgICByZXR1cm4gc2VsZi5fZGF0YQoKCmNsYXNzIF9PYmo6CiAgICBkZWYgX19pbml0X18oc2VsZiwga2V5KToKICAgICAgICBzZWxmLmtleSA9IGtleQoKCl9TVUJSRVNPVVJDRVMgPSBmcm96ZW5zZXQoWwogICAgJ2FjbCcsICd1cGxvYWRzJywgJ2xvY2F0aW9uJywgJ2NvcnMnLCAnbG9nZ2luZycsICd3ZWJzaXRlJywgJ3JlZmVyZXInLAogICAgJ2xpZmVjeWNsZScsICdkZWxldGUnLCAnYXBwZW5kJywgJ3Bvc2l0aW9uJywgJ3NlY3VyaXR5LXRva2VuJywgJ3FvcycsCiAgICAnc3RhdCcsICdidWNrZXRJbmZvJywgJ29iamVjdEluZm8nLCAnb2JqZWN0TWV0YScsICdyZXN0b3JlJywgJ2NvbXAnLAogICAgJ3N0YXR1cycsICdzeW1saW5rJywgJ2NhbGxiYWNrJywgJ2NhbGxiYWNrLXZhcicsICd0YWdnaW5nJywgJ2VuY3J5cHRpb24nLAogICAgJ3ZlcnNpb25zJywgJ3ZlcnNpb25pbmcnLCAndmVyc2lvbklkJywgJ3BvbGljeScsICdyZXF1ZXN0UGF5bWVudCcsCiAgICAneC1vc3MtcHJvY2VzcycsICdyZXNwb25zZS1jb250ZW50LXR5cGUnLCAncmVzcG9uc2UtY29udGVudC1sYW5ndWFnZScsCiAgICAncmVzcG9uc2UtY2FjaGUtY29udHJvbCcsICdyZXNwb25zZS1leHBpcmVzJywgJ3Jlc3BvbnNlLWNvbnRlbnQtZGlzcG9zaXRpb24nLAogICAgJ3Jlc3BvbnNlLWNvbnRlbnQtZW5jb2RpbmcnLCAndXBsb2FkSWQnLCAncGFydE51bWJlcicsICdncm91cCcsICdsaW5rJywKICAgICdsaXZlJywgJ3ZvZCcsICdzdGFydFRpbWUnLCAnZW5kVGltZScsICdzdHlsZScsICdzdHlsZU5hbWUnLAogICAgJ2NvbnRpbnVhdGlvbi10b2tlbicsICdpbnZlbnRvcnknLCAnaW52ZW50b3J5SWQnLCAnd29ybScsICd3b3JtSWQnLAogICAgJ3JlcGxpY2F0aW9uJywgJ2NuYW1lJywgJ21ldGFRdWVyeScsICdyZXNvdXJjZUdyb3VwJywKXSkKCgpjbGFzcyBCdWNrZXQ6CiAgICBkZWYgX19pbml0X18oc2VsZiwgYXV0aCwgZW5kcG9pbnQsIGJ1Y2tldF9uYW1lLCBzZWN1cmU9RmFsc2UpOgogICAgICAgIHNlbGYuY3JlZCA9IGF1dGgKICAgICAgICBzZWxmLmJ1Y2tldCA9IGJ1Y2tldF9uYW1lCiAgICAgICAgZXAgPSBlbmRwb2ludC5zdHJpcCgpLnJzdHJpcCgnLycpCiAgICAgICAgaWYgJzovLycgaW4gZXA6CiAgICAgICAgICAgIHNlY3VyZSA9IGVwLnN0YXJ0c3dpdGgoJ2h0dHBzOi8vJykKICAgICAgICAgICAgZXAgPSBlcC5zcGxpdCgnOi8vJywgMSlbMV0KICAgICAgICBzZWxmLmhvc3QgPSAnJXMuJXMnICUgKGJ1Y2tldF9uYW1lLCBlcCkKICAgICAgICBzZWxmLnNjaGVtZSA9ICdodHRwcycgaWYgc2VjdXJlIGVsc2UgJ2h0dHAnCgogICAgZGVmIF9zaWduKHNlbGYsIG1ldGhvZCwga2V5LCBoZWFkZXJzLCBwYXJhbXM9Tm9uZSk6CiAgICAgICAgaCA9IHtrLmxvd2VyKCk6IHN0cih2KSBmb3IgaywgdiBpbiAoaGVhZGVycyBvciB7fSkuaXRlbXMoKX0KICAgICAgICBpZiBzZWxmLmNyZWQudG9rZW46CiAgICAgICAgICAgIGhbJ3gtb3NzLXNlY3VyaXR5LXRva2VuJ10gPSBzZWxmLmNyZWQudG9rZW4KICAgICAgICBkYXRlID0gaC5nZXQoJ3gtb3NzLWRhdGUnKSBvciBoLmdldCgnZGF0ZScpIG9yIGVtYWlsLnV0aWxzLmZvcm1hdGRhdGUodXNlZ210PVRydWUpCiAgICAgICAgaFsnZGF0ZSddID0gZGF0ZQogICAgICAgIGNhbm9uX2hlYWRlcnMgPSAnJy5qb2luKCclczolc1xuJyAlIChrLCBoW2tdKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvciBrIGluIHNvcnRlZChoKSBpZiBrLnN0YXJ0c3dpdGgoJ3gtb3NzLScpKQogICAgICAgIHJlc291cmNlID0gJy8lcy8lcycgJSAoc2VsZi5idWNrZXQsIGtleSkKICAgICAgICBpZiBwYXJhbXM6CiAgICAgICAgICAgIHN1YiA9IHNvcnRlZCgoaywgdikgZm9yIGssIHYgaW4gcGFyYW1zLml0ZW1zKCkKICAgICAgICAgICAgICAgICAgICAgICAgIGlmIHYgaXMgbm90IE5vbmUgYW5kIGsgaW4gX1NVQlJFU09VUkNFUykKICAgICAgICAgICAgaWYgc3ViOgogICAgICAgICAgICAgICAgcmVzb3VyY2UgKz0gJz8nICsgJyYnLmpvaW4oayArICgnPScgKyBzdHIodikgaWYgdiBlbHNlICcnKSBmb3IgaywgdiBpbiBzdWIpCiAgICAgICAgc3RyaW5nX3RvX3NpZ24gPSAnXG4nLmpvaW4oWwogICAgICAgICAgICBtZXRob2QsIGguZ2V0KCdjb250ZW50LW1kNScsICcnKSwgaC5nZXQoJ2NvbnRlbnQtdHlwZScsICcnKSwKICAgICAgICAgICAgZGF0ZSwgY2Fub25faGVhZGVycyArIHJlc291cmNlXSkKICAgICAgICBzaWcgPSBiYXNlNjQuYjY0ZW5jb2RlKGhtYWMubmV3KHNlbGYuY3JlZC5zay5lbmNvZGUoJ3V0Zi04JyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmdfdG9fc2lnbi5lbmNvZGUoJ3V0Zi04JyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBoYXNobGliLnNoYTEpLmRpZ2VzdCgpKS5kZWNvZGUoJ2FzY2lpJykKICAgICAgICBoWydhdXRob3JpemF0aW9uJ10gPSAnT1NTICVzOiVzJyAlIChzZWxmLmNyZWQuYWssIHNpZykKICAgICAgICByZXR1cm4gaAoKICAgIGRlZiBfcmVxdWVzdChzZWxmLCBtZXRob2QsIGtleSwgZGF0YT1Ob25lLCBoZWFkZXJzPU5vbmUsIHBhcmFtcz1Ob25lLCB0aW1lb3V0PTI1KToKICAgICAgICBwYXRoID0gJy8nICsgdXJsbGliLnBhcnNlLnF1b3RlKGtleSwgc2FmZT0nLy1fLn4nKQogICAgICAgIHVybCA9ICclczovLyVzJXMnICUgKHNlbGYuc2NoZW1lLCBzZWxmLmhvc3QsIHBhdGgpCiAgICAgICAgaWYgcGFyYW1zOgogICAgICAgICAgICB1cmwgKz0gJz8nICsgdXJsbGliLnBhcnNlLnVybGVuY29kZShwYXJhbXMpCiAgICAgICAgaCA9IHNlbGYuX3NpZ24obWV0aG9kLCBrZXksIGhlYWRlcnMsIHBhcmFtcykKICAgICAgICBpZiBpc2luc3RhbmNlKGRhdGEsIHN0cik6CiAgICAgICAgICAgIGRhdGEgPSBkYXRhLmVuY29kZSgndXRmLTgnKQogICAgICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBkYXRhPWRhdGEsIGhlYWRlcnM9aCwgbWV0aG9kPW1ldGhvZCkKICAgICAgICByZXR1cm4gdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEsIHRpbWVvdXQ9dGltZW91dCkKCiAgICBkZWYgZ2V0X29iamVjdChzZWxmLCBrZXkpOgogICAgICAgIHIgPSBzZWxmLl9yZXF1ZXN0KCdHRVQnLCBrZXkpCiAgICAgICAgcmV0dXJuIF9PYmplY3RSZXN1bHQoci5yZWFkKCkpCgogICAgZGVmIGdldF9vYmplY3RfdG9fZmlsZShzZWxmLCBrZXksIGRzdCk6CiAgICAgICAgZGF0YSA9IHNlbGYuZ2V0X29iamVjdChrZXkpLnJlYWQoKQogICAgICAgIHdpdGggb3Blbihkc3QsICd3YicpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoZGF0YSkKCiAgICBkZWYgcHV0X29iamVjdChzZWxmLCBrZXksIGNvbnRlbnQsIGhlYWRlcnM9Tm9uZSk6CiAgICAgICAgaCA9IGRpY3QoaGVhZGVycyBvciB7fSkKICAgICAgICBoLnNldGRlZmF1bHQoJ0NvbnRlbnQtVHlwZScsICdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nKQogICAgICAgIHJldHVybiBzZWxmLl9yZXF1ZXN0KCdQVVQnLCBrZXksIGRhdGE9Y29udGVudCwgaGVhZGVycz1oKQoKICAgIGRlZiBwdXRfb2JqZWN0X2Zyb21fZmlsZShzZWxmLCBrZXksIHBhdGgpOgogICAgICAgIHJldHVybiBzZWxmLnB1dF9vYmplY3Qoa2V5LCBvcGVuKHBhdGgsICdyYicpLnJlYWQoKSkKCgpkZWYgT2JqZWN0SXRlcmF0b3IoYnVja2V0LCBwcmVmaXg9JycsIG1heF9rZXlzPTEwMDApOgogICAgIiIi5YW85a65IG9zczIuT2JqZWN0SXRlcmF0b3LvvIzmjIkgcHJlZml4IOWIl+S4vuWvueixoe+8jOi/lOWbnuW4piAua2V5IOeahOi/reS7o+WZqOOAgiIiIgogICAgbWFya2VyID0gJycKICAgIHdoaWxlIFRydWU6CiAgICAgICAgcGFyYW1zID0geydwcmVmaXgnOiBwcmVmaXgsICdtYXgta2V5cyc6IG1heF9rZXlzfQogICAgICAgIGlmIG1hcmtlcjoKICAgICAgICAgICAgcGFyYW1zWydtYXJrZXInXSA9IG1hcmtlcgogICAgICAgIHIgPSBidWNrZXQuX3JlcXVlc3QoJ0dFVCcsICcnLCBwYXJhbXM9cGFyYW1zKQogICAgICAgIHJvb3QgPSBFVC5mcm9tc3RyaW5nKHIucmVhZCgpKQogICAgICAgIG5zID0gJycKICAgICAgICBpZiByb290LnRhZy5zdGFydHN3aXRoKCd7Jyk6CiAgICAgICAgICAgIG5zID0gcm9vdC50YWcuc3BsaXQoJ30nKVswXSArICd9JwogICAgICAgIGl0ZW1zID0gcm9vdC5maW5kYWxsKG5zICsgJ0NvbnRlbnRzJykKICAgICAgICBmb3IgaXQgaW4gaXRlbXM6CiAgICAgICAgICAgIGsgPSBpdC5maW5kdGV4dChucyArICdLZXknKQogICAgICAgICAgICBpZiBrOgogICAgICAgICAgICAgICAgeWllbGQgX09iaihrKQogICAgICAgIGlmIHJvb3QuZmluZHRleHQobnMgKyAnSXNUcnVuY2F0ZWQnKSAhPSAndHJ1ZSc6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgbWFya2VyID0gcm9vdC5maW5kdGV4dChucyArICdOZXh0TWFya2VyJykgb3IgKGl0ZW1zWy0xXS5maW5kdGV4dChucyArICdLZXknKSBpZiBpdGVtcyBlbHNlICcnKQogICAgICAgIGlmIG5vdCBtYXJrZXI6CiAgICAgICAgICAgIGJyZWFrCg==
+# -*- coding: utf-8 -*-
+"""纯标准库 OSS 最小客户端（V1 签名），兼容 aliyun_handler.py 用到的 oss2 接口。
+
+仅依赖 Python 标准库，避免 FC 内置运行时未安装 requirements.txt 导致 502。
+支持 AK/SK 与 STS 临时凭证（x-oss-security-token），支持内网 Endpoint。
+"""
+import base64
+import email.utils
+import hashlib
+import hmac
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+
+class _Credentials:
+    def __init__(self, ak, sk, token=None):
+        self.ak = ak
+        self.sk = sk
+        self.token = token
+
+
+def Auth(ak, sk):
+    return _Credentials(ak, sk, None)
+
+
+def StsAuth(ak, sk, token):
+    return _Credentials(ak, sk, token)
+
+
+class _ObjectResult:
+    def __init__(self, data):
+        self._data = data
+
+    def read(self):
+        return self._data
+
+
+class _Obj:
+    def __init__(self, key):
+        self.key = key
+
+
+_SUBRESOURCES = frozenset([
+    'acl', 'uploads', 'location', 'cors', 'logging', 'website', 'referer',
+    'lifecycle', 'delete', 'append', 'position', 'security-token', 'qos',
+    'stat', 'bucketInfo', 'objectInfo', 'objectMeta', 'restore', 'comp',
+    'status', 'symlink', 'callback', 'callback-var', 'tagging', 'encryption',
+    'versions', 'versioning', 'versionId', 'policy', 'requestPayment',
+    'x-oss-process', 'response-content-type', 'response-content-language',
+    'response-cache-control', 'response-expires', 'response-content-disposition',
+    'response-content-encoding', 'uploadId', 'partNumber', 'group', 'link',
+    'live', 'vod', 'startTime', 'endTime', 'style', 'styleName',
+    'continuation-token', 'inventory', 'inventoryId', 'worm', 'wormId',
+    'replication', 'cname', 'metaQuery', 'resourceGroup',
+])
+
+
+class Bucket:
+    def __init__(self, auth, endpoint, bucket_name, secure=False):
+        self.cred = auth
+        self.bucket = bucket_name
+        ep = endpoint.strip().rstrip('/')
+        if '://' in ep:
+            secure = ep.startswith('https://')
+            ep = ep.split('://', 1)[1]
+        self.host = '%s.%s' % (bucket_name, ep)
+        self.scheme = 'https' if secure else 'http'
+
+    def _sign(self, method, key, headers, params=None):
+        h = {k.lower(): str(v) for k, v in (headers or {}).items()}
+        if self.cred.token:
+            h['x-oss-security-token'] = self.cred.token
+        date = h.get('x-oss-date') or h.get('date') or email.utils.formatdate(usegmt=True)
+        h['date'] = date
+        canon_headers = ''.join('%s:%s\n' % (k, h[k])
+                                for k in sorted(h) if k.startswith('x-oss-'))
+        resource = '/%s/%s' % (self.bucket, key)
+        if params:
+            sub = sorted((k, v) for k, v in params.items()
+                         if v is not None and k in _SUBRESOURCES)
+            if sub:
+                resource += '?' + '&'.join(k + ('=' + str(v) if v else '') for k, v in sub)
+        string_to_sign = '\n'.join([
+            method, h.get('content-md5', ''), h.get('content-type', ''),
+            date, canon_headers + resource])
+        sig = base64.b64encode(hmac.new(self.cred.sk.encode('utf-8'),
+                                        string_to_sign.encode('utf-8'),
+                                        hashlib.sha1).digest()).decode('ascii')
+        h['authorization'] = 'OSS %s:%s' % (self.cred.ak, sig)
+        return h
+
+    def _request(self, method, key, data=None, headers=None, params=None, timeout=25):
+        path = '/' + urllib.parse.quote(key, safe='/-_.~')
+        url = '%s://%s%s' % (self.scheme, self.host, path)
+        if params:
+            url += '?' + urllib.parse.urlencode(params)
+        h = self._sign(method, key, headers, params)
+        if isinstance(data, str):
+            data = data.encode('utf-8')
+        req = urllib.request.Request(url, data=data, headers=h, method=method)
+        return urllib.request.urlopen(req, timeout=timeout)
+
+    def get_object(self, key):
+        r = self._request('GET', key)
+        return _ObjectResult(r.read())
+
+    def get_object_to_file(self, key, dst):
+        data = self.get_object(key).read()
+        with open(dst, 'wb') as f:
+            f.write(data)
+
+    def put_object(self, key, content, headers=None):
+        h = dict(headers or {})
+        h.setdefault('Content-Type', 'application/octet-stream')
+        return self._request('PUT', key, data=content, headers=h)
+
+    def put_object_from_file(self, key, path):
+        return self.put_object(key, open(path, 'rb').read())
+
+
+def ObjectIterator(bucket, prefix='', max_keys=1000):
+    """兼容 oss2.ObjectIterator，按 prefix 列举对象，返回带 .key 的迭代器。"""
+    marker = ''
+    while True:
+        params = {'prefix': prefix, 'max-keys': max_keys}
+        if marker:
+            params['marker'] = marker
+        r = bucket._request('GET', '', params=params)
+        root = ET.fromstring(r.read())
+        ns = ''
+        if root.tag.startswith('{'):
+            ns = root.tag.split('}')[0] + '}'
+        items = root.findall(ns + 'Contents')
+        for it in items:
+            k = it.findtext(ns + 'Key')
+            if k:
+                yield _Obj(k)
+        if root.findtext(ns + 'IsTruncated') != 'true':
+            break
+        marker = root.findtext(ns + 'NextMarker') or (items[-1].findtext(ns + 'Key') if items else '')
+        if not marker:
+            break

@@ -1,1 +1,371 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi6Zi/6YeM5LqR5Ye95pWw6K6h566XIEZDIOWFpeWPo++8iOWNleaWh+S7tuiHquWMheWQq+eJiO+8ie+8muWumuaXtuabtOaWsCArIEhUVFAg572R6aG15YWl5Y+jCgrlj6rkvp3otZYgUHl0aG9uIOagh+WHhuW6k++8m+WPr+ebtOaOpeaKiuacrOaWh+S7tuWFqOmDqOWGheWuueeymOi0tOWIsCBGQyDmjqfliLblj7DjgIzku6PnoIHjgI3lnKjnur/nvJbovpHlmajvvIwK5peg6ZyA5LiK5LygIFpJUOOAgeaXoOmcgCBvc3NfbWluaS5weSAvIG9zczIgLyByZXF1aXJlbWVudHMudHh044CCCgrkuIDkuKrlh73mlbDmjILkuInnsbvop6blj5HlmajvvJoKICAtIOWumuaXtiAxNTozNSAvIDE2OjQw77yI5YyX5Lqs5pe26Ze077yJ77ya6LeRIGNsb3VkX2RhaWx5LnB5IOWinumHj+abtOaWsO+8jOWbnuWGmSBPU1Mgc3RhdGUvIOW5tuWPkeW4gyBpbmRleC5odG1sCiAgLSBIVFRQIOWMv+WQjSBHRVTvvJrnm7TmjqXov5Tlm54gT1NTIOS4iueahCBpbmRleC5odG1s77yI5omL5py65omT5byAIGZjYXBwLnJ1biDpu5jorqTln5/lkI3ljbPlj6/nnIvpobXpnaLvvIkKICAtIEhUVFAgR0VUIC9oZWFsdGjvvJrlgaXlurfmo4Dmn6XvvJsvZGlhZ++8muiviuaWre+8mz9yZWZyZXNoPTxSRUZSRVNIX1RPS0VOPu+8muaJi+WKqOinpuWPkeS4gOasoeabtOaWsAoK546v5aKD5Y+Y6YeP77yaCiAgT1NTX0JVQ0tFVCAgICAgICBCdWNrZXQg5ZCN77yI5aaCIHd1aHVmdXBhbu+8iQogIE9TU19FTkRQT0lOVCAgICAg5ZCM5Zyw5Z+f5YaF572RIEVuZHBvaW5077yI5aaCIG9zcy1jbi1zaGVuemhlbi1pbnRlcm5hbC5hbGl5dW5jcy5jb23vvIkKICBSRUZSRVNIX1RPS0VOICAgIOWPr+mAie+8jOiuvue9ruWQjuWFgeiuuCA/cmVmcmVzaD08dG9rZW4+IOinpuWPkeabtOaWsAogIEFMSUJBQkFfQ0xPVURfQUNDRVNTX0tFWV9JRCAvIFNFQ1JFVCAg5Y+v6YCJ77yb5LiN5aGr5YiZ55So5Ye95pWwIFJBTSDop5LoibLnmoQgU1RTIOS4tOaXtuWHreivgQoiIiIKaW1wb3J0IGJhc2U2NAppbXBvcnQgZW1haWwudXRpbHMKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGhtYWMKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGltZQppbXBvcnQgdXJsbGliLmVycm9yCmltcG9ydCB1cmxsaWIucGFyc2UKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmltcG9ydCB4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKCldPUksgPSAnL3RtcC9saW1pdHVwX3dvcmsnCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOWGheW1jOe6r+agh+WHhuW6kyBPU1MgVjEg5a6i5oi356uv77yI5YW85a65IG9zczIg55qEIEJ1Y2tldC9BdXRoL1N0c0F1dGgvT2JqZWN0SXRlcmF0b3LvvIkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KY2xhc3MgX0NyZWRlbnRpYWxzOgogICAgZGVmIF9faW5pdF9fKHNlbGYsIGFrLCBzaywgdG9rZW49Tm9uZSk6CiAgICAgICAgc2VsZi5haywgc2VsZi5zaywgc2VsZi50b2tlbiA9IGFrLCBzaywgdG9rZW4KCgpkZWYgQXV0aChhaywgc2spOgogICAgcmV0dXJuIF9DcmVkZW50aWFscyhhaywgc2ssIE5vbmUpCgoKZGVmIFN0c0F1dGgoYWssIHNrLCB0b2tlbik6CiAgICByZXR1cm4gX0NyZWRlbnRpYWxzKGFrLCBzaywgdG9rZW4pCgoKY2xhc3MgX09iamVjdFJlc3VsdDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBkYXRhKToKICAgICAgICBzZWxmLl9kYXRhID0gZGF0YQoKICAgIGRlZiByZWFkKHNlbGYpOgogICAgICAgIHJldHVybiBzZWxmLl9kYXRhCgoKY2xhc3MgX09iajoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBrZXkpOgogICAgICAgIHNlbGYua2V5ID0ga2V5CgoKX1NVQlJFU09VUkNFUyA9IGZyb3plbnNldChbCiAgICAnYWNsJywgJ3VwbG9hZHMnLCAnbG9jYXRpb24nLCAnY29ycycsICdsb2dnaW5nJywgJ3dlYnNpdGUnLCAncmVmZXJlcicsCiAgICAnbGlmZWN5Y2xlJywgJ2RlbGV0ZScsICdhcHBlbmQnLCAncG9zaXRpb24nLCAnc2VjdXJpdHktdG9rZW4nLCAncW9zJywKICAgICdzdGF0JywgJ2J1Y2tldEluZm8nLCAnb2JqZWN0SW5mbycsICdvYmplY3RNZXRhJywgJ3Jlc3RvcmUnLCAnY29tcCcsCiAgICAnc3RhdHVzJywgJ3N5bWxpbmsnLCAnY2FsbGJhY2snLCAnY2FsbGJhY2stdmFyJywgJ3RhZ2dpbmcnLCAnZW5jcnlwdGlvbicsCiAgICAndmVyc2lvbnMnLCAndmVyc2lvbmluZycsICd2ZXJzaW9uSWQnLCAncG9saWN5JywgJ3JlcXVlc3RQYXltZW50JywKICAgICd4LW9zcy1wcm9jZXNzJywgJ3Jlc3BvbnNlLWNvbnRlbnQtdHlwZScsICdyZXNwb25zZS1jb250ZW50LWxhbmd1YWdlJywKICAgICdyZXNwb25zZS1jYWNoZS1jb250cm9sJywgJ3Jlc3BvbnNlLWV4cGlyZXMnLCAncmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbicsCiAgICAncmVzcG9uc2UtY29udGVudC1lbmNvZGluZycsICd1cGxvYWRJZCcsICdwYXJ0TnVtYmVyJywgJ2dyb3VwJywgJ2xpbmsnLAogICAgJ2xpdmUnLCAndm9kJywgJ3N0YXJ0VGltZScsICdlbmRUaW1lJywgJ3N0eWxlJywgJ3N0eWxlTmFtZScsCiAgICAnY29udGludWF0aW9uLXRva2VuJywgJ2ludmVudG9yeScsICdpbnZlbnRvcnlJZCcsICd3b3JtJywgJ3dvcm1JZCcsCiAgICAncmVwbGljYXRpb24nLCAnY25hbWUnLCAnbWV0YVF1ZXJ5JywgJ3Jlc291cmNlR3JvdXAnLApdKQoKCmNsYXNzIEJ1Y2tldDoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBhdXRoLCBlbmRwb2ludCwgYnVja2V0X25hbWUsIHNlY3VyZT1GYWxzZSk6CiAgICAgICAgc2VsZi5jcmVkID0gYXV0aAogICAgICAgIHNlbGYuYnVja2V0ID0gYnVja2V0X25hbWUKICAgICAgICBlcCA9IGVuZHBvaW50LnN0cmlwKCkucnN0cmlwKCcvJykKICAgICAgICBpZiAnOi8vJyBpbiBlcDoKICAgICAgICAgICAgc2VjdXJlID0gZXAuc3RhcnRzd2l0aCgnaHR0cHM6Ly8nKQogICAgICAgICAgICBlcCA9IGVwLnNwbGl0KCc6Ly8nLCAxKVsxXQogICAgICAgIHNlbGYuaG9zdCA9ICclcy4lcycgJSAoYnVja2V0X25hbWUsIGVwKQogICAgICAgIHNlbGYuc2NoZW1lID0gJ2h0dHBzJyBpZiBzZWN1cmUgZWxzZSAnaHR0cCcKCiAgICBkZWYgX3NpZ24oc2VsZiwgbWV0aG9kLCBrZXksIGhlYWRlcnMsIHBhcmFtcz1Ob25lKToKICAgICAgICBoID0ge2subG93ZXIoKTogc3RyKHYpIGZvciBrLCB2IGluIChoZWFkZXJzIG9yIHt9KS5pdGVtcygpfQogICAgICAgIGlmIHNlbGYuY3JlZC50b2tlbjoKICAgICAgICAgICAgaFsneC1vc3Mtc2VjdXJpdHktdG9rZW4nXSA9IHNlbGYuY3JlZC50b2tlbgogICAgICAgIGRhdGUgPSBoLmdldCgneC1vc3MtZGF0ZScpIG9yIGguZ2V0KCdkYXRlJykgb3IgZW1haWwudXRpbHMuZm9ybWF0ZGF0ZSh1c2VnbXQ9VHJ1ZSkKICAgICAgICBoWydkYXRlJ10gPSBkYXRlCiAgICAgICAgY2Fub25faGVhZGVycyA9ICcnLmpvaW4oJyVzOiVzXG4nICUgKGssIGhba10pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yIGsgaW4gc29ydGVkKGgpIGlmIGsuc3RhcnRzd2l0aCgneC1vc3MtJykpCiAgICAgICAgcmVzb3VyY2UgPSAnLyVzLyVzJyAlIChzZWxmLmJ1Y2tldCwga2V5KQogICAgICAgIGlmIHBhcmFtczoKICAgICAgICAgICAgc3ViID0gc29ydGVkKChrLCB2KSBmb3IgaywgdiBpbiBwYXJhbXMuaXRlbXMoKQogICAgICAgICAgICAgICAgICAgICAgICAgaWYgdiBpcyBub3QgTm9uZSBhbmQgayBpbiBfU1VCUkVTT1VSQ0VTKQogICAgICAgICAgICBpZiBzdWI6CiAgICAgICAgICAgICAgICByZXNvdXJjZSArPSAnPycgKyAnJicuam9pbihrICsgKCc9JyArIHN0cih2KSBpZiB2IGVsc2UgJycpIGZvciBrLCB2IGluIHN1YikKICAgICAgICBzdHJpbmdfdG9fc2lnbiA9ICdcbicuam9pbihbCiAgICAgICAgICAgIG1ldGhvZCwgaC5nZXQoJ2NvbnRlbnQtbWQ1JywgJycpLCBoLmdldCgnY29udGVudC10eXBlJywgJycpLAogICAgICAgICAgICBkYXRlLCBjYW5vbl9oZWFkZXJzICsgcmVzb3VyY2VdKQogICAgICAgIHNpZyA9IGJhc2U2NC5iNjRlbmNvZGUoaG1hYy5uZXcoc2VsZi5jcmVkLnNrLmVuY29kZSgndXRmLTgnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZ190b19zaWduLmVuY29kZSgndXRmLTgnKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhc2hsaWIuc2hhMSkuZGlnZXN0KCkpLmRlY29kZSgnYXNjaWknKQogICAgICAgIGhbJ2F1dGhvcml6YXRpb24nXSA9ICdPU1MgJXM6JXMnICUgKHNlbGYuY3JlZC5haywgc2lnKQogICAgICAgIHJldHVybiBoCgogICAgZGVmIF9yZXF1ZXN0KHNlbGYsIG1ldGhvZCwga2V5LCBkYXRhPU5vbmUsIGhlYWRlcnM9Tm9uZSwgcGFyYW1zPU5vbmUsIHRpbWVvdXQ9MjUpOgogICAgICAgIHBhdGggPSAnLycgKyB1cmxsaWIucGFyc2UucXVvdGUoa2V5LCBzYWZlPScvLV8uficpCiAgICAgICAgdXJsID0gJyVzOi8vJXMlcycgJSAoc2VsZi5zY2hlbWUsIHNlbGYuaG9zdCwgcGF0aCkKICAgICAgICBpZiBwYXJhbXM6CiAgICAgICAgICAgIHVybCArPSAnPycgKyB1cmxsaWIucGFyc2UudXJsZW5jb2RlKHBhcmFtcykKICAgICAgICBoID0gc2VsZi5fc2lnbihtZXRob2QsIGtleSwgaGVhZGVycywgcGFyYW1zKQogICAgICAgIGlmIGlzaW5zdGFuY2UoZGF0YSwgc3RyKToKICAgICAgICAgICAgZGF0YSA9IGRhdGEuZW5jb2RlKCd1dGYtOCcpCiAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGRhdGE9ZGF0YSwgaGVhZGVycz1oLCBtZXRob2Q9bWV0aG9kKQogICAgICAgIHRyeToKICAgICAgICAgICAgcmV0dXJuIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PXRpbWVvdXQpCiAgICAgICAgZXhjZXB0IHVybGxpYi5lcnJvci5IVFRQRXJyb3IgYXMgZToKICAgICAgICAgICAgYm9keSA9ICcnCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGJvZHkgPSBlLnJlYWQoKS5kZWNvZGUoJ3V0Zi04JywgJ3JlcGxhY2UnKVs6NjAwXQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgcGFzcwogICAgICAgICAgICBjb2RlID0gbXNnID0gJycKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcm9vdCA9IEVULmZyb21zdHJpbmcoYm9keSkKICAgICAgICAgICAgICAgIGNvZGUgPSByb290LmZpbmR0ZXh0KCdDb2RlJykgb3IgJycKICAgICAgICAgICAgICAgIG1zZyA9IHJvb3QuZmluZHRleHQoJ01lc3NhZ2UnKSBvciAnJwogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgcGFzcwogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ09TUyBIVFRQICVzICVzICglcyAlcykgQ29kZT0lcyBNZXNzYWdlPSVzJwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgJSAoZS5jb2RlLCBlLnJlYXNvbiwgbWV0aG9kLCBwYXRoLCBjb2RlLCBtc2cgb3IgYm9keVs6MjAwXSkpCgogICAgZGVmIGdldF9vYmplY3Qoc2VsZiwga2V5KToKICAgICAgICByID0gc2VsZi5fcmVxdWVzdCgnR0VUJywga2V5KQogICAgICAgIHJldHVybiBfT2JqZWN0UmVzdWx0KHIucmVhZCgpKQoKICAgIGRlZiBnZXRfb2JqZWN0X3RvX2ZpbGUoc2VsZiwga2V5LCBkc3QpOgogICAgICAgIHdpdGggb3Blbihkc3QsICd3YicpIGFzIGY6CiAgICAgICAgICAgIGYud3JpdGUoc2VsZi5nZXRfb2JqZWN0KGtleSkucmVhZCgpKQoKICAgIGRlZiBwdXRfb2JqZWN0KHNlbGYsIGtleSwgY29udGVudCwgaGVhZGVycz1Ob25lKToKICAgICAgICBoID0gZGljdChoZWFkZXJzIG9yIHt9KQogICAgICAgIGguc2V0ZGVmYXVsdCgnQ29udGVudC1UeXBlJywgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpCiAgICAgICAgcmV0dXJuIHNlbGYuX3JlcXVlc3QoJ1BVVCcsIGtleSwgZGF0YT1jb250ZW50LCBoZWFkZXJzPWgpCgogICAgZGVmIHB1dF9vYmplY3RfZnJvbV9maWxlKHNlbGYsIGtleSwgcGF0aCk6CiAgICAgICAgcmV0dXJuIHNlbGYucHV0X29iamVjdChrZXksIG9wZW4ocGF0aCwgJ3JiJykucmVhZCgpKQoKCmRlZiBPYmplY3RJdGVyYXRvcihidWNrZXQsIHByZWZpeD0nJywgbWF4X2tleXM9MTAwMCk6CiAgICBtYXJrZXIgPSAnJwogICAgd2hpbGUgVHJ1ZToKICAgICAgICBwYXJhbXMgPSB7J3ByZWZpeCc6IHByZWZpeCwgJ21heC1rZXlzJzogbWF4X2tleXN9CiAgICAgICAgaWYgbWFya2VyOgogICAgICAgICAgICBwYXJhbXNbJ21hcmtlciddID0gbWFya2VyCiAgICAgICAgcm9vdCA9IEVULmZyb21zdHJpbmcoYnVja2V0Ll9yZXF1ZXN0KCdHRVQnLCAnJywgcGFyYW1zPXBhcmFtcykucmVhZCgpKQogICAgICAgIG5zID0gJycKICAgICAgICBpZiByb290LnRhZy5zdGFydHN3aXRoKCd7Jyk6CiAgICAgICAgICAgIG5zID0gcm9vdC50YWcuc3BsaXQoJ30nKVswXSArICd9JwogICAgICAgIGl0ZW1zID0gcm9vdC5maW5kYWxsKG5zICsgJ0NvbnRlbnRzJykKICAgICAgICBmb3IgaXQgaW4gaXRlbXM6CiAgICAgICAgICAgIGsgPSBpdC5maW5kdGV4dChucyArICdLZXknKQogICAgICAgICAgICBpZiBrOgogICAgICAgICAgICAgICAgeWllbGQgX09iaihrKQogICAgICAgIGlmIHJvb3QuZmluZHRleHQobnMgKyAnSXNUcnVuY2F0ZWQnKSAhPSAndHJ1ZSc6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgbWFya2VyID0gcm9vdC5maW5kdGV4dChucyArICdOZXh0TWFya2VyJykgb3IgKGl0ZW1zWy0xXS5maW5kdGV4dChucyArICdLZXknKSBpZiBpdGVtcyBlbHNlICcnKQogICAgICAgIGlmIG5vdCBtYXJrZXI6CiAgICAgICAgICAgIGJyZWFrCgoKb3NzMiA9IHN5cy5tb2R1bGVzW19fbmFtZV9fXSAgIyDkvb8gcnVuX3VwZGF0ZSDkuK3nmoQgb3NzMi4qIOaMh+WQkeacrOaWh+S7tuWGheW1jOWunueOsAojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKCmRlZiBsb2coKmEpOgogICAgcHJpbnQoJ1thbGl5dW5fZmNdJywgKmEsIGZsdXNoPVRydWUpCgoKZGVmIGdldF9idWNrZXQoY29udGV4dCk6CiAgICBidWNrZXRfbmFtZSA9IG9zLmVudmlyb25bJ09TU19CVUNLRVQnXQogICAgZW5kcG9pbnQgPSBvcy5lbnZpcm9uWydPU1NfRU5EUE9JTlQnXQogICAgYWsgPSBvcy5lbnZpcm9uLmdldCgnQUxJQkFCQV9DTE9VRF9BQ0NFU1NfS0VZX0lEJykKICAgIHNrID0gb3MuZW52aXJvbi5nZXQoJ0FMSUJBQkFfQ0xPVURfQUNDRVNTX0tFWV9TRUNSRVQnKQogICAgaWYgYWsgYW5kIHNrOgogICAgICAgIGF1dGggPSBBdXRoKGFrLCBzaykKICAgIGVsc2U6CiAgICAgICAgY3JlZCA9IGdldGF0dHIoZ2V0YXR0cihjb250ZXh0LCAnY3JlZGVudGlhbHMnLCBOb25lKSwgJ2FjY2Vzc19rZXlfaWQnLCBOb25lKQogICAgICAgIGlmIG5vdCBjcmVkOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ+e8uuWwkSBPU1Mg5Yet6K+B77ya6K+35Li65Ye95pWw57uR5a6aIFJBTSDop5LoibLvvIjlkKsgT1NTIOadg+mZkO+8iScpCiAgICAgICAgYXV0aCA9IFN0c0F1dGgoY3JlZCwgY29udGV4dC5jcmVkZW50aWFscy5hY2Nlc3Nfa2V5X3NlY3JldCwKICAgICAgICAgICAgICAgICAgICAgICBjb250ZXh0LmNyZWRlbnRpYWxzLnNlY3VyaXR5X3Rva2VuKQogICAgcmV0dXJuIEJ1Y2tldChhdXRoLCBlbmRwb2ludCwgYnVja2V0X25hbWUpCgoKZGVmIHJlc3Aoc3RhdHVzLCBib2R5LCBjb250ZW50X3R5cGU9J3RleHQvaHRtbDsgY2hhcnNldD11dGYtOCcpOgogICAgaCA9IHsnQ29udGVudC1UeXBlJzogY29udGVudF90eXBlLAogICAgICAgICAnQ2FjaGUtQ29udHJvbCc6ICduby1jYWNoZSwgbm8tc3RvcmUsIG11c3QtcmV2YWxpZGF0ZSd9CiAgICByZXR1cm4geydzdGF0dXNDb2RlJzogc3RhdHVzLCAnaGVhZGVycyc6IGgsICdpc0Jhc2U2NEVuY29kZWQnOiBGYWxzZSwgJ2JvZHknOiBib2R5fQoKCmRlZiBpc19odHRwX2V2ZW50KGV2ZW50KToKICAgIHJldHVybiBpc2luc3RhbmNlKGV2ZW50LCBkaWN0KSBhbmQgKCdodHRwTWV0aG9kJyBpbiBldmVudCBvciAncmVxdWVzdENvbnRleHQnIGluIGV2ZW50CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvciAncmF3UGF0aCcgaW4gZXZlbnQpCgoKZGVmIGh0dHBfbWV0aG9kX3BhdGgoZXZlbnQpOgogICAgIiIi5YW85a65IEZDIDMuMCDlhoXnva7ov5DooYzml7bvvIhyZXF1ZXN0Q29udGV4dC5odHRw77yJ5LiOIDIuMO+8iOmhtuWxguWtl+aute+8iSIiIgogICAgcmMgPSBldmVudC5nZXQoJ3JlcXVlc3RDb250ZXh0Jykgb3Ige30KICAgIGggPSByYy5nZXQoJ2h0dHAnKSBpZiBpc2luc3RhbmNlKHJjLCBkaWN0KSBlbHNlIE5vbmUKICAgIGggPSBoIG9yIHt9CiAgICBtZXRob2QgPSAoZXZlbnQuZ2V0KCdodHRwTWV0aG9kJykgb3IgaC5nZXQoJ21ldGhvZCcpIG9yICdHRVQnKS51cHBlcigpCiAgICBwYXRoID0gKGguZ2V0KCdwYXRoJykgb3IgZXZlbnQuZ2V0KCdyYXdQYXRoJykgb3IgZXZlbnQuZ2V0KCdwYXRoJykgb3IgJy8nKQogICAgcmV0dXJuIG1ldGhvZCwgcGF0aAoKCmRlZiByZWFkX2luZGV4KGJ1Y2tldCk6CiAgICAiIiLku44gT1NTIOivu+WPliBpbmRleC5odG1s77yb5pys5Zyw5Luj56CB5YyFIHNpdGUvaW5kZXguaHRtbCDlhZzlupUiIiIKICAgIHRyeToKICAgICAgICByZXR1cm4gYnVja2V0LmdldF9vYmplY3QoJ2luZGV4Lmh0bWwnKS5yZWFkKCkuZGVjb2RlKCd1dGYtOCcsICdyZXBsYWNlJykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBsb2coJ09TUyDor7vlj5YgaW5kZXguaHRtbCDlpLHotKU6ICVzJyAlIHN0cihlKVs6MjAwXSkKICAgIHNyYyA9IG9zLmVudmlyb24uZ2V0KCdGQ19DT0RFX0RJUicsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKICAgIGxvY2FsID0gb3MucGF0aC5qb2luKHNyYywgJ3NpdGUnLCAnaW5kZXguaHRtbCcpCiAgICBpZiBvcy5wYXRoLmlzZmlsZShsb2NhbCk6CiAgICAgICAgcmV0dXJuIG9wZW4obG9jYWwsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQogICAgcmFpc2UgUnVudGltZUVycm9yKCdPU1Mg5LiO5Luj56CB5YyF5Lit5Z2H5pegIGluZGV4Lmh0bWzvvJonICsgc3RyKGUpWzoyMDBdKQoKCmRlZiBoYW5kbGVfaHR0cChldmVudCwgY29udGV4dCk6CiAgICBtZXRob2QsIHBhdGggPSBodHRwX21ldGhvZF9wYXRoKGV2ZW50KQogICAgcXVlcnkgPSBldmVudC5nZXQoJ3F1ZXJ5UGFyYW1ldGVycycpIG9yIHt9CiAgICBsb2coJ0hUVFAnLCBtZXRob2QsIHBhdGgpCgogICAgaWYgcGF0aCBpbiAoJy9oZWFsdGgnLCAnL2hlYWx0aHonKToKICAgICAgICByZXR1cm4gcmVzcCgyMDAsIGpzb24uZHVtcHMoeydvayc6IFRydWUsICdzZXJ2aWNlJzogJ2xpbWl0dXAtcHJlbWl1bS10cmVuZCcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnbW9kZSc6ICdzaW5nbGUtZmlsZSd9KSwKICAgICAgICAgICAgICAgICAgICAnYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCcpCiAgICBpZiBwYXRoID09ICcvZGlhZyc6CiAgICAgICAgaW5mbyA9IHsnb2snOiBUcnVlLCAnYnVja2V0Jzogb3MuZW52aXJvbi5nZXQoJ09TU19CVUNLRVQnKSwKICAgICAgICAgICAgICAgICdlbmRwb2ludCc6IG9zLmVudmlyb24uZ2V0KCdPU1NfRU5EUE9JTlQnKSwKICAgICAgICAgICAgICAgICdoYXNfYWsnOiBib29sKG9zLmVudmlyb24uZ2V0KCdBTElCQUJBX0NMT1VEX0FDQ0VTU19LRVlfSUQnKSksCiAgICAgICAgICAgICAgICAnaGFzX3N0cyc6IGJvb2woZ2V0YXR0cihnZXRhdHRyKGNvbnRleHQsICdjcmVkZW50aWFscycsIE5vbmUpLCAnYWNjZXNzX2tleV9pZCcsIE5vbmUpKSwKICAgICAgICAgICAgICAgICdjb2RlX2Rpcic6IG9zLmVudmlyb24uZ2V0KCdGQ19DT0RFX0RJUicsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSksCiAgICAgICAgICAgICAgICAnZmlsZXMnOiBvcy5saXN0ZGlyKG9zLmVudmlyb24uZ2V0KCdGQ19DT0RFX0RJUicsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkpWzozMF19CiAgICAgICAgdHJ5OgogICAgICAgICAgICBiID0gZ2V0X2J1Y2tldChjb250ZXh0KQogICAgICAgICAgICBpbmZvWydvc3NfaW5kZXhfYnl0ZXMnXSA9IGxlbihiLmdldF9vYmplY3QoJ2luZGV4Lmh0bWwnKS5yZWFkKCkpCiAgICAgICAgICAgIGluZm9bJ29zc19nZXRfb2snXSA9IFRydWUKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIGluZm9bJ29zc19nZXRfb2snXSA9IEZhbHNlCiAgICAgICAgICAgIGluZm9bJ29zc19nZXRfZXJyb3InXSA9IHN0cihlKVs6MzAwXQogICAgICAgIHRyeToKICAgICAgICAgICAgYiA9IGdldF9idWNrZXQoY29udGV4dCkKICAgICAgICAgICAgaW5mb1snb3NzX2xpc3RfY291bnQnXSA9IGxlbihsaXN0KE9iamVjdEl0ZXJhdG9yKGIsIHByZWZpeD0nc3RhdGUvJykpKQogICAgICAgICAgICBpbmZvWydvc3NfbGlzdF9vayddID0gVHJ1ZQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgaW5mb1snb3NzX2xpc3Rfb2snXSA9IEZhbHNlCiAgICAgICAgICAgIGluZm9bJ29zc19saXN0X2Vycm9yJ10gPSBzdHIoZSlbOjMwMF0KICAgICAgICB0cnk6CiAgICAgICAgICAgIGIgPSBnZXRfYnVja2V0KGNvbnRleHQpCiAgICAgICAgICAgIGIucHV0X29iamVjdCgnc3RhdGUvLmRpYWdfcHJvYmUnLCBiJ29rJykKICAgICAgICAgICAgaW5mb1snb3NzX3B1dF9vayddID0gVHJ1ZQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgaW5mb1snb3NzX3B1dF9vayddID0gRmFsc2UKICAgICAgICAgICAgaW5mb1snb3NzX3B1dF9lcnJvciddID0gc3RyKGUpWzozMDBdCiAgICAgICAgaW5mb1snb3NzX29rJ10gPSBpbmZvWydvc3NfZ2V0X29rJ10gYW5kIGluZm9bJ29zc19saXN0X29rJ10gYW5kIGluZm9bJ29zc19wdXRfb2snXQogICAgICAgIHJldHVybiByZXNwKDIwMCwganNvbi5kdW1wcyhpbmZvLCBlbnN1cmVfYXNjaWk9RmFsc2UpLCAnYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCcpCiAgICBpZiBwYXRoID09ICcvZmF2aWNvbi5pY28nOgogICAgICAgIHJldHVybiByZXNwKDIwNCwgJycpCiAgICBpZiBtZXRob2Qgbm90IGluICgnR0VUJywgJ0hFQUQnKToKICAgICAgICByZXR1cm4gcmVzcCg0MDUsICdNZXRob2QgTm90IEFsbG93ZWQnLCAndGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCcpCgogICAgdG9rZW4gPSBvcy5lbnZpcm9uLmdldCgnUkVGUkVTSF9UT0tFTicpCiAgICBpZiB0b2tlbiBhbmQgcXVlcnkuZ2V0KCdyZWZyZXNoJykgPT0gdG9rZW46CiAgICAgICAgdHJ5OgogICAgICAgICAgICByZXN1bHQgPSBydW5fdXBkYXRlKGNvbnRleHQpCiAgICAgICAgICAgIHJldHVybiByZXNwKDIwMCwganNvbi5kdW1wcyh7J29rJzogVHJ1ZSwgKipyZXN1bHR9LCBlbnN1cmVfYXNjaWk9RmFsc2UpLAogICAgICAgICAgICAgICAgICAgICAgICAnYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCcpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBsb2coJ3JlZnJlc2gg5aSx6LSlOicsIHJlcHIoZSkpCiAgICAgICAgICAgIHJldHVybiByZXNwKDUwMCwganNvbi5kdW1wcyh7J29rJzogRmFsc2UsICdlcnJvcic6IHN0cihlKVs6NDAwXX0sIGVuc3VyZV9hc2NpaT1GYWxzZSksCiAgICAgICAgICAgICAgICAgICAgICAgICdhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04JykKCiAgICBidWNrZXQgPSBnZXRfYnVja2V0KGNvbnRleHQpCiAgICBodG1sID0gcmVhZF9pbmRleChidWNrZXQpCiAgICByZXR1cm4gcmVzcCgyMDAsICcnIGlmIG1ldGhvZCA9PSAnSEVBRCcgZWxzZSBodG1sKQoKCmRlZiBydW5fdXBkYXRlKGNvbnRleHQpOgogICAgYnVja2V0ID0gZ2V0X2J1Y2tldChjb250ZXh0KQogICAgdDAgPSB0aW1lLnRpbWUoKQogICAgc3JjID0gb3MuZW52aXJvbi5nZXQoJ0ZDX0NPREVfRElSJywgb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQogICAgaWYgbm90IG9zLnBhdGguaXNmaWxlKG9zLnBhdGguam9pbihXT1JLLCAnY2xvdWRfZGFpbHkucHknKSk6CiAgICAgICAgaWYgbm90IG9zLnBhdGguaXNmaWxlKG9zLnBhdGguam9pbihzcmMsICdjbG91ZF9kYWlseS5weScpKToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCfku6PnoIHljIXnvLrlsJEgY2xvdWRfZGFpbHkucHnvvJvlvZPliY3kuLrljZXmlofku7bnvZHpobXlhaXlj6PmqKHlvI/vvIwnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAn5aaC6ZyA6Ieq5Yqo5pu05paw6K+35LiK5Lyg5a6M5pW0IGZjX2J1bmRsZS56aXAnKQogICAgICAgIHNodXRpbC5jb3B5dHJlZShzcmMsIFdPUkssIGRpcnNfZXhpc3Rfb2s9VHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgaWdub3JlPXNodXRpbC5pZ25vcmVfcGF0dGVybnMoJy5naXQnLCAnLmdpdGh1YicsICdhbGl5dW5faGFuZGxlci5weScpKQogICAgICAgIGxvZygn5bey5LuO5Luj56CB5YyF5Yid5aeL5YyW5bel5L2c55uu5b2VJywgV09SSykKCiAgICAjIDEuIOS7jiBPU1Mgc3RhdGUvIOaLieWPluS4iuasoei/kOihjOeKtuaAge+8iOimhuebluS7o+eggeWMheenjeWtkO+8ie+8m+adg+mZkOS4jei2s+aXtuS7jeWPr+eUqOS7o+eggeWMheenjeWtkOe7p+e7rQogICAgcmVzdG9yZWQgPSAwCiAgICB0cnk6CiAgICAgICAgZm9yIG9iaiBpbiBPYmplY3RJdGVyYXRvcihidWNrZXQsIHByZWZpeD0nc3RhdGUvJyk6CiAgICAgICAgICAgIHJlbCA9IG9iai5rZXlbbGVuKCdzdGF0ZS8nKTpdCiAgICAgICAgICAgIGlmIG5vdCByZWw6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBkc3QgPSBvcy5wYXRoLmpvaW4oV09SSywgcmVsKQogICAgICAgICAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmRpcm5hbWUoZHN0KSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICAgICAgYnVja2V0LmdldF9vYmplY3RfdG9fZmlsZShvYmoua2V5LCBkc3QpCiAgICAgICAgICAgIHJlc3RvcmVkICs9IDEKICAgICAgICBsb2coJ+S7jiBPU1Mg5oGi5aSN54q25oCB5paH5Lu2JywgcmVzdG9yZWQsICfkuKonKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIGxvZygn4pqgIOS7jiBPU1Mg5oGi5aSNIHN0YXRlLyDlpLHotKXvvIzmlLnnlKjku6PnoIHljIXnp43lrZDnu6fnu606Jywgc3RyKGUpWzozMDBdKQoKICAgICMgMi4g5omn6KGM5LqR56uv5q+P5pel5pu05paw77yI5YaF6YOo5ZCr5qCh6aqM77yM5aSx6LSl5Y2z5oqb5byC5bi477yM5LiN5LiK5Lyg5Y2K5oiq5pWw5o2u77yJCiAgICByID0gc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCAnY2xvdWRfZGFpbHkucHknXSwgY3dkPVdPUkssCiAgICAgICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlLCB0aW1lb3V0PTU0MCkKICAgIGZvciBsaW5lIGluIChyLnN0ZG91dCBvciAnJykuc3RyaXAoKS5zcGxpdGxpbmVzKClbLTEyOl06CiAgICAgICAgbG9nKGxpbmUpCiAgICBpZiByLnJldHVybmNvZGUgIT0gMDoKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJ2Nsb3VkX2RhaWx5LnB5IOWksei0pe+8jOacquabtOaWsCBPU1M6ICcgKyAoci5zdGRlcnIgb3Igci5zdGRvdXQpWy04MDA6XSkKCiAgICAjIDMuIOaKiuacrOasoeWPmOabtOeahOaWh+S7tuWbnuWGmSBPU1Mgc3RhdGUv77yI5oyJIG10aW1lIOetm+mAie+8iQogICAgc3luY2VkID0gMAogICAgZm9yIHJvb3QsIGRpcnMsIGZpbGVzIGluIG9zLndhbGsoV09SSyk6CiAgICAgICAgZGlyc1s6XSA9IFtkIGZvciBkIGluIGRpcnMgaWYgZCBub3QgaW4gKCcuZ2l0JywgJy5naXRodWInLCAnX19weWNhY2hlX18nLCAnc2l0ZScpXQogICAgICAgIGZvciBmbiBpbiBmaWxlczoKICAgICAgICAgICAgcCA9IG9zLnBhdGguam9pbihyb290LCBmbikKICAgICAgICAgICAgaWYgb3MucGF0aC5nZXRtdGltZShwKSA8IHQwIC0gMjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHJlbCA9IG9zLnBhdGgucmVscGF0aChwLCBXT1JLKS5yZXBsYWNlKCdcXCcsICcvJykKICAgICAgICAgICAgYnVja2V0LnB1dF9vYmplY3RfZnJvbV9maWxlKCdzdGF0ZS8nICsgcmVsLCBwKQogICAgICAgICAgICBzeW5jZWQgKz0gMQogICAgbG9nKCflm57lhpkgT1NTIHN0YXRlLyDmlofku7YnLCBzeW5jZWQsICfkuKonKQoKICAgICMgNC4g5Y+R5biD6aG16Z2i77yISFRUUCDlhaXlj6Pnm7TmjqXku44gT1NTIOivu+WPlu+8jOS4jeS+nei1liBPU1Mg5YWs572R6buY6K6k5Z+f5ZCN77yJCiAgICBjb250ZW50ID0gb3Blbihvcy5wYXRoLmpvaW4oV09SSywgJ3NpdGUnLCAnaW5kZXguaHRtbCcpLCAncmInKS5yZWFkKCkKICAgIGJ1Y2tldC5wdXRfb2JqZWN0KCdpbmRleC5odG1sJywgY29udGVudCwKICAgICAgICAgICAgICAgICAgICAgIGhlYWRlcnM9eydDb250ZW50LVR5cGUnOiAndGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04JywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdDYWNoZS1Db250cm9sJzogJ25vLWNhY2hlLCBuby1zdG9yZSwgbXVzdC1yZXZhbGlkYXRlJ30pCiAgICBsb2coJ+KckyDlt7Llj5HluIMgaW5kZXguaHRtbCDliLAgT1NTLCDogJfml7YgJS4xZnMnICUgKHRpbWUudGltZSgpIC0gdDApKQogICAgcmV0dXJuIHsnc3RhdHVzJzogJ29rJywgJ3N5bmNlZCc6IHN5bmNlZCwgJ3NlY29uZHMnOiByb3VuZCh0aW1lLnRpbWUoKSAtIHQwLCAxKX0KCgpkZWYgaGFuZGxlcihldmVudCwgY29udGV4dCk6CiAgICAjIOWFvOWuuSBGQyDlj6/og73ku6XlrZfnrKbkuLLlvaLlvI/kvKDlhaUgSlNPTiDkuovku7bnmoTmg4XlhrUKICAgIGlmIGlzaW5zdGFuY2UoZXZlbnQsIChzdHIsIGJ5dGVzKSk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBldmVudCA9IGpzb24ubG9hZHMoZXZlbnQuZGVjb2RlKCd1dGYtOCcpIGlmIGlzaW5zdGFuY2UoZXZlbnQsIGJ5dGVzKSBlbHNlIGV2ZW50KQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKICAgIGlmIGlzX2h0dHBfZXZlbnQoZXZlbnQpOgogICAgICAgIHRyeToKICAgICAgICAgICAgcmV0dXJuIGhhbmRsZV9odHRwKGV2ZW50LCBjb250ZXh0KQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgbG9nKCdIVFRQIOWkhOeQhuW8guW4uDonLCByZXByKGUpKQogICAgICAgICAgICByZXR1cm4gcmVzcCg1MDAsIGpzb24uZHVtcHMoCiAgICAgICAgICAgICAgICB7J29rJzogRmFsc2UsICdlcnJvcic6IHN0cihlKVs6NjAwXSwKICAgICAgICAgICAgICAgICAnZXZlbnRfa2V5cyc6IGxpc3QoZXZlbnQua2V5cygpKSBpZiBpc2luc3RhbmNlKGV2ZW50LCBkaWN0KSBlbHNlIHN0cih0eXBlKGV2ZW50KSl9LAogICAgICAgICAgICAgICAgZW5zdXJlX2FzY2lpPUZhbHNlKSwgJ2FwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgnKQogICAgcmV0dXJuIHJ1bl91cGRhdGUoY29udGV4dCkK
+# -*- coding: utf-8 -*-
+"""阿里云函数计算 FC 入口（单文件自包含版）：定时更新 + HTTP 网页入口
+
+只依赖 Python 标准库；可直接把本文件全部内容粘贴到 FC 控制台「代码」在线编辑器，
+无需上传 ZIP、无需 oss_mini.py / oss2 / requirements.txt。
+
+一个函数挂三类触发器：
+  - 定时 15:35 / 16:40（北京时间）：跑 cloud_daily.py 增量更新，回写 OSS state/ 并发布 index.html
+  - HTTP 匿名 GET：直接返回 OSS 上的 index.html（手机打开 fcapp.run 默认域名即可看页面）
+  - HTTP GET /health：健康检查；/diag：诊断；?refresh=<REFRESH_TOKEN>：手动触发一次更新
+
+环境变量：
+  OSS_BUCKET       Bucket 名（如 wuhufupan）
+  OSS_ENDPOINT     同地域内网 Endpoint（如 oss-cn-shenzhen-internal.aliyuncs.com）
+  REFRESH_TOKEN    可选，设置后允许 ?refresh=<token> 触发更新
+  ALIBABA_CLOUD_ACCESS_KEY_ID / SECRET  可选；不填则用函数 RAM 角色的 STS 临时凭证
+"""
+import base64
+import email.utils
+import hashlib
+import hmac
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+WORK = '/tmp/limitup_work'
+
+# ---------------------------------------------------------------------------
+# 内嵌纯标准库 OSS V1 客户端（兼容 oss2 的 Bucket/Auth/StsAuth/ObjectIterator）
+# ---------------------------------------------------------------------------
+class _Credentials:
+    def __init__(self, ak, sk, token=None):
+        self.ak, self.sk, self.token = ak, sk, token
+
+
+def Auth(ak, sk):
+    return _Credentials(ak, sk, None)
+
+
+def StsAuth(ak, sk, token):
+    return _Credentials(ak, sk, token)
+
+
+class _ObjectResult:
+    def __init__(self, data):
+        self._data = data
+
+    def read(self):
+        return self._data
+
+
+class _Obj:
+    def __init__(self, key):
+        self.key = key
+
+
+_SUBRESOURCES = frozenset([
+    'acl', 'uploads', 'location', 'cors', 'logging', 'website', 'referer',
+    'lifecycle', 'delete', 'append', 'position', 'security-token', 'qos',
+    'stat', 'bucketInfo', 'objectInfo', 'objectMeta', 'restore', 'comp',
+    'status', 'symlink', 'callback', 'callback-var', 'tagging', 'encryption',
+    'versions', 'versioning', 'versionId', 'policy', 'requestPayment',
+    'x-oss-process', 'response-content-type', 'response-content-language',
+    'response-cache-control', 'response-expires', 'response-content-disposition',
+    'response-content-encoding', 'uploadId', 'partNumber', 'group', 'link',
+    'live', 'vod', 'startTime', 'endTime', 'style', 'styleName',
+    'continuation-token', 'inventory', 'inventoryId', 'worm', 'wormId',
+    'replication', 'cname', 'metaQuery', 'resourceGroup',
+])
+
+
+class Bucket:
+    def __init__(self, auth, endpoint, bucket_name, secure=False):
+        self.cred = auth
+        self.bucket = bucket_name
+        ep = endpoint.strip().rstrip('/')
+        if '://' in ep:
+            secure = ep.startswith('https://')
+            ep = ep.split('://', 1)[1]
+        self.host = '%s.%s' % (bucket_name, ep)
+        self.scheme = 'https' if secure else 'http'
+
+    def _sign(self, method, key, headers, params=None):
+        h = {k.lower(): str(v) for k, v in (headers or {}).items()}
+        if self.cred.token:
+            h['x-oss-security-token'] = self.cred.token
+        date = h.get('x-oss-date') or h.get('date') or email.utils.formatdate(usegmt=True)
+        h['date'] = date
+        canon_headers = ''.join('%s:%s\n' % (k, h[k])
+                                for k in sorted(h) if k.startswith('x-oss-'))
+        resource = '/%s/%s' % (self.bucket, key)
+        if params:
+            sub = sorted((k, v) for k, v in params.items()
+                         if v is not None and k in _SUBRESOURCES)
+            if sub:
+                resource += '?' + '&'.join(k + ('=' + str(v) if v else '') for k, v in sub)
+        string_to_sign = '\n'.join([
+            method, h.get('content-md5', ''), h.get('content-type', ''),
+            date, canon_headers + resource])
+        sig = base64.b64encode(hmac.new(self.cred.sk.encode('utf-8'),
+                                        string_to_sign.encode('utf-8'),
+                                        hashlib.sha1).digest()).decode('ascii')
+        h['authorization'] = 'OSS %s:%s' % (self.cred.ak, sig)
+        return h
+
+    def _request(self, method, key, data=None, headers=None, params=None, timeout=25):
+        path = '/' + urllib.parse.quote(key, safe='/-_.~')
+        url = '%s://%s%s' % (self.scheme, self.host, path)
+        if params:
+            url += '?' + urllib.parse.urlencode(params)
+        h = self._sign(method, key, headers, params)
+        if isinstance(data, str):
+            data = data.encode('utf-8')
+        req = urllib.request.Request(url, data=data, headers=h, method=method)
+        try:
+            return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            body = ''
+            try:
+                body = e.read().decode('utf-8', 'replace')[:600]
+            except Exception:
+                pass
+            code = msg = ''
+            try:
+                root = ET.fromstring(body)
+                code = root.findtext('Code') or ''
+                msg = root.findtext('Message') or ''
+            except Exception:
+                pass
+            raise RuntimeError('OSS HTTP %s %s (%s %s) Code=%s Message=%s'
+                               % (e.code, e.reason, method, path, code, msg or body[:200]))
+
+    def get_object(self, key):
+        r = self._request('GET', key)
+        return _ObjectResult(r.read())
+
+    def get_object_to_file(self, key, dst):
+        with open(dst, 'wb') as f:
+            f.write(self.get_object(key).read())
+
+    def put_object(self, key, content, headers=None):
+        h = dict(headers or {})
+        h.setdefault('Content-Type', 'application/octet-stream')
+        return self._request('PUT', key, data=content, headers=h)
+
+    def put_object_from_file(self, key, path):
+        return self.put_object(key, open(path, 'rb').read())
+
+
+def ObjectIterator(bucket, prefix='', max_keys=1000):
+    marker = ''
+    while True:
+        params = {'prefix': prefix, 'max-keys': max_keys}
+        if marker:
+            params['marker'] = marker
+        root = ET.fromstring(bucket._request('GET', '', params=params).read())
+        ns = ''
+        if root.tag.startswith('{'):
+            ns = root.tag.split('}')[0] + '}'
+        items = root.findall(ns + 'Contents')
+        for it in items:
+            k = it.findtext(ns + 'Key')
+            if k:
+                yield _Obj(k)
+        if root.findtext(ns + 'IsTruncated') != 'true':
+            break
+        marker = root.findtext(ns + 'NextMarker') or (items[-1].findtext(ns + 'Key') if items else '')
+        if not marker:
+            break
+
+
+oss2 = sys.modules[__name__]  # 使 run_update 中的 oss2.* 指向本文件内嵌实现
+# ---------------------------------------------------------------------------
+
+
+def log(*a):
+    print('[aliyun_fc]', *a, flush=True)
+
+
+def get_bucket(context):
+    bucket_name = os.environ['OSS_BUCKET']
+    endpoint = os.environ['OSS_ENDPOINT']
+    ak = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID')
+    sk = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_SECRET')
+    if ak and sk:
+        auth = Auth(ak, sk)
+    else:
+        cred = getattr(getattr(context, 'credentials', None), 'access_key_id', None)
+        if not cred:
+            raise RuntimeError('缺少 OSS 凭证：请为函数绑定 RAM 角色（含 OSS 权限）')
+        auth = StsAuth(cred, context.credentials.access_key_secret,
+                       context.credentials.security_token)
+    return Bucket(auth, endpoint, bucket_name)
+
+
+def resp(status, body, content_type='text/html; charset=utf-8'):
+    h = {'Content-Type': content_type,
+         'Cache-Control': 'no-cache, no-store, must-revalidate'}
+    return {'statusCode': status, 'headers': h, 'isBase64Encoded': False, 'body': body}
+
+
+def is_http_event(event):
+    return isinstance(event, dict) and ('httpMethod' in event or 'requestContext' in event
+                                        or 'rawPath' in event)
+
+
+def http_method_path(event):
+    """兼容 FC 3.0 内置运行时（requestContext.http）与 2.0（顶层字段）"""
+    rc = event.get('requestContext') or {}
+    h = rc.get('http') if isinstance(rc, dict) else None
+    h = h or {}
+    method = (event.get('httpMethod') or h.get('method') or 'GET').upper()
+    path = (h.get('path') or event.get('rawPath') or event.get('path') or '/')
+    return method, path
+
+
+def read_index(bucket):
+    """从 OSS 读取 index.html；本地代码包 site/index.html 兜底"""
+    try:
+        return bucket.get_object('index.html').read().decode('utf-8', 'replace')
+    except Exception as e:
+        log('OSS 读取 index.html 失败: %s' % str(e)[:200])
+    src = os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__)))
+    local = os.path.join(src, 'site', 'index.html')
+    if os.path.isfile(local):
+        return open(local, encoding='utf-8').read()
+    raise RuntimeError('OSS 与代码包中均无 index.html：' + str(e)[:200])
+
+
+def handle_http(event, context):
+    method, path = http_method_path(event)
+    query = event.get('queryParameters') or {}
+    log('HTTP', method, path)
+
+    if path in ('/health', '/healthz'):
+        return resp(200, json.dumps({'ok': True, 'service': 'limitup-premium-trend',
+                                     'mode': 'single-file'}),
+                    'application/json; charset=utf-8')
+    if path == '/diag':
+        info = {'ok': True, 'bucket': os.environ.get('OSS_BUCKET'),
+                'endpoint': os.environ.get('OSS_ENDPOINT'),
+                'has_ak': bool(os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID')),
+                'has_sts': bool(getattr(getattr(context, 'credentials', None), 'access_key_id', None)),
+                'code_dir': os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__))),
+                'files': os.listdir(os.environ.get('FC_CODE_DIR',
+                                                   os.path.dirname(os.path.abspath(__file__))))[:30]}
+        try:
+            b = get_bucket(context)
+            info['oss_index_bytes'] = len(b.get_object('index.html').read())
+            info['oss_get_ok'] = True
+        except Exception as e:
+            info['oss_get_ok'] = False
+            info['oss_get_error'] = str(e)[:300]
+        try:
+            b = get_bucket(context)
+            info['oss_list_count'] = len(list(ObjectIterator(b, prefix='state/')))
+            info['oss_list_ok'] = True
+        except Exception as e:
+            info['oss_list_ok'] = False
+            info['oss_list_error'] = str(e)[:300]
+        try:
+            b = get_bucket(context)
+            b.put_object('state/.diag_probe', b'ok')
+            info['oss_put_ok'] = True
+        except Exception as e:
+            info['oss_put_ok'] = False
+            info['oss_put_error'] = str(e)[:300]
+        info['oss_ok'] = info['oss_get_ok'] and info['oss_list_ok'] and info['oss_put_ok']
+        return resp(200, json.dumps(info, ensure_ascii=False), 'application/json; charset=utf-8')
+    if path == '/favicon.ico':
+        return resp(204, '')
+    if method not in ('GET', 'HEAD'):
+        return resp(405, 'Method Not Allowed', 'text/plain; charset=utf-8')
+
+    token = os.environ.get('REFRESH_TOKEN')
+    if token and query.get('refresh') == token:
+        try:
+            result = run_update(context)
+            return resp(200, json.dumps({'ok': True, **result}, ensure_ascii=False),
+                        'application/json; charset=utf-8')
+        except Exception as e:
+            log('refresh 失败:', repr(e))
+            return resp(500, json.dumps({'ok': False, 'error': str(e)[:400]}, ensure_ascii=False),
+                        'application/json; charset=utf-8')
+
+    bucket = get_bucket(context)
+    html = read_index(bucket)
+    return resp(200, '' if method == 'HEAD' else html)
+
+
+def run_update(context):
+    bucket = get_bucket(context)
+    t0 = time.time()
+    src = os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__)))
+    if not os.path.isfile(os.path.join(WORK, 'cloud_daily.py')):
+        if not os.path.isfile(os.path.join(src, 'cloud_daily.py')):
+            raise RuntimeError('代码包缺少 cloud_daily.py；当前为单文件网页入口模式，'
+                               '如需自动更新请上传完整 fc_bundle.zip')
+        shutil.copytree(src, WORK, dirs_exist_ok=True,
+                        ignore=shutil.ignore_patterns('.git', '.github', 'aliyun_handler.py'))
+        log('已从代码包初始化工作目录', WORK)
+
+    # 1. 从 OSS state/ 拉取上次运行状态（覆盖代码包种子）；权限不足时仍可用代码包种子继续
+    restored = 0
+    try:
+        for obj in ObjectIterator(bucket, prefix='state/'):
+            rel = obj.key[len('state/'):]
+            if not rel:
+                continue
+            dst = os.path.join(WORK, rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            bucket.get_object_to_file(obj.key, dst)
+            restored += 1
+        log('从 OSS 恢复状态文件', restored, '个')
+    except Exception as e:
+        log('⚠ 从 OSS 恢复 state/ 失败，改用代码包种子继续:', str(e)[:300])
+
+    # 2. 执行云端每日更新（内部含校验，失败即抛异常，不上传半截数据）
+    r = subprocess.run([sys.executable, 'cloud_daily.py'], cwd=WORK,
+                       capture_output=True, text=True, timeout=540)
+    for line in (r.stdout or '').strip().splitlines()[-12:]:
+        log(line)
+    if r.returncode != 0:
+        raise RuntimeError('cloud_daily.py 失败，未更新 OSS: ' + (r.stderr or r.stdout)[-800:])
+
+    # 3. 把本次变更的文件回写 OSS state/（按 mtime 筛选）
+    synced = 0
+    for root, dirs, files in os.walk(WORK):
+        dirs[:] = [d for d in dirs if d not in ('.git', '.github', '__pycache__', 'site')]
+        for fn in files:
+            p = os.path.join(root, fn)
+            if os.path.getmtime(p) < t0 - 2:
+                continue
+            rel = os.path.relpath(p, WORK).replace('\\', '/')
+            bucket.put_object_from_file('state/' + rel, p)
+            synced += 1
+    log('回写 OSS state/ 文件', synced, '个')
+
+    # 4. 发布页面（HTTP 入口直接从 OSS 读取，不依赖 OSS 公网默认域名）
+    content = open(os.path.join(WORK, 'site', 'index.html'), 'rb').read()
+    bucket.put_object('index.html', content,
+                      headers={'Content-Type': 'text/html; charset=utf-8',
+                               'Cache-Control': 'no-cache, no-store, must-revalidate'})
+    log('✓ 已发布 index.html 到 OSS, 耗时 %.1fs' % (time.time() - t0))
+    return {'status': 'ok', 'synced': synced, 'seconds': round(time.time() - t0, 1)}
+
+
+def handler(event, context):
+    # 兼容 FC 可能以字符串形式传入 JSON 事件的情况
+    if isinstance(event, (str, bytes)):
+        try:
+            event = json.loads(event.decode('utf-8') if isinstance(event, bytes) else event)
+        except Exception:
+            pass
+    if is_http_event(event):
+        try:
+            return handle_http(event, context)
+        except Exception as e:
+            log('HTTP 处理异常:', repr(e))
+            return resp(500, json.dumps(
+                {'ok': False, 'error': str(e)[:600],
+                 'event_keys': list(event.keys()) if isinstance(event, dict) else str(type(event))},
+                ensure_ascii=False), 'application/json; charset=utf-8')
+    return run_update(context)

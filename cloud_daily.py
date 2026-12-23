@@ -1,1 +1,102 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5LqR56uv5q+P5pel5pu05paw5Li75rWB56iL77yIR2l0SHViIEFjdGlvbnMgLyDku7vmhI8gTGludXgg5a6a5pe25Lu75Yqh5Z2H5Y+v6L+Q6KGM77yJCgrnuq/lhaznvZHlj5bmlbAgLT4g5aSN55So5pys5Zyw6YeN566X6ISa5pysIC0+IOeUn+aIkCBzaXRlL2luZGV4Lmh0bWzjgIIK5Lu75L2V5LiA5q2l5aSx6LSl56uL5Y2z6YCA5Ye677yM5LiN6YOo572y5Y2K5oiq5pWw5o2u44CCCiIiIgppbXBvcnQgb3MsIHN5cywganNvbiwgcmUsIGdsb2IsIHNodXRpbCwgc3VicHJvY2Vzcwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZXpvbmUsIHRpbWVkZWx0YQoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpvcy5jaGRpcihCQVNFKQpUWiA9IHRpbWV6b25lKHRpbWVkZWx0YShob3Vycz04KSkKV0lORE9XID0gNDAKSFRNTCA9IG9zLnBhdGguam9pbihCQVNFLCAnbGltaXR1cF9wcmVtaXVtX3RyZW5kLmh0bWwnKQpTSVRFID0gb3MucGF0aC5qb2luKEJBU0UsICdzaXRlJykKCmltcG9ydCBjbG91ZF9mZXRjaCBhcyBjZgoKCmRlZiBsb2coKmEpOgogICAgcHJpbnQoJ1tjbG91ZF9kYWlseV0nLCAqYSwgZmx1c2g9VHJ1ZSkKCgpkZWYgcnVuX3NjcmlwdChuYW1lLCAqYXJncyk6CiAgICByID0gc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBuYW1lXSArIGxpc3QoYXJncyksIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgdGltZW91dD02MDApCiAgICBpZiByLnJldHVybmNvZGUgIT0gMDoKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoJyVzIOWksei0pTogJXMnICUgKG5hbWUsIChyLnN0ZGVyciBvciByLnN0ZG91dClbLTYwMDpdKSkKICAgIG91dCA9IChyLnN0ZG91dCBvciAnJykuc3RyaXAoKS5zcGxpdGxpbmVzKCkKICAgIGxvZyhuYW1lLCBvdXRbLTFdIGlmIG91dCBlbHNlICdPSycpCiAgICByZXR1cm4gci5zdGRvdXQKCgpkZWYgaHRtbF9sYXRlc3RfZnVsbChjYWwpOgogICAgcyA9IG9wZW4oSFRNTCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCiAgICBtID0gcmUuc2VhcmNoKHIndmFyIGF1RGF0ZXMgPSAoXFsuKj9cXSk7JywgcywgcmUuUykKICAgIGlmIG5vdCBtOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign6aG16Z2i5Lit5om+5LiN5YiwIGF1RGF0ZXMnKQogICAgbWQgPSBqc29uLmxvYWRzKG0uZ3JvdXAoMSkpWy0xXQogICAgbWF0Y2hlcyA9IFtkIGZvciBkIGluIGNhbFstODA6XSBpZiBkWzU6XSA9PSBtZF0KICAgIGlmIG5vdCBtYXRjaGVzOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign5pel5Y6G5Lit5om+5LiN5Yiw572R6aG15pel5pyfICVzJyAlIG1kKQogICAgcmV0dXJuIG1hdGNoZXNbLTFdCgoKZGVmIG1haW4oKToKICAgIGxvZygnPT09IOS6keerr+avj+aXpeabtOaWsOW8gOWniyA9PT0nKQogICAgY2FsID0gY2YuYXBwZW5kX2NhbGVuZGFyKGNmLmxvYWRfY2FsKCkpCiAgICBsYXRlc3QgPSBjYWxbLTFdCiAgICBwcmV2X2h0bWwgPSBodG1sX2xhdGVzdF9mdWxsKGNhbCkKICAgIGxvZygn5pyA5paw5Lqk5piT5pelICVzIHwg572R6aG15b2T5YmNICVzJyAlIChsYXRlc3QsIHByZXZfaHRtbCkpCgogICAgbmV3X2RheXMgPSBbZCBmb3IgZCBpbiBjYWwgaWYgZCA+IHByZXZfaHRtbF0KICAgIGlmIG5ld19kYXlzOgogICAgICAgIGlkeCA9IHtkOiBpIGZvciBpLCBkIGluIGVudW1lcmF0ZShjYWwpfQogICAgICAgIGZvciBEIGluIG5ld19kYXlzOgogICAgICAgICAgICBjZi5mZXRjaF9kYXkoRCwgY2FsW2lkeFtEXSAtIDFdLCBjYWwpCiAgICAgICAgICAgIGxvZygn5bey6JC955uYICVzIOWOn+Wni+aVsOaNricgJSBEKQogICAgZWxzZToKICAgICAgICBsb2coJ+aXoOaWsOS6pOaYk+aXpe+8jOS7heWIt+aWsCBBREpTIC8g57qz5oyHIC8g5Ye65omL5p2h5Lu2JykKCiAgICBjZi53cml0ZV9hZGpzX2xhdGVzdChsYXRlc3QpCiAgICBjZi53cml0ZV9uYXNkYXEoKQoKICAgICMg5rua5Yqo56qX5Y+jCiAgICBheGlzID0gY2FsWy1XSU5ET1c6XQogICAgcHJldl9vZiA9IHtjYWxbaSArIDFdOiBjYWxbaV0gZm9yIGkgaW4gcmFuZ2UobGVuKGNhbCkgLSAxKX0KICAgIGxpbWl0dXBfZGF5cyA9IFtwcmV2X29mW2FdIGZvciBhIGluIGF4aXNdCiAgICBqc29uLmR1bXAoeydheGlzJzogYXhpcywgJ2xpbWl0dXBfZGF5cyc6IGxpbWl0dXBfZGF5c30sCiAgICAgICAgICAgICAgb3Blbihvcy5wYXRoLmpvaW4oQkFTRSwgJ193aW5kb3cuanNvbicpLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLCBlbnN1cmVfYXNjaWk9RmFsc2UpCiAgICBsb2coJ+eql+WPoyAlcyB+ICVzJyAlIChheGlzWzBdLCBheGlzWy0xXSkpCgogICAgIyDph43nrpcgKyDlhpnpobXpnaIKICAgIHJ1bl9zY3JpcHQoJ3JlY2FsY19jb3JlLnB5JykKICAgIHJ1bl9zY3JpcHQoJ2NhbGNfYXVjdGlvbl90b3A1X3dpbmQucHknKQogICAgcnVuX3NjcmlwdCgndXBkYXRlX2h0bWxfY29yZS5weScpCiAgICBydW5fc2NyaXB0KCd1cGRhdGVfaHRtbF93aW5kLnB5JykKICAgIHJ1bl9zY3JpcHQoJ21vcm5pbmdfdXBkYXRlLnB5JywgJy0tYWxpZ24nKQogICAgcnVuX3NjcmlwdCgndXBkYXRlX2FkanNfc2hvb3QucHknLCAnLS1pbmdlc3QnLCAnYWRqc19sYXRlc3QuanNvbicpCiAgICBydW5fc2NyaXB0KCd1cGRhdGVfdXBkb3duX2N1cnZlLnB5JykKCiAgICAjIOWujOaVtOaAp+agoemqjO+8muS4jemAmui/h+WImeaKpemUme+8jOmYu+atoumDqOe9sgogICAgcnVuX3NjcmlwdCgndmVyaWZ5X2RhaWx5LnB5JykKCiAgICBzID0gb3BlbihIVE1MLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKICAgIG0gPSByZS5zZWFyY2gocid2YXIgYXVEYXRlcyA9IChcWy4qP1xdKTsnLCBzLCByZS5TKQogICAgZmluYWxfbGF0ZXN0ID0ganNvbi5sb2FkcyhtLmdyb3VwKDEpKVstMV0KICAgIGlmIGZpbmFsX2xhdGVzdCAhPSBsYXRlc3RbNTpdOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign572R6aG15pyr5pelICVzICE9IOaXpeWOhiAlcycgJSAoZmluYWxfbGF0ZXN0LCBsYXRlc3RbNTpdKSkKCiAgICBvcy5tYWtlZGlycyhTSVRFLCBleGlzdF9vaz1UcnVlKQogICAgc2h1dGlsLmNvcHkoSFRNTCwgb3MucGF0aC5qb2luKFNJVEUsICdpbmRleC5odG1sJykpCiAgICBsb2coJ+KckyDlrozmiJDvvIzlt7LnlJ/miJAgc2l0ZS9pbmRleC5odG1s77yIJXPvvIknICUgbGF0ZXN0KQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICB0cnk6CiAgICAgICAgbWFpbigpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgbG9nKCfinJcg5aSx6LSlOiAlcycgJSBlKQogICAgICAgIGltcG9ydCB0cmFjZWJhY2sKICAgICAgICB0cmFjZWJhY2sucHJpbnRfZXhjKCkKICAgICAgICBzeXMuZXhpdCgxKQo=
+# -*- coding: utf-8 -*-
+"""云端每日更新主流程（GitHub Actions / 任意 Linux 定时任务均可运行）
+
+纯公网取数 -> 复用本地重算脚本 -> 生成 site/index.html。
+任何一步失败立即退出，不部署半截数据。
+"""
+import os, sys, json, re, glob, shutil, subprocess
+from datetime import datetime, timezone, timedelta
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+os.chdir(BASE)
+TZ = timezone(timedelta(hours=8))
+WINDOW = 40
+HTML = os.path.join(BASE, 'limitup_premium_trend.html')
+SITE = os.path.join(BASE, 'site')
+
+import cloud_fetch as cf
+
+
+def log(*a):
+    print('[cloud_daily]', *a, flush=True)
+
+
+def run_script(name, *args):
+    r = subprocess.run([sys.executable, name] + list(args), capture_output=True, text=True, timeout=600)
+    if r.returncode != 0:
+        raise RuntimeError('%s 失败: %s' % (name, (r.stderr or r.stdout)[-600:]))
+    out = (r.stdout or '').strip().splitlines()
+    log(name, out[-1] if out else 'OK')
+    return r.stdout
+
+
+def html_latest_full(cal):
+    s = open(HTML, encoding='utf-8').read()
+    m = re.search(r'var auDates = (\[.*?\]);', s, re.S)
+    if not m:
+        raise RuntimeError('页面中找不到 auDates')
+    md = json.loads(m.group(1))[-1]
+    matches = [d for d in cal[-80:] if d[5:] == md]
+    if not matches:
+        raise RuntimeError('日历中找不到网页日期 %s' % md)
+    return matches[-1]
+
+
+def main():
+    log('=== 云端每日更新开始 ===')
+    cal = cf.append_calendar(cf.load_cal())
+    latest = cal[-1]
+    prev_html = html_latest_full(cal)
+    log('最新交易日 %s | 网页当前 %s' % (latest, prev_html))
+
+    new_days = [d for d in cal if d > prev_html]
+    if new_days:
+        idx = {d: i for i, d in enumerate(cal)}
+        for D in new_days:
+            cf.fetch_day(D, cal[idx[D] - 1], cal)
+            log('已落盘 %s 原始数据' % D)
+    else:
+        log('无新交易日，仅刷新 ADJS / 纳指 / 出手条件')
+
+    cf.write_adjs_latest(latest)
+    cf.write_nasdaq()
+
+    # 滚动窗口
+    axis = cal[-WINDOW:]
+    prev_of = {cal[i + 1]: cal[i] for i in range(len(cal) - 1)}
+    limitup_days = [prev_of[a] for a in axis]
+    json.dump({'axis': axis, 'limitup_days': limitup_days},
+              open(os.path.join(BASE, '_window.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    log('窗口 %s ~ %s' % (axis[0], axis[-1]))
+
+    # 重算 + 写页面
+    run_script('recalc_core.py')
+    run_script('calc_auction_top5_wind.py')
+    run_script('update_html_core.py')
+    run_script('update_html_wind.py')
+    run_script('morning_update.py', '--align')
+    run_script('update_adjs_shoot.py', '--ingest', 'adjs_latest.json')
+    run_script('update_updown_curve.py')
+
+    # 完整性校验：不通过则报错，阻止部署
+    run_script('verify_daily.py')
+
+    s = open(HTML, encoding='utf-8').read()
+    m = re.search(r'var auDates = (\[.*?\]);', s, re.S)
+    final_latest = json.loads(m.group(1))[-1]
+    if final_latest != latest[5:]:
+        raise RuntimeError('网页末日 %s != 日历 %s' % (final_latest, latest[5:]))
+
+    os.makedirs(SITE, exist_ok=True)
+    shutil.copy(HTML, os.path.join(SITE, 'index.html'))
+    log('✓ 完成，已生成 site/index.html（%s）' % latest)
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except Exception as e:
+        log('✗ 失败: %s' % e)
+        import traceback
+        traceback.print_exc()
+        sys.exit(1)

@@ -1,1 +1,102 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi6Z2eU1TlhajluILlnLrmtqjlgZwv6LeM5YGc5a625pWw5puy57q/77ya6KGl6b2Q5pys5Zyw5rGg5pWw5o2u5bm25oqK5bqP5YiX5YaZ5YWl572R6aG1IiIiCmltcG9ydCBnbG9iLCBqc29uLCBvcywgcmUsIHN5cywgdGltZQpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQppbXBvcnQgZGFpbHlfdXBkYXRlIGFzIGR1CgpIVE1MID0gJ2xpbWl0dXBfcHJlbWl1bV90cmVuZC5odG1sJwpTRVJJRVMgPSAndXBkb3duX3Nlcmllcy5qc29uJwoKCmRlZiBub3N0X2NvdW50KGl0ZW1zKToKICAgIHNlZW4gPSBzZXQoKQogICAgbiA9IDAKICAgIGZvciB4IGluIGl0ZW1zOgogICAgICAgIGNvZGUgPSB4LmdldCgndGhzY29kZScpIG9yIHguZ2V0KCd0aWNrZXInKQogICAgICAgIGlmIGNvZGUgaW4gc2VlbjoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiAnU1QnIGluICh4LmdldCgnbmFtZScpIG9yICcnKS51cHBlcigpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHNlZW4uYWRkKGNvZGUpCiAgICAgICAgbiArPSAxCiAgICByZXR1cm4gbgoKCmRlZiBmZXRjaF9wb29sKGtpbmQsIEQsIHRhZyk6CiAgICAiIiJraW5kOiAnbGltaXQtdXAtcG9vbCcgfCAnbGltaXQtZG93bi1wb29sJzsg5bimMuasoemHjeivlSIiIgogICAgZCA9IERbNTpdCiAgICBwcmVmaXggPSAncG9vbCcgaWYga2luZCA9PSAnbGltaXQtdXAtcG9vbCcgZWxzZSAnZG93bicKICAgIGV4aXN0aW5nID0gZ2xvYi5nbG9iKCclc18lcyouanNvbicgJSAocHJlZml4LCBkKSkKICAgIGlmIGV4aXN0aW5nOgogICAgICAgIHJldHVybiBUcnVlCiAgICBsYXN0X2VyciA9IE5vbmUKICAgIGZvciBhdHRlbXB0IGluIHJhbmdlKDMpOgogICAgICAgIHRyeToKICAgICAgICAgICAgZmlyc3QgPSBkdS5ydW5fY2xpKFsnc3BlY2lhbCcsIGtpbmQsICctLWRhdGUtbXMnLCBzdHIoZHUubXNfb2YoRCkpLCAnLS1zaXplJywgJzIwMCddLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3V0cHV0PSclc18lcy5qc29uJyAlIChwcmVmaXgsIGQpKQogICAgICAgICAgICB0b3RhbCA9IGZpcnN0WydkYXRhJ11bJ3BhZ2luYXRpb24nXVsndG90YWwnXQogICAgICAgICAgICBwYWdlID0gMQogICAgICAgICAgICB3aGlsZSBwYWdlICogMjAwIDwgdG90YWw6CiAgICAgICAgICAgICAgICBwYWdlICs9IDEKICAgICAgICAgICAgICAgIGR1LnJ1bl9jbGkoWydzcGVjaWFsJywga2luZCwgJy0tZGF0ZS1tcycsIHN0cihkdS5tc19vZihEKSksICctLXNpemUnLCAnMjAwJywgJy0tcGFnZScsIHN0cihwYWdlKV0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dD0nJXNfJXNfcCVkLmpzb24nICUgKHByZWZpeCwgZCwgcGFnZSkpCiAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBsYXN0X2VyciA9IGUKICAgICAgICAgICAgaWYgYXR0ZW1wdCA8IDI6CiAgICAgICAgICAgICAgICB0aW1lLnNsZWVwKDAuNSkKICAgIHByaW50KCcgIOKaoCAlcyAlcyDmi4nlj5blpLHotKU6ICVzJyAlICh0YWcsIEQsIHN0cihsYXN0X2VycilbOjEyMF0pKQogICAgcmV0dXJuIEZhbHNlCgoKZGVmIGxvYWRfcG9vbF9maWxlcyhwcmVmaXgsIGQpOgogICAgaXRlbXMgPSBbXQogICAgZm9yIGYgaW4gc29ydGVkKGdsb2IuZ2xvYignJXNfJXMqLmpzb24nICUgKHByZWZpeCwgZCkpKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGl0ZW1zICs9IGpzb24ubG9hZChvcGVuKGYsIGVuY29kaW5nPSd1dGYtOCcpKVsnZGF0YSddWydpdGVtJ10KICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgbWFpbigpOgogICAgcyA9IG9wZW4oSFRNTCwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCiAgICBtID0gcmUuc2VhcmNoKHIndmFyIGFkanNEYXRlcyA9IChcWy4qP1xdKTsnLCBzLCByZS5TKQogICAgYXNzZXJ0IG0sICfmib7kuI3liLAgYWRqc0RhdGVzJwogICAgZGF0ZXMgPSBqc29uLmxvYWRzKG0uZ3JvdXAoMSkucmVwbGFjZSgiJyIsICciJykpCiAgICBjYWwgPSBkdS5nZXRfY2FsZW5kYXIoKQogICAgYnlfbWQgPSB7Y1s1Ol06IGMgZm9yIGMgaW4gY2FsfQogICAgZnVsbCA9IFtieV9tZFt4XSBmb3IgeCBpbiBkYXRlc10KICAgIG1pc3NpbmcgPSBbeCBmb3IgeCBpbiBkYXRlcyBpZiB4IG5vdCBpbiBieV9tZF0KICAgIGFzc2VydCBub3QgbWlzc2luZywgJ+aXpeacn+aYoOWwhOWksei0pTogJXMnICUgbWlzc2luZwoKICAgIGNhY2hlID0ganNvbi5sb2FkKG9wZW4oU0VSSUVTLCBlbmNvZGluZz0ndXRmLTgnKSkgaWYgb3MucGF0aC5leGlzdHMoU0VSSUVTKSBlbHNlIHt9CiAgICBmZXRjaGVkID0gMAogICAgZm9yIEQgaW4gZnVsbDoKICAgICAgICBkID0gRFs1Ol0KICAgICAgICBpZiBkIG5vdCBpbiBjYWNoZToKICAgICAgICAgICAgaWYgbm90IGZldGNoX3Bvb2woJ2xpbWl0LXVwLXBvb2wnLCBELCAn5rao5YGc5rGgJyk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBub3QgZmV0Y2hfcG9vbCgnbGltaXQtZG93bi1wb29sJywgRCwgJ+i3jOWBnOaxoCcpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgdXAgPSBub3N0X2NvdW50KGxvYWRfcG9vbF9maWxlcygncG9vbCcsIGQpKQogICAgICAgICAgICBkb3duID0gbm9zdF9jb3VudChsb2FkX3Bvb2xfZmlsZXMoJ2Rvd24nLCBkKSkKICAgICAgICAgICAgY2FjaGVbZF0gPSB7J3VwJzogdXAsICdkb3duJzogZG93bn0KICAgICAgICAgICAgZmV0Y2hlZCArPSAxCiAgICBqc29uLmR1bXAoY2FjaGUsIG9wZW4oU0VSSUVTLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0xLCBzb3J0X2tleXM9VHJ1ZSkKICAgIHVwX2FyciA9IFtjYWNoZS5nZXQoZCwge30pLmdldCgndXAnKSBmb3IgZCBpbiBkYXRlc10KICAgIGRvd25fYXJyID0gW2NhY2hlLmdldChkLCB7fSkuZ2V0KCdkb3duJykgZm9yIGQgaW4gZGF0ZXNdCiAgICBpZiBhbnkoeCBpcyBOb25lIGZvciB4IGluIHVwX2Fycikgb3IgYW55KHggaXMgTm9uZSBmb3IgeCBpbiBkb3duX2Fycik6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCfmtqjlgZwv6LeM5YGc5bqP5YiX5a2Y5Zyo57y65aSx5pel5pyfOiAlcycgJQogICAgICAgICAgICAgICAgICAgICAgICAgICBbZCBmb3IgZCwgdSwgdyBpbiB6aXAoZGF0ZXMsIHVwX2FyciwgZG93bl9hcnIpIGlmIHUgaXMgTm9uZSBvciB3IGlzIE5vbmVdKQogICAgcHJpbnQoJ+KckyDpnZ5TVOWFqOW4guWcuua2qOWBnC/ot4zlgZzluo/liJflsLHnu6o6ICVkIOaXpSwg5paw5aKe6KGl6b2QICVkIOaXpSwg5pyr5pelICVzIOa2qOWBnCAlZCAvIOi3jOWBnCAlZCcKICAgICAgICAgICUgKGxlbihkYXRlcyksIGZldGNoZWQsIGRhdGVzWy0xXSwgdXBfYXJyWy0xXSwgZG93bl9hcnJbLTFdKSkKCiAgICBzID0gcmUuc3ViKHIndmFyIHVkVXAgPSBcWy4qP1xdOycsICd2YXIgdWRVcCA9ICcgKyBqc29uLmR1bXBzKHVwX2FycikgKyAnOycsIHMsIGNvdW50PTEsIGZsYWdzPXJlLlMpCiAgICBzID0gcmUuc3ViKHIndmFyIHVkRG93biA9IFxbLio/XF07JywgJ3ZhciB1ZERvd24gPSAnICsganNvbi5kdW1wcyhkb3duX2FycikgKyAnOycsIHMsIGNvdW50PTEsIGZsYWdzPXJlLlMpCiAgICBvcGVuKEhUTUwsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKICAgIHByaW50KCfinJMg5bey5YaZ5YWl572R6aG1IHVkVXAgLyB1ZERvd24nKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+# -*- coding: utf-8 -*-
+"""非ST全市场涨停/跌停家数曲线：补齐本地池数据并把序列写入网页"""
+import glob, json, os, re, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import daily_update as du
+
+HTML = 'limitup_premium_trend.html'
+SERIES = 'updown_series.json'
+
+
+def nost_count(items):
+    seen = set()
+    n = 0
+    for x in items:
+        code = x.get('thscode') or x.get('ticker')
+        if code in seen:
+            continue
+        if 'ST' in (x.get('name') or '').upper():
+            continue
+        seen.add(code)
+        n += 1
+    return n
+
+
+def fetch_pool(kind, D, tag):
+    """kind: 'limit-up-pool' | 'limit-down-pool'; 带2次重试"""
+    d = D[5:]
+    prefix = 'pool' if kind == 'limit-up-pool' else 'down'
+    existing = glob.glob('%s_%s*.json' % (prefix, d))
+    if existing:
+        return True
+    last_err = None
+    for attempt in range(3):
+        try:
+            first = du.run_cli(['special', kind, '--date-ms', str(du.ms_of(D)), '--size', '200'],
+                               output='%s_%s.json' % (prefix, d))
+            total = first['data']['pagination']['total']
+            page = 1
+            while page * 200 < total:
+                page += 1
+                du.run_cli(['special', kind, '--date-ms', str(du.ms_of(D)), '--size', '200', '--page', str(page)],
+                           output='%s_%s_p%d.json' % (prefix, d, page))
+            return True
+        except Exception as e:
+            last_err = e
+            if attempt < 2:
+                time.sleep(0.5)
+    print('  ⚠ %s %s 拉取失败: %s' % (tag, D, str(last_err)[:120]))
+    return False
+
+
+def load_pool_files(prefix, d):
+    items = []
+    for f in sorted(glob.glob('%s_%s*.json' % (prefix, d))):
+        try:
+            items += json.load(open(f, encoding='utf-8'))['data']['item']
+        except Exception:
+            pass
+    return items
+
+
+def main():
+    s = open(HTML, encoding='utf-8').read()
+    m = re.search(r'var adjsDates = (\[.*?\]);', s, re.S)
+    assert m, '找不到 adjsDates'
+    dates = json.loads(m.group(1).replace("'", '"'))
+    cal = du.get_calendar()
+    by_md = {c[5:]: c for c in cal}
+    full = [by_md[x] for x in dates]
+    missing = [x for x in dates if x not in by_md]
+    assert not missing, '日期映射失败: %s' % missing
+
+    cache = json.load(open(SERIES, encoding='utf-8')) if os.path.exists(SERIES) else {}
+    fetched = 0
+    for D in full:
+        d = D[5:]
+        if d not in cache:
+            if not fetch_pool('limit-up-pool', D, '涨停池'):
+                continue
+            if not fetch_pool('limit-down-pool', D, '跌停池'):
+                continue
+            up = nost_count(load_pool_files('pool', d))
+            down = nost_count(load_pool_files('down', d))
+            cache[d] = {'up': up, 'down': down}
+            fetched += 1
+    json.dump(cache, open(SERIES, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+    up_arr = [cache.get(d, {}).get('up') for d in dates]
+    down_arr = [cache.get(d, {}).get('down') for d in dates]
+    if any(x is None for x in up_arr) or any(x is None for x in down_arr):
+        raise RuntimeError('涨停/跌停序列存在缺失日期: %s' %
+                           [d for d, u, w in zip(dates, up_arr, down_arr) if u is None or w is None])
+    print('✓ 非ST全市场涨停/跌停序列就绪: %d 日, 新增补齐 %d 日, 末日 %s 涨停 %d / 跌停 %d'
+          % (len(dates), fetched, dates[-1], up_arr[-1], down_arr[-1]))
+
+    s = re.sub(r'var udUp = \[.*?\];', 'var udUp = ' + json.dumps(up_arr) + ';', s, count=1, flags=re.S)
+    s = re.sub(r'var udDown = \[.*?\];', 'var udDown = ' + json.dumps(down_arr) + ';', s, count=1, flags=re.S)
+    open(HTML, 'w', encoding='utf-8').write(s)
+    print('✓ 已写入网页 udUp / udDown')
+
+
+if __name__ == '__main__':
+    main()

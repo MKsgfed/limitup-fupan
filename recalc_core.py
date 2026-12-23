@@ -1,1 +1,167 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5Yqo5oCB6YeN566X5Y2h54mHMS8yLzM6IOW8gOebmOa6ouS7tyArIOWwgeadv+eOhyArIOWIhuWxguWwgeadv+eOhy/mmYvnuqfnjocK5pel5pyf56qX5Y+j5LuOIF93aW5kb3cuanNvbiDor7vlj5Yo55SxIGRhaWx5X3VwZGF0ZS5weSDnlJ/miJApLCDkuI3lho3noaznvJbnoIHjgIIKIiIiCmltcG9ydCBqc29uLCBnbG9iLCBzdGF0aXN0aWNzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lem9uZSwgdGltZWRlbHRhCgpUWiA9IHRpbWV6b25lKHRpbWVkZWx0YShob3Vycz04KSkKCgpkZWYgYmoobXMpOgogICAgcmV0dXJuIGRhdGV0aW1lLmZyb210aW1lc3RhbXAobXMgLyAxMDAwLCBUWikuc3RyZnRpbWUoJyVZLSVtLSVkJykKCgpkZWYgaXNfbWFpbmJvYXJkKHQsIG5hbWUpOgogICAgaWYgJ1NUJyBpbiBuYW1lLnVwcGVyKCk6IHJldHVybiBGYWxzZQogICAgaWYgdC5zdGFydHN3aXRoKCgnMzAwJywgJzMwMScsICc2ODgnLCAnNDMnLCAnODMnLCAnODcnLCAnOTInKSk6IHJldHVybiBGYWxzZQogICAgcmV0dXJuIHQuc3RhcnRzd2l0aCgoJzYwMCcsICc2MDEnLCAnNjAzJywgJzYwNScsICcwMDAnLCAnMDAxJywgJzAwMicsICcwMDMnKSkKCgpkZWYgaXNfYWxsX25vc3QodCwgbmFtZSk6CiAgICAiIiLlhajluILlnLoo5rKq5rex5Li75p2/L+WIm+S4muadvy/np5HliJvmnb8v5YyX5Lqk5omAKSwg5LuF5YmU6ZmkIFNUIiIiCiAgICByZXR1cm4gJ1NUJyBub3QgaW4gbmFtZS51cHBlcigpCgoKZGVmIGxvYWQocHJlZml4LCBkKToKICAgIGl0ZW1zID0gW10KICAgIGZvciBmIGluIGdsb2IuZ2xvYignJXNfJXMqLmpzb24nICUgKHByZWZpeCwgZCkpOgogICAgICAgIHRyeToKICAgICAgICAgICAgaXRlbXMgKz0ganNvbi5sb2FkKG9wZW4oZiwgZW5jb2Rpbmc9J3V0Zi04JykpWydkYXRhJ11bJ2l0ZW0nXQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKICAgIHNlZW4gPSBzZXQoKTsgb3V0ID0gW10KICAgIGZvciB4IGluIGl0ZW1zOgogICAgICAgIGlmIHhbJ3Roc2NvZGUnXSBpbiBzZWVuOiBjb250aW51ZQogICAgICAgIHNlZW4uYWRkKHhbJ3Roc2NvZGUnXSk7IG91dC5hcHBlbmQoeCkKICAgIHJldHVybiBvdXQKCgpkZWYgbG9hZF9iYXJzKCk6CiAgICBiYXJzID0ge30KICAgIGZvciBwYXQgaW4gWydtYl9oaXN0XyouanNvbicsICdtYmhfbmV3XyouanNvbicsICdtYmhfYWRkXyouanNvbicsICdrX25ld18qLmpzb24nXToKICAgICAgICBmb3IgZiBpbiBnbG9iLmdsb2IocGF0KToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZCA9IGpzb24ubG9hZChvcGVuKGYsIGVuY29kaW5nPSd1dGYtOCcpKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgaWYgbm90IGQuZ2V0KCdvaycpOiBjb250aW51ZQogICAgICAgICAgICBmb3IgZyBpbiBkWydkYXRhJ11bJ2l0ZW0nXToKICAgICAgICAgICAgICAgIGN1ciA9IGJhcnMuc2V0ZGVmYXVsdChnWyd0aHNjb2RlJ10sIHt9KQogICAgICAgICAgICAgICAgZm9yIGIgaW4gZ1snaXRlbSddOgogICAgICAgICAgICAgICAgICAgIGN1cltiaihiWydkYXRlX21zJ10pXSA9IGIKICAgIHJldHVybiBiYXJzCgoKd2luID0ganNvbi5sb2FkKG9wZW4oJ193aW5kb3cuanNvbicsIGVuY29kaW5nPSd1dGYtOCcpKQpjYWwgPSBqc29uLmxvYWQob3BlbignY2FsX3Byb2JlLmpzb24nLCBlbmNvZGluZz0ndXRmLTgnKSlbJ2RhdGEnXVsnaXRlbSddCmNhbCA9IFtiaihiWydkYXRlX21zJ10pIGZvciBiIGluIGNhbF0KaWR4ID0ge2Q6IGkgZm9yIGksIGQgaW4gZW51bWVyYXRlKGNhbCl9Cm1kX3RvX2Z1bGwgPSB7fQpmb3IgZCBpbiBjYWw6CiAgICBtZF90b19mdWxsW2RbNTpdXSA9IGQgICAjIOWQjuWHuueOsOeahOimhuebluWFiOWHuueOsOeahCwg6YG/5YWN6Leo5bm0IE1NLUREIOatp+S5iQoKCmRlZiBmdWxsX2RhdGUoeCk6CiAgICByZXR1cm4geCBpZiBsZW4oeCkgPiA1IGVsc2UgbWRfdG9fZnVsbC5nZXQoeCwgeCkKCgpheGlzID0gW2Z1bGxfZGF0ZSh4KSBmb3IgeCBpbiB3aW5bJ2F4aXMnXV0gICAgICAgICAgICAgIyDmuqLku7fml6Uv5bCB5p2/5pelL+ernuS7t+aXpei9tCAoWVlZWS1NTS1ERCkKbGltaXR1cF9kYXlzID0gW2Z1bGxfZGF0ZSh4KSBmb3IgeCBpbiB3aW5bJ2xpbWl0dXBfZGF5cyddXSAgICMg5rao5YGc5pelIChZWVlZLU1NLUREKQpiYXJzID0gbG9hZF9iYXJzKCkKCiMgPT09PT0g5Y2h54mHMTog5byA55uY5rqi5Lu3ID09PT09CnNlcmllcyA9IFtdCmZvciBELCBUIGluIHppcChheGlzLCBsaW1pdHVwX2RheXMpOgogICAgcG9vbCA9IGxvYWQoJ3Bvb2wnLCBUWzU6XSkKICAgIHBjdHMgPSBbXQogICAgZm9yIHggaW4gcG9vbDoKICAgICAgICBpZiBub3QgaXNfbWFpbmJvYXJkKHhbJ3RpY2tlciddLCB4WyduYW1lJ10pOiBjb250aW51ZQogICAgICAgIGIgPSBiYXJzLmdldCh4Wyd0aHNjb2RlJ10sIHt9KQogICAgICAgIGswLCBrMSA9IGIuZ2V0KFQpLCBiLmdldChEKQogICAgICAgIGlmIG5vdCBrMCBvciBub3QgazE6IGNvbnRpbnVlCiAgICAgICAgcGN0cy5hcHBlbmQoKGsxWydvcGVuX3ByaWNlJ10gLyBrMFsnY2xvc2VfcHJpY2UnXSAtIDEpICogMTAwKQogICAgaWYgbm90IHBjdHM6CiAgICAgICAgc2VyaWVzLmFwcGVuZCh7J1QnOiBULCAnVDEnOiBELCAnbic6IDAsICdtZWRpYW4nOiBOb25lLCAncHN0ZGV2JzogTm9uZX0pCiAgICAgICAgY29udGludWUKICAgIHNlcmllcy5hcHBlbmQoeydUJzogVCwgJ1QxJzogRCwgJ24nOiBsZW4ocGN0cyksCiAgICAgICAgICAgICAgICAgICAnbWVkaWFuJzogcm91bmQoc3RhdGlzdGljcy5tZWRpYW4ocGN0cyksIDQpLAogICAgICAgICAgICAgICAgICAgJ3BzdGRldic6IHJvdW5kKHN0YXRpc3RpY3MucHN0ZGV2KHBjdHMpLCA0KX0pCmpzb24uZHVtcChzZXJpZXMsIG9wZW4oJ3Nlcmllc180MC5qc29uJywgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKcHJpbnQoJ3Nlcmllc180MC5qc29uOicsIGxlbihzZXJpZXMpLCAn6aaWJywgc2VyaWVzWzBdWydUJ10sICfmnKsnLCBzZXJpZXNbLTFdWydUJ10pCgojID09PT09IOWNoeeJhzI6IOWwgeadv+eOhyAo5YWo5biC5Zy66Z2eU1Tlj6PlvoQsIOS4juWNoeeJhzMv5pmL57qn546H5LiA6Ie0KSA9PT09PQpzZWFsID0gW10KZm9yIEQgaW4gYXhpczoKICAgIGQgPSBEWzU6XQogICAgdXAgPSBbeCBmb3IgeCBpbiBsb2FkKCdwb29sJywgZCkgaWYgaXNfYWxsX25vc3QoeFsndGlja2VyJ10sIHhbJ25hbWUnXSldCiAgICBiayA9IFt4IGZvciB4IGluIGxvYWQoJ2JyZWFrJywgZCkgaWYgaXNfYWxsX25vc3QoeFsndGlja2VyJ10sIHhbJ25hbWUnXSldCiAgICBsdSwgbGIgPSBsZW4odXApLCBsZW4oYmspCiAgICBzZWFsLmFwcGVuZCh7J0QnOiBELCAnbHUnOiBsdSwgJ2JyZWFrJzogbGIsICd0b3VjaGVkJzogbHUgKyBsYiwKICAgICAgICAgICAgICAgICAnc2VhbF9yYXRlJzogcm91bmQobHUgLyAobHUgKyBsYikgKiAxMDAsIDQpIGlmIChsdSArIGxiKSBlbHNlIDB9KQpqc29uLmR1bXAoc2VhbCwgb3Blbignc2VhbHJhdGVfNDAuanNvbicsICd3JywgZW5jb2Rpbmc9J3V0Zi04JyksIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCnByaW50KCdzZWFscmF0ZV80MC5qc29uOicsIGxlbihzZWFsKSwgJ+mmlicsIHNlYWxbMF1bJ0QnXSwgJ+acqycsIHNlYWxbLTFdWydEJ10pCgojID09PT09IOWNoeeJhzM6IOWIhuWxguWwgeadv+eOhyArIOaZi+e6p+eOhyAo57uf5LiA5YWo5biC5Zy66Z2eU1Tlj6PlvoQpID09PT09CmJvYXJkID0gW10KZm9yIEQgaW4gYXhpczoKICAgIGQgPSBEWzU6XQogICAgcHJldiA9IGNhbFtpZHhbRF0gLSAxXQogICAgcHJldl9kID0gcHJldls1Ol0KICAgIHVwID0gW3ggZm9yIHggaW4gbG9hZCgncG9vbCcsIGQpIGlmIGlzX2FsbF9ub3N0KHhbJ3RpY2tlciddLCB4WyduYW1lJ10pXQogICAgc2VhbF9jbnQgPSB7MTogMCwgMjogMCwgMzogMH0KICAgIGZvciB4IGluIHVwOgogICAgICAgIGMgPSB4LmdldCgnY29udGludWVfZGF5X2NudCcpCiAgICAgICAgaWYgYyBpbiBzZWFsX2NudDogc2VhbF9jbnRbY10gKz0gMQogICAgcHJldl91cCA9IFt4IGZvciB4IGluIGxvYWQoJ3Bvb2wnLCBwcmV2X2QpIGlmIGlzX2FsbF9ub3N0KHhbJ3RpY2tlciddLCB4WyduYW1lJ10pXQogICAgcHJldl9wb29sID0ge3hbJ3Roc2NvZGUnXTogeC5nZXQoJ2NvbnRpbnVlX2RheV9jbnQnKSBmb3IgeCBpbiBwcmV2X3VwfQogICAgZmlyc3RfY250ID0gc3VtKDEgZm9yIHggaW4gcHJldl91cCBpZiB4LmdldCgnY29udGludWVfZGF5X2NudCcpID09IDEpCiAgICB0d29fY250ID0gc3VtKDEgZm9yIHggaW4gcHJldl91cCBpZiB4LmdldCgnY29udGludWVfZGF5X2NudCcpID09IDIpCiAgICBiayA9IFt4IGZvciB4IGluIGxvYWQoJ2JyZWFrJywgZCkgaWYgaXNfYWxsX25vc3QoeFsndGlja2VyJ10sIHhbJ25hbWUnXSldCiAgICBicmVha19jbnQgPSB7MTogMCwgMjogMCwgMzogMH0KICAgIGZvciB4IGluIGJrOgogICAgICAgIHBjID0gcHJldl9wb29sLmdldCh4Wyd0aHNjb2RlJ10sIDApCiAgICAgICAgaWYgcGMgPT0gMDogYnJlYWtfY250WzFdICs9IDEKICAgICAgICBlbGlmIHBjID09IDE6IGJyZWFrX2NudFsyXSArPSAxCiAgICAgICAgZWxpZiBwYyA9PSAyOiBicmVha19jbnRbM10gKz0gMQogICAgZGVmIHJhdGUoayk6CiAgICAgICAgdCA9IHNlYWxfY250W2tdICsgYnJlYWtfY250W2tdCiAgICAgICAgcmV0dXJuIHJvdW5kKHNlYWxfY250W2tdIC8gdCAqIDEwMCwgMikgaWYgdCA+IDAgZWxzZSBOb25lCiAgICByMSwgcjIsIHIzID0gcmF0ZSgxKSwgcmF0ZSgyKSwgcmF0ZSgzKQogICAgIyDmmYvnuqfnjoc6IOmmluadvy0+MuadvywgMuadvy0+M+advwogICAgYzIgPSBzZWFsX2NudFsyXSAgICMg5LuK5pelMuadv+aVsAogICAgYzMgPSBzZWFsX2NudFszXSAgICMg5LuK5pelM+adv+aVsAogICAgcjEyID0gcm91bmQoYzIgLyBmaXJzdF9jbnQgKiAxMDAsIDIpIGlmIGZpcnN0X2NudCA+IDAgZWxzZSBOb25lCiAgICByMjMgPSByb3VuZChjMyAvIHR3b19jbnQgKiAxMDAsIDIpIGlmIHR3b19jbnQgPiAwIGVsc2UgTm9uZQogICAgYm9hcmQuYXBwZW5kKHsnRCc6IEQsICdwcmV2JzogcHJldiwgJ3RvdGFsJzogbGVuKHVwKSwKICAgICAgICAgICAgICAgICAgJ3MxJzogc2VhbF9jbnRbMV0sICdiMSc6IGJyZWFrX2NudFsxXSwgJ3IxJzogcjEsCiAgICAgICAgICAgICAgICAgICdzMic6IHNlYWxfY250WzJdLCAnYjInOiBicmVha19jbnRbMl0sICdyMic6IHIyLAogICAgICAgICAgICAgICAgICAnczMnOiBzZWFsX2NudFszXSwgJ2IzJzogYnJlYWtfY250WzNdLCAncjMnOiByM30pCiAgICAjIHByb21vdGlvbiDljZXni6zlrZgKanNvbi5kdW1wKGJvYXJkLCBvcGVuKCdib2FyZF9zZWFscmF0ZV80MC5qc29uJywgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKCiMg5pmL57qn546HKOS7peWPiuacrOWPo+W+hOS4i+eahOmmluadv+Wwgeadv+eOh+WPgueFpyk6IOWFqOW4guWcuuS4jeWQqyBTVCwg5Li75p2/L+WIm+S4mi/np5HliJsv5YyX5Lqk5YWo6K6h5YWlCnByb21vID0gW10KZm9yIEQgaW4gYXhpczoKICAgIGQgPSBEWzU6XQogICAgcHJldiA9IGNhbFtpZHhbRF0gLSAxXQogICAgcHJldl9kID0gcHJldls1Ol0KICAgIHByZXZfdXAgPSBbeCBmb3IgeCBpbiBsb2FkKCdwb29sJywgcHJldl9kKSBpZiBpc19hbGxfbm9zdCh4Wyd0aWNrZXInXSwgeFsnbmFtZSddKV0KICAgIHByZXZfcG9vbCA9IHt4Wyd0aHNjb2RlJ106IHguZ2V0KCdjb250aW51ZV9kYXlfY250JykgZm9yIHggaW4gcHJldl91cH0KICAgIGZpcnN0X2NudCA9IHN1bSgxIGZvciB4IGluIHByZXZfdXAgaWYgeC5nZXQoJ2NvbnRpbnVlX2RheV9jbnQnKSA9PSAxKQogICAgdHdvX2NudCA9IHN1bSgxIGZvciB4IGluIHByZXZfdXAgaWYgeC5nZXQoJ2NvbnRpbnVlX2RheV9jbnQnKSA9PSAyKQogICAgdXAgPSBbeCBmb3IgeCBpbiBsb2FkKCdwb29sJywgZCkgaWYgaXNfYWxsX25vc3QoeFsndGlja2VyJ10sIHhbJ25hbWUnXSldCiAgICBjMiA9IHN1bSgxIGZvciB4IGluIHVwIGlmIHguZ2V0KCdjb250aW51ZV9kYXlfY250JykgPT0gMikKICAgIGMzID0gc3VtKDEgZm9yIHggaW4gdXAgaWYgeC5nZXQoJ2NvbnRpbnVlX2RheV9jbnQnKSA9PSAzKQogICAgczEgPSBzdW0oMSBmb3IgeCBpbiB1cCBpZiB4LmdldCgnY29udGludWVfZGF5X2NudCcpID09IDEpCiAgICBiayA9IFt4IGZvciB4IGluIGxvYWQoJ2JyZWFrJywgZCkgaWYgaXNfYWxsX25vc3QoeFsndGlja2VyJ10sIHhbJ25hbWUnXSldCiAgICBiMSA9IHN1bSgxIGZvciB4IGluIGJrIGlmIHByZXZfcG9vbC5nZXQoeFsndGhzY29kZSddLCAwKSA9PSAwKQogICAgcHJvbW8uYXBwZW5kKHsnRCc6IEQsICdwcmV2JzogcHJldiwgJ3RvdGFsJzogbGVuKHVwKSwKICAgICAgICAgICAgICAgICAgJ3AxJzogZmlyc3RfY250LCAnYzInOiBjMiwKICAgICAgICAgICAgICAgICAgJ3AyJzogdHdvX2NudCwgJ2MzJzogYzMsCiAgICAgICAgICAgICAgICAgICdzMSc6IHMxLCAnYjEnOiBiMSwKICAgICAgICAgICAgICAgICAgJ3IxMic6IHJvdW5kKGMyIC8gZmlyc3RfY250ICogMTAwLCAyKSBpZiBmaXJzdF9jbnQgZWxzZSAwLAogICAgICAgICAgICAgICAgICAncjIzJzogcm91bmQoYzMgLyB0d29fY250ICogMTAwLCAyKSBpZiB0d29fY250IGVsc2UgMCwKICAgICAgICAgICAgICAgICAgJ3IxJzogcm91bmQoczEgLyAoczEgKyBiMSkgKiAxMDAsIDIpIGlmIChzMSArIGIxKSBlbHNlIE5vbmV9KQpqc29uLmR1bXAocHJvbW8sIG9wZW4oJ3Byb21vdGlvbl80MC5qc29uJywgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKcHJpbnQoJ2JvYXJkL3Byb21vOicsIGxlbihib2FyZCksICfpppYnLCBib2FyZFswXVsnRCddLCAn5pyrJywgYm9hcmRbLTFdWydEJ10pCg==
+# -*- coding: utf-8 -*-
+"""动态重算卡片1/2/3: 开盘溢价 + 封板率 + 分层封板率/晋级率
+日期窗口从 _window.json 读取(由 daily_update.py 生成), 不再硬编码。
+"""
+import json, glob, statistics
+from datetime import datetime, timezone, timedelta
+
+TZ = timezone(timedelta(hours=8))
+
+
+def bj(ms):
+    return datetime.fromtimestamp(ms / 1000, TZ).strftime('%Y-%m-%d')
+
+
+def is_mainboard(t, name):
+    if 'ST' in name.upper(): return False
+    if t.startswith(('300', '301', '688', '43', '83', '87', '92')): return False
+    return t.startswith(('600', '601', '603', '605', '000', '001', '002', '003'))
+
+
+def is_all_nost(t, name):
+    """全市场(沪深主板/创业板/科创板/北交所), 仅剔除 ST"""
+    return 'ST' not in name.upper()
+
+
+def load(prefix, d):
+    items = []
+    for f in glob.glob('%s_%s*.json' % (prefix, d)):
+        try:
+            items += json.load(open(f, encoding='utf-8'))['data']['item']
+        except Exception:
+            pass
+    seen = set(); out = []
+    for x in items:
+        if x['thscode'] in seen: continue
+        seen.add(x['thscode']); out.append(x)
+    return out
+
+
+def load_bars():
+    bars = {}
+    for pat in ['mb_hist_*.json', 'mbh_new_*.json', 'mbh_add_*.json', 'k_new_*.json']:
+        for f in glob.glob(pat):
+            try:
+                d = json.load(open(f, encoding='utf-8'))
+            except Exception:
+                continue
+            if not d.get('ok'): continue
+            for g in d['data']['item']:
+                cur = bars.setdefault(g['thscode'], {})
+                for b in g['item']:
+                    cur[bj(b['date_ms'])] = b
+    return bars
+
+
+win = json.load(open('_window.json', encoding='utf-8'))
+cal = json.load(open('cal_probe.json', encoding='utf-8'))['data']['item']
+cal = [bj(b['date_ms']) for b in cal]
+idx = {d: i for i, d in enumerate(cal)}
+md_to_full = {}
+for d in cal:
+    md_to_full[d[5:]] = d   # 后出现的覆盖先出现的, 避免跨年 MM-DD 歧义
+
+
+def full_date(x):
+    return x if len(x) > 5 else md_to_full.get(x, x)
+
+
+axis = [full_date(x) for x in win['axis']]             # 溢价日/封板日/竞价日轴 (YYYY-MM-DD)
+limitup_days = [full_date(x) for x in win['limitup_days']]   # 涨停日 (YYYY-MM-DD)
+bars = load_bars()
+
+# ===== 卡片1: 开盘溢价 =====
+series = []
+for D, T in zip(axis, limitup_days):
+    pool = load('pool', T[5:])
+    pcts = []
+    for x in pool:
+        if not is_mainboard(x['ticker'], x['name']): continue
+        b = bars.get(x['thscode'], {})
+        k0, k1 = b.get(T), b.get(D)
+        if not k0 or not k1: continue
+        pcts.append((k1['open_price'] / k0['close_price'] - 1) * 100)
+    if not pcts:
+        series.append({'T': T, 'T1': D, 'n': 0, 'median': None, 'pstdev': None})
+        continue
+    series.append({'T': T, 'T1': D, 'n': len(pcts),
+                   'median': round(statistics.median(pcts), 4),
+                   'pstdev': round(statistics.pstdev(pcts), 4)})
+json.dump(series, open('series_40.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print('series_40.json:', len(series), '首', series[0]['T'], '末', series[-1]['T'])
+
+# ===== 卡片2: 封板率 (全市场非ST口径, 与卡片3/晋级率一致) =====
+seal = []
+for D in axis:
+    d = D[5:]
+    up = [x for x in load('pool', d) if is_all_nost(x['ticker'], x['name'])]
+    bk = [x for x in load('break', d) if is_all_nost(x['ticker'], x['name'])]
+    lu, lb = len(up), len(bk)
+    seal.append({'D': D, 'lu': lu, 'break': lb, 'touched': lu + lb,
+                 'seal_rate': round(lu / (lu + lb) * 100, 4) if (lu + lb) else 0})
+json.dump(seal, open('sealrate_40.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print('sealrate_40.json:', len(seal), '首', seal[0]['D'], '末', seal[-1]['D'])
+
+# ===== 卡片3: 分层封板率 + 晋级率 (统一全市场非ST口径) =====
+board = []
+for D in axis:
+    d = D[5:]
+    prev = cal[idx[D] - 1]
+    prev_d = prev[5:]
+    up = [x for x in load('pool', d) if is_all_nost(x['ticker'], x['name'])]
+    seal_cnt = {1: 0, 2: 0, 3: 0}
+    for x in up:
+        c = x.get('continue_day_cnt')
+        if c in seal_cnt: seal_cnt[c] += 1
+    prev_up = [x for x in load('pool', prev_d) if is_all_nost(x['ticker'], x['name'])]
+    prev_pool = {x['thscode']: x.get('continue_day_cnt') for x in prev_up}
+    first_cnt = sum(1 for x in prev_up if x.get('continue_day_cnt') == 1)
+    two_cnt = sum(1 for x in prev_up if x.get('continue_day_cnt') == 2)
+    bk = [x for x in load('break', d) if is_all_nost(x['ticker'], x['name'])]
+    break_cnt = {1: 0, 2: 0, 3: 0}
+    for x in bk:
+        pc = prev_pool.get(x['thscode'], 0)
+        if pc == 0: break_cnt[1] += 1
+        elif pc == 1: break_cnt[2] += 1
+        elif pc == 2: break_cnt[3] += 1
+    def rate(k):
+        t = seal_cnt[k] + break_cnt[k]
+        return round(seal_cnt[k] / t * 100, 2) if t > 0 else None
+    r1, r2, r3 = rate(1), rate(2), rate(3)
+    # 晋级率: 首板->2板, 2板->3板
+    c2 = seal_cnt[2]   # 今日2板数
+    c3 = seal_cnt[3]   # 今日3板数
+    r12 = round(c2 / first_cnt * 100, 2) if first_cnt > 0 else None
+    r23 = round(c3 / two_cnt * 100, 2) if two_cnt > 0 else None
+    board.append({'D': D, 'prev': prev, 'total': len(up),
+                  's1': seal_cnt[1], 'b1': break_cnt[1], 'r1': r1,
+                  's2': seal_cnt[2], 'b2': break_cnt[2], 'r2': r2,
+                  's3': seal_cnt[3], 'b3': break_cnt[3], 'r3': r3})
+    # promotion 单独存
+json.dump(board, open('board_sealrate_40.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+
+# 晋级率(以及本口径下的首板封板率参照): 全市场不含 ST, 主板/创业/科创/北交全计入
+promo = []
+for D in axis:
+    d = D[5:]
+    prev = cal[idx[D] - 1]
+    prev_d = prev[5:]
+    prev_up = [x for x in load('pool', prev_d) if is_all_nost(x['ticker'], x['name'])]
+    prev_pool = {x['thscode']: x.get('continue_day_cnt') for x in prev_up}
+    first_cnt = sum(1 for x in prev_up if x.get('continue_day_cnt') == 1)
+    two_cnt = sum(1 for x in prev_up if x.get('continue_day_cnt') == 2)
+    up = [x for x in load('pool', d) if is_all_nost(x['ticker'], x['name'])]
+    c2 = sum(1 for x in up if x.get('continue_day_cnt') == 2)
+    c3 = sum(1 for x in up if x.get('continue_day_cnt') == 3)
+    s1 = sum(1 for x in up if x.get('continue_day_cnt') == 1)
+    bk = [x for x in load('break', d) if is_all_nost(x['ticker'], x['name'])]
+    b1 = sum(1 for x in bk if prev_pool.get(x['thscode'], 0) == 0)
+    promo.append({'D': D, 'prev': prev, 'total': len(up),
+                  'p1': first_cnt, 'c2': c2,
+                  'p2': two_cnt, 'c3': c3,
+                  's1': s1, 'b1': b1,
+                  'r12': round(c2 / first_cnt * 100, 2) if first_cnt else 0,
+                  'r23': round(c3 / two_cnt * 100, 2) if two_cnt else 0,
+                  'r1': round(s1 / (s1 + b1) * 100, 2) if (s1 + b1) else None})
+json.dump(promo, open('promotion_40.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+print('board/promo:', len(board), '首', board[0]['D'], '末', board[-1]['D'])

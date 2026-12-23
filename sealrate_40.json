@@ -1,1 +1,282 @@
-Ww0KICB7DQogICAgIkQiOiAiMjAyNi0xMC0yOSIsDQogICAgImx1IjogMzksDQogICAgImJyZWFrIjogMjUsDQogICAgInRvdWNoZWQiOiA2NCwNCiAgICAic2VhbF9yYXRlIjogNjAuOTM3NQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMC0zMCIsDQogICAgImx1IjogNDcsDQogICAgImJyZWFrIjogMzEsDQogICAgInRvdWNoZWQiOiA3OCwNCiAgICAic2VhbF9yYXRlIjogNjAuMjU2NA0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0wMiIsDQogICAgImx1IjogMTI1LA0KICAgICJicmVhayI6IDI4LA0KICAgICJ0b3VjaGVkIjogMTUzLA0KICAgICJzZWFsX3JhdGUiOiA4MS42OTkzDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTAzIiwNCiAgICAibHUiOiA0OCwNCiAgICAiYnJlYWsiOiAzNCwNCiAgICAidG91Y2hlZCI6IDgyLA0KICAgICJzZWFsX3JhdGUiOiA1OC41MzY2DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTA0IiwNCiAgICAibHUiOiAxMTYsDQogICAgImJyZWFrIjogMzMsDQogICAgInRvdWNoZWQiOiAxNDksDQogICAgInNlYWxfcmF0ZSI6IDc3Ljg1MjMNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTEtMDUiLA0KICAgICJsdSI6IDgzLA0KICAgICJicmVhayI6IDQ3LA0KICAgICJ0b3VjaGVkIjogMTMwLA0KICAgICJzZWFsX3JhdGUiOiA2My44NDYyDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTA2IiwNCiAgICAibHUiOiAzMiwNCiAgICAiYnJlYWsiOiAxMywNCiAgICAidG91Y2hlZCI6IDQ1LA0KICAgICJzZWFsX3JhdGUiOiA3MS4xMTExDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTA5IiwNCiAgICAibHUiOiA1NCwNCiAgICAiYnJlYWsiOiA0NCwNCiAgICAidG91Y2hlZCI6IDk4LA0KICAgICJzZWFsX3JhdGUiOiA1NS4xMDINCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTEtMTAiLA0KICAgICJsdSI6IDkzLA0KICAgICJicmVhayI6IDE5LA0KICAgICJ0b3VjaGVkIjogMTEyLA0KICAgICJzZWFsX3JhdGUiOiA4My4wMzU3DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTExIiwNCiAgICAibHUiOiA4NCwNCiAgICAiYnJlYWsiOiAxOSwNCiAgICAidG91Y2hlZCI6IDEwMywNCiAgICAic2VhbF9yYXRlIjogODEuNTUzNA0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xMiIsDQogICAgImx1IjogMzcsDQogICAgImJyZWFrIjogMzUsDQogICAgInRvdWNoZWQiOiA3MiwNCiAgICAic2VhbF9yYXRlIjogNTEuMzg4OQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xMyIsDQogICAgImx1IjogMzcsDQogICAgImJyZWFrIjogMjEsDQogICAgInRvdWNoZWQiOiA1OCwNCiAgICAic2VhbF9yYXRlIjogNjMuNzkzMQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xNiIsDQogICAgImx1IjogMzIsDQogICAgImJyZWFrIjogMTYsDQogICAgInRvdWNoZWQiOiA0OCwNCiAgICAic2VhbF9yYXRlIjogNjYuNjY2Nw0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xNyIsDQogICAgImx1IjogMzYsDQogICAgImJyZWFrIjogMjAsDQogICAgInRvdWNoZWQiOiA1NiwNCiAgICAic2VhbF9yYXRlIjogNjQuMjg1Nw0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xOCIsDQogICAgImx1IjogNDAsDQogICAgImJyZWFrIjogMjQsDQogICAgInRvdWNoZWQiOiA2NCwNCiAgICAic2VhbF9yYXRlIjogNjIuNQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0xOSIsDQogICAgImx1IjogMjMsDQogICAgImJyZWFrIjogMjQsDQogICAgInRvdWNoZWQiOiA0NywNCiAgICAic2VhbF9yYXRlIjogNDguOTM2Mg0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMS0yMCIsDQogICAgImx1IjogMjgsDQogICAgImJyZWFrIjogNywNCiAgICAidG91Y2hlZCI6IDM1LA0KICAgICJzZWFsX3JhdGUiOiA4MC4wDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTIzIiwNCiAgICAibHUiOiAxNDUsDQogICAgImJyZWFrIjogMjMsDQogICAgInRvdWNoZWQiOiAxNjgsDQogICAgInNlYWxfcmF0ZSI6IDg2LjMwOTUNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTEtMjQiLA0KICAgICJsdSI6IDU1LA0KICAgICJicmVhayI6IDY4LA0KICAgICJ0b3VjaGVkIjogMTIzLA0KICAgICJzZWFsX3JhdGUiOiA0NC43MTU0DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTI1IiwNCiAgICAibHUiOiA1MSwNCiAgICAiYnJlYWsiOiAzMCwNCiAgICAidG91Y2hlZCI6IDgxLA0KICAgICJzZWFsX3JhdGUiOiA2Mi45NjMNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTEtMjYiLA0KICAgICJsdSI6IDY1LA0KICAgICJicmVhayI6IDI5LA0KICAgICJ0b3VjaGVkIjogOTQsDQogICAgInNlYWxfcmF0ZSI6IDY5LjE0ODkNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTEtMjciLA0KICAgICJsdSI6IDQxNCwNCiAgICAiYnJlYWsiOiA0MSwNCiAgICAidG91Y2hlZCI6IDQ1NSwNCiAgICAic2VhbF9yYXRlIjogOTAuOTg5DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTExLTMwIiwNCiAgICAibHUiOiAyMjEsDQogICAgImJyZWFrIjogMzQsDQogICAgInRvdWNoZWQiOiAyNTUsDQogICAgInNlYWxfcmF0ZSI6IDg2LjY2NjcNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTItMDEiLA0KICAgICJsdSI6IDY0LA0KICAgICJicmVhayI6IDM3LA0KICAgICJ0b3VjaGVkIjogMTAxLA0KICAgICJzZWFsX3JhdGUiOiA2My4zNjYzDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTAyIiwNCiAgICAibHUiOiA4MywNCiAgICAiYnJlYWsiOiAyOSwNCiAgICAidG91Y2hlZCI6IDExMiwNCiAgICAic2VhbF9yYXRlIjogNzQuMTA3MQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMi0wMyIsDQogICAgImx1IjogODcsDQogICAgImJyZWFrIjogMjcsDQogICAgInRvdWNoZWQiOiAxMTQsDQogICAgInNlYWxfcmF0ZSI6IDc2LjMxNTgNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTItMDQiLA0KICAgICJsdSI6IDM3LA0KICAgICJicmVhayI6IDI3LA0KICAgICJ0b3VjaGVkIjogNjQsDQogICAgInNlYWxfcmF0ZSI6IDU3LjgxMjUNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTItMDciLA0KICAgICJsdSI6IDUxLA0KICAgICJicmVhayI6IDIzLA0KICAgICJ0b3VjaGVkIjogNzQsDQogICAgInNlYWxfcmF0ZSI6IDY4LjkxODkNCiAgfSwNCiAgew0KICAgICJEIjogIjIwMjYtMTItMDgiLA0KICAgICJsdSI6IDEwOCwNCiAgICAiYnJlYWsiOiAyNSwNCiAgICAidG91Y2hlZCI6IDEzMywNCiAgICAic2VhbF9yYXRlIjogODEuMjAzDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTA5IiwNCiAgICAibHUiOiA1MywNCiAgICAiYnJlYWsiOiAyMSwNCiAgICAidG91Y2hlZCI6IDc0LA0KICAgICJzZWFsX3JhdGUiOiA3MS42MjE2DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTEwIiwNCiAgICAibHUiOiA1OSwNCiAgICAiYnJlYWsiOiAyOCwNCiAgICAidG91Y2hlZCI6IDg3LA0KICAgICJzZWFsX3JhdGUiOiA2Ny44MTYxDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTExIiwNCiAgICAibHUiOiA1NywNCiAgICAiYnJlYWsiOiAxNSwNCiAgICAidG91Y2hlZCI6IDcyLA0KICAgICJzZWFsX3JhdGUiOiA3OS4xNjY3DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTE0IiwNCiAgICAibHUiOiA1MCwNCiAgICAiYnJlYWsiOiA0MSwNCiAgICAidG91Y2hlZCI6IDkxLA0KICAgICJzZWFsX3JhdGUiOiA1NC45NDUxDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTE1IiwNCiAgICAibHUiOiA0MCwNCiAgICAiYnJlYWsiOiAyOCwNCiAgICAidG91Y2hlZCI6IDY4LA0KICAgICJzZWFsX3JhdGUiOiA1OC44MjM1DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTE2IiwNCiAgICAibHUiOiAzMiwNCiAgICAiYnJlYWsiOiAyMSwNCiAgICAidG91Y2hlZCI6IDUzLA0KICAgICJzZWFsX3JhdGUiOiA2MC4zNzc0DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTE3IiwNCiAgICAibHUiOiA0OCwNCiAgICAiYnJlYWsiOiAyNywNCiAgICAidG91Y2hlZCI6IDc1LA0KICAgICJzZWFsX3JhdGUiOiA2NC4wDQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTE4IiwNCiAgICAibHUiOiA1MCwNCiAgICAiYnJlYWsiOiAxNywNCiAgICAidG91Y2hlZCI6IDY3LA0KICAgICJzZWFsX3JhdGUiOiA3NC42MjY5DQogIH0sDQogIHsNCiAgICAiRCI6ICIyMDI2LTEyLTIxIiwNCiAgICAibHUiOiA4NiwNCiAgICAiYnJlYWsiOiAzMCwNCiAgICAidG91Y2hlZCI6IDExNiwNCiAgICAic2VhbF9yYXRlIjogNzQuMTM3OQ0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMi0yMiIsDQogICAgImx1IjogMzEsDQogICAgImJyZWFrIjogMjgsDQogICAgInRvdWNoZWQiOiA1OSwNCiAgICAic2VhbF9yYXRlIjogNTIuNTQyNA0KICB9LA0KICB7DQogICAgIkQiOiAiMjAyNi0xMi0yMyIsDQogICAgImx1IjogMzIsDQogICAgImJyZWFrIjogMTgsDQogICAgInRvdWNoZWQiOiA1MCwNCiAgICAic2VhbF9yYXRlIjogNjQuMA0KICB9DQpd
+[
+  {
+    "D": "2026-10-29",
+    "lu": 39,
+    "break": 25,
+    "touched": 64,
+    "seal_rate": 60.9375
+  },
+  {
+    "D": "2026-10-30",
+    "lu": 47,
+    "break": 31,
+    "touched": 78,
+    "seal_rate": 60.2564
+  },
+  {
+    "D": "2026-11-02",
+    "lu": 125,
+    "break": 28,
+    "touched": 153,
+    "seal_rate": 81.6993
+  },
+  {
+    "D": "2026-11-03",
+    "lu": 48,
+    "break": 34,
+    "touched": 82,
+    "seal_rate": 58.5366
+  },
+  {
+    "D": "2026-11-04",
+    "lu": 116,
+    "break": 33,
+    "touched": 149,
+    "seal_rate": 77.8523
+  },
+  {
+    "D": "2026-11-05",
+    "lu": 83,
+    "break": 47,
+    "touched": 130,
+    "seal_rate": 63.8462
+  },
+  {
+    "D": "2026-11-06",
+    "lu": 32,
+    "break": 13,
+    "touched": 45,
+    "seal_rate": 71.1111
+  },
+  {
+    "D": "2026-11-09",
+    "lu": 54,
+    "break": 44,
+    "touched": 98,
+    "seal_rate": 55.102
+  },
+  {
+    "D": "2026-11-10",
+    "lu": 93,
+    "break": 19,
+    "touched": 112,
+    "seal_rate": 83.0357
+  },
+  {
+    "D": "2026-11-11",
+    "lu": 84,
+    "break": 19,
+    "touched": 103,
+    "seal_rate": 81.5534
+  },
+  {
+    "D": "2026-11-12",
+    "lu": 37,
+    "break": 35,
+    "touched": 72,
+    "seal_rate": 51.3889
+  },
+  {
+    "D": "2026-11-13",
+    "lu": 37,
+    "break": 21,
+    "touched": 58,
+    "seal_rate": 63.7931
+  },
+  {
+    "D": "2026-11-16",
+    "lu": 32,
+    "break": 16,
+    "touched": 48,
+    "seal_rate": 66.6667
+  },
+  {
+    "D": "2026-11-17",
+    "lu": 36,
+    "break": 20,
+    "touched": 56,
+    "seal_rate": 64.2857
+  },
+  {
+    "D": "2026-11-18",
+    "lu": 40,
+    "break": 24,
+    "touched": 64,
+    "seal_rate": 62.5
+  },
+  {
+    "D": "2026-11-19",
+    "lu": 23,
+    "break": 24,
+    "touched": 47,
+    "seal_rate": 48.9362
+  },
+  {
+    "D": "2026-11-20",
+    "lu": 28,
+    "break": 7,
+    "touched": 35,
+    "seal_rate": 80.0
+  },
+  {
+    "D": "2026-11-23",
+    "lu": 145,
+    "break": 23,
+    "touched": 168,
+    "seal_rate": 86.3095
+  },
+  {
+    "D": "2026-11-24",
+    "lu": 55,
+    "break": 68,
+    "touched": 123,
+    "seal_rate": 44.7154
+  },
+  {
+    "D": "2026-11-25",
+    "lu": 51,
+    "break": 30,
+    "touched": 81,
+    "seal_rate": 62.963
+  },
+  {
+    "D": "2026-11-26",
+    "lu": 65,
+    "break": 29,
+    "touched": 94,
+    "seal_rate": 69.1489
+  },
+  {
+    "D": "2026-11-27",
+    "lu": 414,
+    "break": 41,
+    "touched": 455,
+    "seal_rate": 90.989
+  },
+  {
+    "D": "2026-11-30",
+    "lu": 221,
+    "break": 34,
+    "touched": 255,
+    "seal_rate": 86.6667
+  },
+  {
+    "D": "2026-12-01",
+    "lu": 64,
+    "break": 37,
+    "touched": 101,
+    "seal_rate": 63.3663
+  },
+  {
+    "D": "2026-12-02",
+    "lu": 83,
+    "break": 29,
+    "touched": 112,
+    "seal_rate": 74.1071
+  },
+  {
+    "D": "2026-12-03",
+    "lu": 87,
+    "break": 27,
+    "touched": 114,
+    "seal_rate": 76.3158
+  },
+  {
+    "D": "2026-12-04",
+    "lu": 37,
+    "break": 27,
+    "touched": 64,
+    "seal_rate": 57.8125
+  },
+  {
+    "D": "2026-12-07",
+    "lu": 51,
+    "break": 23,
+    "touched": 74,
+    "seal_rate": 68.9189
+  },
+  {
+    "D": "2026-12-08",
+    "lu": 108,
+    "break": 25,
+    "touched": 133,
+    "seal_rate": 81.203
+  },
+  {
+    "D": "2026-12-09",
+    "lu": 53,
+    "break": 21,
+    "touched": 74,
+    "seal_rate": 71.6216
+  },
+  {
+    "D": "2026-12-10",
+    "lu": 59,
+    "break": 28,
+    "touched": 87,
+    "seal_rate": 67.8161
+  },
+  {
+    "D": "2026-12-11",
+    "lu": 57,
+    "break": 15,
+    "touched": 72,
+    "seal_rate": 79.1667
+  },
+  {
+    "D": "2026-12-14",
+    "lu": 50,
+    "break": 41,
+    "touched": 91,
+    "seal_rate": 54.9451
+  },
+  {
+    "D": "2026-12-15",
+    "lu": 40,
+    "break": 28,
+    "touched": 68,
+    "seal_rate": 58.8235
+  },
+  {
+    "D": "2026-12-16",
+    "lu": 32,
+    "break": 21,
+    "touched": 53,
+    "seal_rate": 60.3774
+  },
+  {
+    "D": "2026-12-17",
+    "lu": 48,
+    "break": 27,
+    "touched": 75,
+    "seal_rate": 64.0
+  },
+  {
+    "D": "2026-12-18",
+    "lu": 50,
+    "break": 17,
+    "touched": 67,
+    "seal_rate": 74.6269
+  },
+  {
+    "D": "2026-12-21",
+    "lu": 86,
+    "break": 30,
+    "touched": 116,
+    "seal_rate": 74.1379
+  },
+  {
+    "D": "2026-12-22",
+    "lu": 31,
+    "break": 28,
+    "touched": 59,
+    "seal_rate": 52.5424
+  },
+  {
+    "D": "2026-12-23",
+    "lu": 32,
+    "break": 18,
+    "touched": 50,
+    "seal_rate": 64.0
+  }
+]

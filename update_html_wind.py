@@ -1,1 +1,88 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0NCiIiIuaKiuiHqueUsea1gemAmuWPo+W+hOmHjeeul+e7k+aenOWGmeWFpee9kemhteesrDXljaHniYco5Y+q5pS556ysNeWNoeeJh+ebuOWFs0pT5pWw57uEK0tQSSvor7TmmI4pIiIiDQppbXBvcnQganNvbiwgcmUsIHN0YXRpc3RpY3MNCg0Kcm93cyA9IGpzb24ubG9hZChvcGVuKCdhdWN0aW9uX3RvcDVfNDBfd2luZC5qc29uJywgZW5jb2Rpbmc9J3V0Zi04JykpDQp2MiA9IHtyWydEJ106IHIgZm9yIHIgaW4ganNvbi5sb2FkKG9wZW4oJ2F1Y3Rpb25fdG9wNV80MF92Mi5qc29uJywgZW5jb2Rpbmc9J3V0Zi04JykpfQ0KDQojIC0tLS0g55Sf5oiQ5ZCE5pWw57uEIC0tLS0NCmF1X3JhdGUgPSBbclsncmF0ZSddIGZvciByIGluIHJvd3NdDQphdV9kYXRlcyA9IFtyWydEJ10gZm9yIHIgaW4gcm93c10NCg0KIyBhdURldGFpbDogW+aXpeacnywg5pio5pelPj0y5p2/5pWwLCAi5Luj56CBIOWQjeensCjmnb8pIOaNouaJi+eOh+Kcky/inJcgfCAuLi4iLCDmtqjlgZzmlbAsIOWFpemAieaVsCwg5oiQ5Yqf546HXQ0KYXVfZGV0YWlsID0gW10NCmZvciByIGluIHJvd3M6DQogICAgcGFydHMgPSBbXQ0KICAgIGZvciB4IGluIHJbJ3RvcDUnXToNCiAgICAgICAgbWFyayA9ICfinJMnIGlmIHhbJ2xpbWl0X3VwJ10gZWxzZSAn4pyXJw0KICAgICAgICBib2FyZCA9IGYiKHt4Wydib2FyZCddfeadvykiIGlmIHhbJ2JvYXJkJ10gZWxzZSAnJw0KICAgICAgICBwYXJ0cy5hcHBlbmQoZiJ7eFsndGlja2VyJ119IHt4WyduYW1lJ119e2JvYXJkfSB7eFsndHVybiddOi4yZn0le21hcmt9IikNCiAgICBhdV9kZXRhaWwuYXBwZW5kKFtyWydEJ10sIHJbJ25fdHdvJ10sICcgfCAnLmpvaW4ocGFydHMpLCByWydzdWNjZXNzJ10sIHJbJ3RvcDVfbiddLCByWydyYXRlJ11dKQ0KDQojIGF1V2lubmVyczog5Y+q5ZCr5pS255uY5rao5YGc55qELCAi5ZCN5a2XKOadvykg5o2i5omL546HJSINCmF1X3dpbm5lcnMgPSBbXQ0KZm9yIHIgaW4gcm93czoNCiAgICBhdV93aW5uZXJzLmFwcGVuZChbZiJ7eFsnbmFtZSddfSh7eFsnYm9hcmQnXX3mnb8pIHt4Wyd0dXJuJ106LjJmfSUiIGlmIHhbJ2JvYXJkJ10gZWxzZSBmInt4WyduYW1lJ119IHt4Wyd0dXJuJ106LjJmfSUiDQogICAgICAgICAgICAgICAgICAgICAgIGZvciB4IGluIHJbJ3RvcDUnXSBpZiB4WydsaW1pdF91cCddXSkNCg0KZGVmIGpzYXJyKGEpOg0KICAgIHJldHVybiBqc29uLmR1bXBzKGEsIGVuc3VyZV9hc2NpaT1GYWxzZSkNCg0KIyAtLS0tIOivu+WPlkhUTUwgLS0tLQ0KaHRtbCA9IG9wZW4oJ2xpbWl0dXBfcHJlbWl1bV90cmVuZC5odG1sJywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpDQoNCiMg5pu/5o2i5pWw57uEKOeUqOmdnui0quWpquWMuemFjeWIsOWIhuWPtykNCmh0bWwgPSByZS5zdWIocid2YXIgYXVSYXRlID0gXFsuKj9cXTsnLCAndmFyIGF1UmF0ZSA9ICcgKyBqc2FycihhdV9yYXRlKSArICc7JywgaHRtbCwgY291bnQ9MSwgZmxhZ3M9cmUuUykNCmh0bWwgPSByZS5zdWIocid2YXIgYXVEYXRlcyA9IFxbLio/XF07JywgJ3ZhciBhdURhdGVzID0gJyArIGpzYXJyKGF1X2RhdGVzKSArICc7JywgaHRtbCwgY291bnQ9MSwgZmxhZ3M9cmUuUykNCmh0bWwgPSByZS5zdWIocid2YXIgYXVEZXRhaWwgPSBcWy4qP1xdOycsICd2YXIgYXVEZXRhaWwgPSAnICsganNhcnIoYXVfZGV0YWlsKSArICc7JywgaHRtbCwgY291bnQ9MSwgZmxhZ3M9cmUuUykNCmh0bWwgPSByZS5zdWIocid2YXIgYXVXaW5uZXJzID0gXFsuKj9cXTsnLCAndmFyIGF1V2lubmVycyA9ICcgKyBqc2FycihhdV93aW5uZXJzKSArICc7JywgaHRtbCwgY291bnQ9MSwgZmxhZ3M9cmUuUykNCg0KIyAtLS0tIEtQSSDmlbDlrZco5q2j5YiZ5oyJ5qCH562+5a6a5L2NLCDpgb/lhY3noaznvJbnoIHml6flgLzlr7zoh7TlkI7nu63mm7TmlrDlpLHmlYgpIC0tLS0NCmF2ZyA9IHJvdW5kKHN0YXRpc3RpY3MubWVhbihhdV9yYXRlKSwgMikNCnZhbHMgPSBbeFsncmF0ZSddIGZvciB4IGluIHJvd3NdDQpuMTAwID0gc3VtKDEgZm9yIHggaW4gdmFscyBpZiB4ID09IDEwMCkNCm4wID0gc3VtKDEgZm9yIHggaW4gdmFscyBpZiB4ID09IDApDQpsYXN0ID0gcm93c1stMV1bJ3JhdGUnXQ0KbGFzdF9kYXRlID0gcm93c1stMV1bJ0QnXQ0KbGFzdF9zdWNjID0gcm93c1stMV1bJ3N1Y2Nlc3MnXQ0KbGFzdF9uID0gcm93c1stMV1bJ3RvcDVfbiddDQojIOWPquWcqOS6lOiZjuWNoeWMuuWdl+WGheabv+aNoiBLUEksIOmBv+WFjeivr+aUueWNoeeJhzHlkIzlkI3nmoQi5pyA5paw5LiA5pelIktQSQ0KIyDlhbzlrrnpobXpnaLnvJbovpHlmajms6jlhaXnmoQgZGF0YS1wYWdlLW5vZGUtaWQg562J5bGe5oCnDQpib2R5X3N0YXJ0ID0gaHRtbC5maW5kKCc8Ym9keScpDQpzZWNfc3RhcnQgPSBodG1sLmZpbmQoJ+S6lOiZjuaIkOWKn+eOhycsIGJvZHlfc3RhcnQgaWYgYm9keV9zdGFydCA+PSAwIGVsc2UgMCkNCmNoYXJ0X2lkeCA9IGh0bWwuZmluZCgnaWQ9ImF1Y3Rpb25DaGFydCInLCBzZWNfc3RhcnQpIGlmIHNlY19zdGFydCA+PSAwIGVsc2UgLTENCnNlY19lbmQgPSBodG1sLmZpbmQoJz4nLCBjaGFydF9pZHgpICsgMSBpZiBjaGFydF9pZHggPj0gMCBlbHNlIC0xDQppZiBzZWNfc3RhcnQgPCAwIG9yIHNlY19lbmQgPCAwOg0KICAgIHJhaXNlIFJ1bnRpbWVFcnJvcign5om+5LiN5Yiw5LqU6JmO5Y2h5Yy65Z2XJykNCnNlYyA9IGh0bWxbc2VjX3N0YXJ0OnNlY19lbmRdDQpzZWMsIG4gPSByZS5zdWJuKHInKDxkaXZbXj5dKmNsYXNzPSJsYWIiPjQw5pel5bmz5Z2H5oiQ5Yqf546HPC9kaXY+PGRpdltePl0qY2xhc3M9InZhbCByZWQiW14+XSo+KVtePF0qKDwvZGl2PiknLA0KICAgICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICclLjJmJSUnICUgYXZnICsgbS5ncm91cCgyKSwgc2VjLCBjb3VudD0xKQ0KaWYgbiAhPSAxOiBwcmludCgn6K2m5ZGKOiA0MOaXpeW5s+Wdh+aIkOWKn+eOhyBLUEkg5pyq5Yy56YWNJykNCnNlYywgbiA9IHJlLnN1Ym4ocicoPGRpdltePl0qY2xhc3M9ImxhYiI+5pyA5paw5LiA5pelKD86XChbMC05LV0rXCkpP+aIkOWKn+eOhzwvZGl2PjxkaXZbXj5dKmNsYXNzPSJ2YWwiW14+XSo+KVtePF0qKDxzcGFuW14+XSpzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6IzhmOTU5ZSI+LyApW148XSooPC9zcGFuPiknLA0KICAgICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICclLjBmJSUgJyAlIGxhc3QgKyBtLmdyb3VwKDIpICsgJyVkIG9mICVkJyAlIChsYXN0X3N1Y2MsIGxhc3RfbikgKyBtLmdyb3VwKDMpLA0KICAgICAgICAgICAgICAgICBzZWMsIGNvdW50PTEpDQppZiBuICE9IDE6IHByaW50KCforablkYo6IOacgOaWsOS4gOaXpSBLUEkg5pyq5Yy56YWNJykNCmh0bWwgPSBodG1sWzpzZWNfc3RhcnRdICsgc2VjICsgaHRtbFtzZWNfZW5kOl0NCg0KIyAtLS0tIOagh+mimOWKoOWPo+W+hOagh+etviAtLS0tDQpodG1sID0gaHRtbC5yZXBsYWNlKCfku4rml6Xnq57ku7fmjaLmiYvnjofliY01IOKGkiDmlLbnm5jmtqjlgZzmiJDlip/njocgPHNwYW4gY2xhc3M9InRhZyI+5Li75p2/5Y+j5b6EPC9zcGFuPicsDQogICAgICAgICAgICAgICAgICAgICfku4rml6Xnq57ku7fmjaLmiYvnjofliY01IOKGkiDmlLbnm5jmtqjlgZzmiJDlip/njocgPHNwYW4gY2xhc3M9InRhZyI+6Ieq55Sx5rWB6YCa5Y+j5b6EPC9zcGFuPiA8c3BhbiBjbGFzcz0idGFnIj7kuLvmnb/lj6PlvoQ8L3NwYW4+JykNCg0KIyAtLS0tIOivtOaYjuaWh+Wtlyjlj6PlvoTmrrUpIC0tLS0NCm9sZF9ub3RlID0gJ+WPo+W+hO+8muernuS7t+aNouaJi+eOhyA9IOernuS7t+aIkOS6pOmHjyDDtyDlrp7pmYXmtYHpgJrogqHku70gw5cgMTAwJe+8jOS4juW9k+aXpeernuS7t+W/q+eFp+eahCBhdWN0aW9uX3R1cm5vdmVyX3BjdCDlrozlhajkuIDoh7TvvIg15Y+q5qC35pys5qCh6aqM77yJ44CC5YiG5q+N5Li65a6e6ZmF5rWB6YCa6IKh5Lu977yI5rWB6YCa5biC5YC85Y+j5b6E77yJ77ya5ZCM6Iqx6aG6IGZsb2F0X21hcmtldF9jYXAgw7cg5pS255uY5Lu35Y2z5b6X77yM5bey55So6YCa6L6+5L+h6IKh5pys57uT5p6E5Y+N5o6o6aqM6K+B77yI5aaCIDAwMDU4NiDkuLogMTkxLDE5MCwwMDAg6IKhID0g5oC76IKh5pys5YmU6Zmk6ZmQ5ZSu6IKh77yJ44CC5rOo5oSP5q2k5Y+j5b6E4omgIuernuS7t+WunumZheaNouaJi+eOhy/mjaLmiYtaIuKAlOKAlOWQjuiAheWIhuavjeaYr+iHqueUsea1gemAmuiCoeacrO+8iOWGjeWJlOmZpOaOp+iCoeiCoeS4nOOAgemrmOeuoeOAgeaImOaKlemUgeWumuetueegge+8jDAwMDU4NiDkuLogMTM3LDMxNiw2NzAg6IKh77yM5pWw5YC85pu05aSn77yJ77yM5ZCM6Iqx6aG6IENMSSDlv6vnhafmnKrmj5Dkvpvor6Xlj6PlvoTvvIzmlYXmnKzlm77ph4fnlKjlj6/nqLPlrprlm57muq/nmoTnq57ku7fmjaLmiYvnjofjgILlrp7pmYXmtYHpgJrogqHku73lj5YgMTItMTgg5b+r54Wn5YC877yM5pyf6Ze06Iul5Y+R55Sf6YCB6L2sL+ino+emgeS8muacieWBj+W3ru+8jOS9huaOkuW6j+S7peebuOWvueWkp+Wwj+S4uuS4u++8jOW9seWTjeaciemZkOOAgicNCm5ld19ub3RlID0gJ+WPo+W+hO+8muernuS7t+aNouaJi+eOhyA9IOernuS7t+aIkOS6pOmHjyDDtyDoh6rnlLHmtYHpgJrogqHmnKwgw5cgMTAwJe+8iOWNsyLnq57ku7flrp7pmYXmjaLmiYvnjocv5o2i5omLWiLlj6PlvoTvvInjgILliIblrZDkuLrlkIzoirHpobrnq57ku7flvILliqjnmoTnq57ku7fmiJDkuqTph48gYmlkX3ZvbHVtZe+8iOWNleS9je+8muiCoe+8ie+8m+WIhuavjeS4uuiHqueUsea1gemAmuiCoeacrO+8jOWPluiHqiBXaW5kIOmHkeiejeaVsOaNru+8iOiHqueUsea1gemAmuiCoeacrOWtl+aute+8jOW3suWJlOmZpOaOp+iCoeiCoeS4nOOAgemrmOeuoeOAgeaImOaKlemUgeWumuetueegge+8jOWmgiA2MDA1ODYg6YeR5pm256eR5oqA5Li6IDk1LDk3MCDkuIfogqHvvIzlsI/kuo7lhbbmtYHpgJrogqHmnKwgMTQxLDczNCDkuIfogqHvvInvvIzlj5YgMjAyNi0xMi0xOCDlv6vnhaflgLzjgILlt7LmoLjpqozvvJpXaW5kIOaVsOaNruWGhemDqOiHqua0ve+8iOiHqueUsea1gemAmuW4guWAvCDDtyDmlLbnm5jku7cgPSDoh6rnlLHmtYHpgJrogqHmnKzvvInvvIzkuJTkuI7lkIzoirHpobrlj43mjqjnmoTmtYHpgJrogqHmnKzlj6PlvoTkuIDoh7TvvIjlpoIgNjAwNTg2IOWdh+S4uiAxNDEsNzM0IOS4h+iCoe+8ieOAguiHqueUsea1gemAmuiCoeacrOmVv+acn+eos+Wumu+8jOacn+mXtOiLpeacieS4quiCoemAgei9rC/op6PnpoHkvJrmnInlgY/lt67vvIzkvYbmjpLluo/ku6Xnm7jlr7nlpKflsI/kuLrkuLvvvIzlvbHlk43mnInpmZDjgILlkIzoirHpobogQ0xJIOW/q+eFp+S7heaPkOS+m+a1gemAmuWPo+W+hOeahCBhdWN0aW9uX3R1cm5vdmVyX3BjdO+8iOaXoOWOhuWPsu+8ie+8jOaVheWOhuWPsuiHqueUsea1gemAmuWPo+W+hOWPquiDveaMieatpOaWueW8j+iHquihjOiuoeeul+OAgicNCmlmIG9sZF9ub3RlIG5vdCBpbiBodG1sOg0KICAgIHByaW50KCforablkYo6IOacquaJvuWIsOaXp+WPo+W+hOivtOaYjuautScpDQplbHNlOg0KICAgIGh0bWwgPSBodG1sLnJlcGxhY2Uob2xkX25vdGUsIG5ld19ub3RlKQ0KDQojIOaVsOaNruadpea6kOihpeS4gOWPpQ0KaHRtbCA9IGh0bWwucmVwbGFjZSgn5pWw5o2u5p2l5rqQ77ya5ZCM6Iqx6aG66YeR6J6N5pWw5o2uIEFQSe+8iOWOhuWPsua2qOWBnOaxoCArIOernuS7t+W8guWKqCArIOernuS7t+W/q+eFp++8ie+8jOWPluaVsOaXtueCuSAyMDI2LTEyLTE544CCJywNCiAgICAgICAgICAgICAgICAgICAgJ+aVsOaNruadpea6kO+8muWQjOiKsemhuumHkeiejeaVsOaNriBBUEnvvIjljoblj7LmtqjlgZzmsaAgKyDnq57ku7flvILliqggKyDnq57ku7flv6vnhafvvIkrIFdpbmQg6YeR6J6N5pWw5o2u77yI6Ieq55Sx5rWB6YCa6IKh5pys77yJ77yM5Y+W5pWw5pe254K5IDIwMjYtMTItMTnjgIInKQ0KDQpvcGVuKCdsaW1pdHVwX3ByZW1pdW1fdHJlbmQuaHRtbCcsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoaHRtbCkNCnByaW50KCfnvZHpobXlt7Lmm7TmlrAnKQ0KcHJpbnQoJ+W5s+Wdh+aIkOWKn+eOhzonLCBhdmcsICclICjljp8gNDMuMDAlKScpDQpwcmludCgnMTAwJS8wJeWkqeaVsDonLCBuMTAwLCAnLycsIG4wKQ0KcHJpbnQoJ+acgOaWsOS4gOaXpTonLCBsYXN0X2RhdGUsIGxhc3QsICclJywgbGFzdF9zdWNjLCAnb2YnLCBsYXN0X24pDQpwcmludCgnYXVEZXRhaWzplb/luqY6JywgbGVuKGF1X2RldGFpbCksICdhdVdpbm5lcnPplb/luqY6JywgbGVuKGF1X3dpbm5lcnMpKQ0K
+# -*- coding: utf-8 -*-
+"""把自由流通口径重算结果写入网页第5卡片(只改第5卡片相关JS数组+KPI+说明)"""
+import json, re, statistics
+
+rows = json.load(open('auction_top5_40_wind.json', encoding='utf-8'))
+v2 = {r['D']: r for r in json.load(open('auction_top5_40_v2.json', encoding='utf-8'))}
+
+# ---- 生成各数组 ----
+au_rate = [r['rate'] for r in rows]
+au_dates = [r['D'] for r in rows]
+
+# auDetail: [日期, 昨日>=2板数, "代码 名称(板) 换手率✓/✗ | ...", 涨停数, 入选数, 成功率]
+au_detail = []
+for r in rows:
+    parts = []
+    for x in r['top5']:
+        mark = '✓' if x['limit_up'] else '✗'
+        board = f"({x['board']}板)" if x['board'] else ''
+        parts.append(f"{x['ticker']} {x['name']}{board} {x['turn']:.2f}%{mark}")
+    au_detail.append([r['D'], r['n_two'], ' | '.join(parts), r['success'], r['top5_n'], r['rate']])
+
+# auWinners: 只含收盘涨停的, "名字(板) 换手率%"
+au_winners = []
+for r in rows:
+    au_winners.append([f"{x['name']}({x['board']}板) {x['turn']:.2f}%" if x['board'] else f"{x['name']} {x['turn']:.2f}%"
+                       for x in r['top5'] if x['limit_up']])
+
+def jsarr(a):
+    return json.dumps(a, ensure_ascii=False)
+
+# ---- 读取HTML ----
+html = open('limitup_premium_trend.html', encoding='utf-8').read()
+
+# 替换数组(用非贪婪匹配到分号)
+html = re.sub(r'var auRate = \[.*?\];', 'var auRate = ' + jsarr(au_rate) + ';', html, count=1, flags=re.S)
+html = re.sub(r'var auDates = \[.*?\];', 'var auDates = ' + jsarr(au_dates) + ';', html, count=1, flags=re.S)
+html = re.sub(r'var auDetail = \[.*?\];', 'var auDetail = ' + jsarr(au_detail) + ';', html, count=1, flags=re.S)
+html = re.sub(r'var auWinners = \[.*?\];', 'var auWinners = ' + jsarr(au_winners) + ';', html, count=1, flags=re.S)
+
+# ---- KPI 数字(正则按标签定位, 避免硬编码旧值导致后续更新失效) ----
+avg = round(statistics.mean(au_rate), 2)
+vals = [x['rate'] for x in rows]
+n100 = sum(1 for x in vals if x == 100)
+n0 = sum(1 for x in vals if x == 0)
+last = rows[-1]['rate']
+last_date = rows[-1]['D']
+last_succ = rows[-1]['success']
+last_n = rows[-1]['top5_n']
+# 只在五虎卡区块内替换 KPI, 避免误改卡片1同名的"最新一日"KPI
+# 兼容页面编辑器注入的 data-page-node-id 等属性
+body_start = html.find('<body')
+sec_start = html.find('五虎成功率', body_start if body_start >= 0 else 0)
+chart_idx = html.find('id="auctionChart"', sec_start) if sec_start >= 0 else -1
+sec_end = html.find('>', chart_idx) + 1 if chart_idx >= 0 else -1
+if sec_start < 0 or sec_end < 0:
+    raise RuntimeError('找不到五虎卡区块')
+sec = html[sec_start:sec_end]
+sec, n = re.subn(r'(<div[^>]*class="lab">40日平均成功率</div><div[^>]*class="val red"[^>]*>)[^<]*(</div>)',
+                 lambda m: m.group(1) + '%.2f%%' % avg + m.group(2), sec, count=1)
+if n != 1: print('警告: 40日平均成功率 KPI 未匹配')
+sec, n = re.subn(r'(<div[^>]*class="lab">最新一日(?:\([0-9-]+\))?成功率</div><div[^>]*class="val"[^>]*>)[^<]*(<span[^>]*style="font-size:13px;color:#8f959e">/ )[^<]*(</span>)',
+                 lambda m: m.group(1) + '%.0f%% ' % last + m.group(2) + '%d of %d' % (last_succ, last_n) + m.group(3),
+                 sec, count=1)
+if n != 1: print('警告: 最新一日 KPI 未匹配')
+html = html[:sec_start] + sec + html[sec_end:]
+
+# ---- 标题加口径标签 ----
+html = html.replace('今日竞价换手率前5 → 收盘涨停成功率 <span class="tag">主板口径</span>',
+                    '今日竞价换手率前5 → 收盘涨停成功率 <span class="tag">自由流通口径</span> <span class="tag">主板口径</span>')
+
+# ---- 说明文字(口径段) ----
+old_note = '口径：竞价换手率 = 竞价成交量 ÷ 实际流通股份 × 100%，与当日竞价快照的 auction_turnover_pct 完全一致（5只样本校验）。分母为实际流通股份（流通市值口径）：同花顺 float_market_cap ÷ 收盘价即得，已用通达信股本结构反推验证（如 000586 为 191,190,000 股 = 总股本剔除限售股）。注意此口径≠"竞价实际换手率/换手Z"——后者分母是自由流通股本（再剔除控股股东、高管、战投锁定筹码，000586 为 137,316,670 股，数值更大），同花顺 CLI 快照未提供该口径，故本图采用可稳定回溯的竞价换手率。实际流通股份取 12-18 快照值，期间若发生送转/解禁会有偏差，但排序以相对大小为主，影响有限。'
+new_note = '口径：竞价换手率 = 竞价成交量 ÷ 自由流通股本 × 100%（即"竞价实际换手率/换手Z"口径）。分子为同花顺竞价异动的竞价成交量 bid_volume（单位：股）；分母为自由流通股本，取自 Wind 金融数据（自由流通股本字段，已剔除控股股东、高管、战投锁定筹码，如 600586 金晶科技为 95,970 万股，小于其流通股本 141,734 万股），取 2026-12-18 快照值。已核验：Wind 数据内部自洽（自由流通市值 ÷ 收盘价 = 自由流通股本），且与同花顺反推的流通股本口径一致（如 600586 均为 141,734 万股）。自由流通股本长期稳定，期间若有个股送转/解禁会有偏差，但排序以相对大小为主，影响有限。同花顺 CLI 快照仅提供流通口径的 auction_turnover_pct（无历史），故历史自由流通口径只能按此方式自行计算。'
+if old_note not in html:
+    print('警告: 未找到旧口径说明段')
+else:
+    html = html.replace(old_note, new_note)
+
+# 数据来源补一句
+html = html.replace('数据来源：同花顺金融数据 API（历史涨停池 + 竞价异动 + 竞价快照），取数时点 2026-12-19。',
+                    '数据来源：同花顺金融数据 API（历史涨停池 + 竞价异动 + 竞价快照）+ Wind 金融数据（自由流通股本），取数时点 2026-12-19。')
+
+open('limitup_premium_trend.html', 'w', encoding='utf-8').write(html)
+print('网页已更新')
+print('平均成功率:', avg, '% (原 43.00%)')
+print('100%/0%天数:', n100, '/', n0)
+print('最新一日:', last_date, last, '%', last_succ, 'of', last_n)
+print('auDetail长度:', len(au_detail), 'auWinners长度:', len(au_winners))

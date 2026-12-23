@@ -1,1 +1,106 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5byA55uY5ZWm5Y6G5Y+y5rao5YGc5piO57uGKEhpc0xpbWl0UmVzdW1wdGlvbi9HZXRQbGF0ZUluZm9fdzM4Kee8k+WtmOS4juiCoeacrOWPjeaOqAoKc1sxNV0gPSDlrp7pmYXmtYHpgJrluILlgLwo5YWDKTsgc1sxNF0gPSDlrp7pmYXmjaLmiYvnjoclCuWunumZhea1gemAmuiCoeacrCjogqEpID0gc1sxNV0gLyDlvZPml6XmlLbnm5jku7co5ZCM6Iqx6aG65rao5YGc5rGgIGxhc3RfcHJpY2UpCuS9nOS4uuS6lOiZjuWNoeWIhuavje+8jOabv+S7oyB3aW5kX2ZyZWVfc2hhcmUuanNvbiDmnKzlnLDnp43lrZDjgIIKIiIiCmltcG9ydCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlLCBqc29uLCBvcywgZ2xvYiwgdGltZQpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQoKQkFTRSA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpDQUNIRSA9IG9zLnBhdGguam9pbihCQVNFLCAna3BsX2RhaWx5X2NhY2hlLmpzb24nKQpVQSA9ICdEYWx2aWsvMi4xLjAgKExpbnV4OyBVOyBBbmRyb2lkIDEyOyBBTE4tQUwwMCBCdWlsZC9XNTI4SlMpJwpRID0geydjJzogJ0hpc0xpbWl0UmVzdW1wdGlvbicsICdhJzogJ0dldFBsYXRlSW5mb193MzgnLCAnc3QnOiAnMTAwJywKICAgICAnUGhvbmVPU05ldyc6ICcyJywgJ0RldmljZVR5cGUnOiAnMicsICdWZXJTaW9uJzogJzUuMTEuMC4xJywKICAgICAnYXBpdic6ICd3MzMnLCAnVG9rZW4nOiAnMCcsICdVc2VySUQnOiAnMCd9CgoKZGVmIGRhdGVzX25lZWRlZCgpOgogICAgZHMgPSBzZXQoKQogICAgZm9yIGxpbmUgaW4gb3Blbihvcy5wYXRoLmpvaW4oQkFTRSwgJ2RhaWx5X3R3b3BsdXNfY29kZXMudHh0JyksIGVuY29kaW5nPSd1dGYtOCcpOgogICAgICAgIHAgPSBsaW5lLnNwbGl0KCkKICAgICAgICBpZiBsZW4ocCkgPj0gMjoKICAgICAgICAgICAgZHMuYWRkKHBbMF0pOyBkcy5hZGQocFsxXSkKICAgIHJldHVybiBzb3J0ZWQoZHMpCgoKZGVmIGZldGNoKGRhdGVfbW1kZCk6CiAgICB5ZWFyID0gZGF0ZXRpbWUubm93KCkueWVhcgogICAgcSA9IGRpY3QoUSk7IHFbJ0RhdGUnXSA9IGYne3llYXJ9LXtkYXRlX21tZGR9JwogICAgdSA9ICdodHRwczovL2FwcGhpcy5sb25naHV2aXAuY29tL3cxL2FwaS9pbmRleC5waHA/JyArIHVybGxpYi5wYXJzZS51cmxlbmNvZGUocSkKICAgIGZvciBhdHRlbXB0IGluIHJhbmdlKDMpOgogICAgICAgIHRyeToKICAgICAgICAgICAgciA9IHVybGxpYi5yZXF1ZXN0LnVybG9wZW4odXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1LCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6IFVBfSksIHRpbWVvdXQ9MjApCiAgICAgICAgICAgIGogPSBqc29uLmxvYWRzKHIucmVhZCgpLmRlY29kZSgndXRmLTgnLCAncmVwbGFjZScpKQogICAgICAgICAgICBpZiBqLmdldCgnbGlzdCcpOgogICAgICAgICAgICAgICAgcmV0dXJuIGoKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIGlmIGF0dGVtcHQgPT0gMjoKICAgICAgICAgICAgICAgIHByaW50KCcgIOKaoCDlvIDnm5jllabmipPlj5blpLHotKUnLCBkYXRlX21tZGQsIHN0cihlKVs6MTAwXSkKICAgICAgICB0aW1lLnNsZWVwKDAuNCkKICAgIHJldHVybiBOb25lCgoKZGVmIGxvY2FsX3ByaWNlKGRhdGVfbW1kZCk6CiAgICAiIiLlkIzoirHpobrmtqjlgZzmsaAgbGFzdF9wcmljZSwgdGlja2VyIC0+IHByaWNlIiIiCiAgICBvdXQgPSB7fQogICAgZm9yIGYgaW4gZ2xvYi5nbG9iKG9zLnBhdGguam9pbihCQVNFLCBmJ3Bvb2xfe2RhdGVfbW1kZH0qLmpzb24nKSk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBmb3IgeCBpbiBqc29uLmxvYWQob3BlbihmLCBlbmNvZGluZz0ndXRmLTgnKSlbJ2RhdGEnXVsnaXRlbSddOgogICAgICAgICAgICAgICAgb3V0W3hbJ3RpY2tlciddXSA9IHhbJ2xhc3RfcHJpY2UnXQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKICAgIHJldHVybiBvdXQKCgpkZWYgcGFyc2VfZGF5KGosIGRhdGVfbW1kZCk6CiAgICBwcmljZXMgPSBsb2NhbF9wcmljZShkYXRlX21tZGQpCiAgICBzdG9ja3MgPSB7fQogICAgZm9yIGcgaW4gai5nZXQoJ2xpc3QnLCBbXSk6CiAgICAgICAgZm9yIHMgaW4gZy5nZXQoJ1N0b2NrTGlzdCcsIFtdKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgY29kZSwgbmFtZSA9IHNbMF0sIHNbMV0KICAgICAgICAgICAgICAgIGFjdiA9IGZsb2F0KHNbMTVdKSAgICAgICAjIOWunumZhea1gemAmuW4guWAvCjlhYMpCiAgICAgICAgICAgICAgICB0dXJuID0gZmxvYXQoc1sxNF0pICAgICAgIyDlrp7pmYXmjaLmiYvnjoclCiAgICAgICAgICAgICAgICBib2FyZCA9IGludChzWzEwXSkgaWYgaXNpbnN0YW5jZShzWzEwXSwgKGludCwgZmxvYXQpKSBlbHNlIE5vbmUKICAgICAgICAgICAgICAgIHByaWNlID0gcHJpY2VzLmdldChjb2RlKQogICAgICAgICAgICAgICAgZmYgPSBhY3YgLyBwcmljZSBpZiBwcmljZSBhbmQgcHJpY2UgPiAwIGVsc2UgTm9uZQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgc3RvY2tzW2NvZGVdID0geyduYW1lJzogbmFtZSwgJ2Fjdic6IGFjdiwgJ2twbF90dXJuJzogdHVybiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICdib2FyZCc6IGJvYXJkLCAnZGVzYyc6IHNbOV0gaWYgbGVuKHMpID4gOSBlbHNlICcnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgJ3ByaWNlJzogcHJpY2UsICdmZl9rcGwnOiBmZn0KICAgIHJldHVybiB7J251bXMnOiBqLmdldCgnbnVtcycpLCAnc3RvY2tzJzogc3RvY2tzfQoKCmRlZiBlbnN1cmVfY2FjaGUoZGF0ZXM9Tm9uZSk6CiAgICAiIiLooaXpvZDnvJPlrZjkuK3nvLrlpLHnmoTkuqTmmJPml6XvvIzov5Tlm54gY2FjaGUgZGljdCIiIgogICAgZHMgPSBzb3J0ZWQoc2V0KGRhdGVzX25lZWRlZCgpIGlmIGRhdGVzIGlzIE5vbmUgZWxzZSBkYXRlcykpCiAgICBjYWNoZSA9IGpzb24ubG9hZChvcGVuKENBQ0hFLCBlbmNvZGluZz0ndXRmLTgnKSkgaWYgb3MucGF0aC5leGlzdHMoQ0FDSEUpIGVsc2Uge30KICAgIGZvciBEIGluIGRzOgogICAgICAgIGlmIEQgaW4gY2FjaGUgYW5kIGNhY2hlW0RdLmdldCgnc3RvY2tzJyk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaiA9IGZldGNoKEQpCiAgICAgICAgaWYgajoKICAgICAgICAgICAgY2FjaGVbRF0gPSBwYXJzZV9kYXkoaiwgRCkKICAgICAgICAgICAgcHJpbnQoZicgIOW8gOebmOWVpuihpem9kCB7RH06IHtsZW4oY2FjaGVbRF1bInN0b2NrcyJdKX0g5Y+qJykKICAgIGpzb24uZHVtcChjYWNoZSwgb3BlbihDQUNIRSwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKSwgZW5zdXJlX2FzY2lpPUZhbHNlKQogICAgcmV0dXJuIGNhY2hlCgoKZGVmIGZmX2Fzb2YoY2FjaGUsIHRpY2tlciwgRCk6CiAgICAiIiLlj5YgPD0gRCDmnIDov5HkuIDkuKrkuqTmmJPml6XnmoTlrp7pmYXmtYHpgJrogqHmnKwo6IKhKSIiIgogICAgYXJyID0gW10KICAgIGZvciBkdCwgb2JqIGluIGNhY2hlLml0ZW1zKCk6CiAgICAgICAgdiA9IG9iai5nZXQoJ3N0b2NrcycsIHt9KS5nZXQodGlja2VyKQogICAgICAgIGlmIHYgYW5kIHYuZ2V0KCdmZl9rcGwnKToKICAgICAgICAgICAgYXJyLmFwcGVuZCgoZHQsIHZbJ2ZmX2twbCddKSkKICAgIGFyci5zb3J0KCkKICAgIHByZXYgPSBbeCBmb3IgeCBpbiBhcnIgaWYgeFswXSA8PSBEXQogICAgcmV0dXJuIHByZXZbLTFdWzFdIGlmIHByZXYgZWxzZSBOb25lCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIGMgPSBlbnN1cmVfY2FjaGUoKQogICAgcHJpbnQoJ+WujOaIkCwg5YWxJywgbGVuKGMpLCAn5pelLCDokL3nm5gnLCBDQUNIRSkK
+# -*- coding: utf-8 -*-
+"""开盘啦历史涨停明细(HisLimitResumption/GetPlateInfo_w38)缓存与股本反推
+
+s[15] = 实际流通市值(元); s[14] = 实际换手率%
+实际流通股本(股) = s[15] / 当日收盘价(同花顺涨停池 last_price)
+作为五虎卡分母，替代 wind_free_share.json 本地种子。
+"""
+import urllib.request, urllib.parse, json, os, glob, time
+from datetime import datetime
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+CACHE = os.path.join(BASE, 'kpl_daily_cache.json')
+UA = 'Dalvik/2.1.0 (Linux; U; Android 12; ALN-AL00 Build/W528JS)'
+Q = {'c': 'HisLimitResumption', 'a': 'GetPlateInfo_w38', 'st': '100',
+     'PhoneOSNew': '2', 'DeviceType': '2', 'VerSion': '5.11.0.1',
+     'apiv': 'w33', 'Token': '0', 'UserID': '0'}
+
+
+def dates_needed():
+    ds = set()
+    for line in open(os.path.join(BASE, 'daily_twoplus_codes.txt'), encoding='utf-8'):
+        p = line.split()
+        if len(p) >= 2:
+            ds.add(p[0]); ds.add(p[1])
+    return sorted(ds)
+
+
+def fetch(date_mmdd):
+    year = datetime.now().year
+    q = dict(Q); q['Date'] = f'{year}-{date_mmdd}'
+    u = 'https://apphis.longhuvip.com/w1/api/index.php?' + urllib.parse.urlencode(q)
+    for attempt in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=20)
+            j = json.loads(r.read().decode('utf-8', 'replace'))
+            if j.get('list'):
+                return j
+        except Exception as e:
+            if attempt == 2:
+                print('  ⚠ 开盘啦抓取失败', date_mmdd, str(e)[:100])
+        time.sleep(0.4)
+    return None
+
+
+def local_price(date_mmdd):
+    """同花顺涨停池 last_price, ticker -> price"""
+    out = {}
+    for f in glob.glob(os.path.join(BASE, f'pool_{date_mmdd}*.json')):
+        try:
+            for x in json.load(open(f, encoding='utf-8'))['data']['item']:
+                out[x['ticker']] = x['last_price']
+        except Exception:
+            pass
+    return out
+
+
+def parse_day(j, date_mmdd):
+    prices = local_price(date_mmdd)
+    stocks = {}
+    for g in j.get('list', []):
+        for s in g.get('StockList', []):
+            try:
+                code, name = s[0], s[1]
+                acv = float(s[15])       # 实际流通市值(元)
+                turn = float(s[14])      # 实际换手率%
+                board = int(s[10]) if isinstance(s[10], (int, float)) else None
+                price = prices.get(code)
+                ff = acv / price if price and price > 0 else None
+            except Exception:
+                continue
+            stocks[code] = {'name': name, 'acv': acv, 'kpl_turn': turn,
+                            'board': board, 'desc': s[9] if len(s) > 9 else '',
+                            'price': price, 'ff_kpl': ff}
+    return {'nums': j.get('nums'), 'stocks': stocks}
+
+
+def ensure_cache(dates=None):
+    """补齐缓存中缺失的交易日，返回 cache dict"""
+    ds = sorted(set(dates_needed() if dates is None else dates))
+    cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+    for D in ds:
+        if D in cache and cache[D].get('stocks'):
+            continue
+        j = fetch(D)
+        if j:
+            cache[D] = parse_day(j, D)
+            print(f'  开盘啦补齐 {D}: {len(cache[D]["stocks"])} 只')
+    json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False)
+    return cache
+
+
+def ff_asof(cache, ticker, D):
+    """取 <= D 最近一个交易日的实际流通股本(股)"""
+    arr = []
+    for dt, obj in cache.items():
+        v = obj.get('stocks', {}).get(ticker)
+        if v and v.get('ff_kpl'):
+            arr.append((dt, v['ff_kpl']))
+    arr.sort()
+    prev = [x for x in arr if x[0] <= D]
+    return prev[-1][1] if prev else None
+
+
+if __name__ == '__main__':
+    c = ensure_cache()
+    print('完成, 共', len(c), '日, 落盘', CACHE)

@@ -1,1 +1,1 @@
-IyDnuq/moIflh4blupPlrp7njrDvvIzml6DnrKzkuInmlrnkvp3otZbvvIhvc3NfbWluaS5weSDmj5DkvpsgT1NTIFYxIOetvuWQjeS4juivu+WGme+8iQo=
+# 纯标准库实现，无第三方依赖（oss_mini.py 提供 OSS V1 签名与读写）

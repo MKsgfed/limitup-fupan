@@ -1,1 +1,137 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5Yqo5oCB5pu05paw572R6aG15Y2h54mHMS8yLzM6IOaVsOe7hCArIEtQSQrmlbDmja7mnaXoh6ogcmVjYWxjX2NvcmUucHkg55Sf5oiQ55qEIHNlcmllcy9zZWFscmF0ZS9ib2FyZC9wcm9tb3Rpb24gSlNPTuOAggoiIiIKaW1wb3J0IGpzb24sIHJlLCBzdGF0aXN0aWNzCgpkZWYgbG9hZHMobmFtZSk6CiAgICByZXR1cm4ganNvbi5sb2FkKG9wZW4obmFtZSwgZW5jb2Rpbmc9J3V0Zi04JykpCgpkZWYgbWQoZCk6CiAgICByZXR1cm4gZFs1Ol0KCnNlcmllcyA9IGxvYWRzKCdzZXJpZXNfNDAuanNvbicpCnNlYWwgPSBsb2Fkcygnc2VhbHJhdGVfNDAuanNvbicpCmJvYXJkID0gbG9hZHMoJ2JvYXJkX3NlYWxyYXRlXzQwLmpzb24nKQpwcm9tbyA9IGxvYWRzKCdwcm9tb3Rpb25fNDAuanNvbicpCgojIC0tLS0g5pWw57uEIC0tLS0KcHJlbWl1bUQgPSBbbWQoeFsnVDEnXSkgZm9yIHggaW4gc2VyaWVzXQpsaW1pdHVwRCA9IFttZCh4WydUJ10pIGZvciB4IGluIHNlcmllc10KbWVkID0gW3hbJ21lZGlhbiddIGZvciB4IGluIHNlcmllc10Kc3RkID0gW3hbJ3BzdGRldiddIGZvciB4IGluIHNlcmllc10KbnMgPSBbeFsnbiddIGZvciB4IGluIHNlcmllc10Kc2VhbFJhdGUgPSBbeFsnc2VhbF9yYXRlJ10gZm9yIHggaW4gc2VhbF0KYm9hcmRSMSA9IFt4WydyMSddIGZvciB4IGluIGJvYXJkXQpib2FyZFIyID0gW3hbJ3IyJ10gZm9yIHggaW4gYm9hcmRdCmJvYXJkUjMgPSBbeFsncjMnXSBmb3IgeCBpbiBib2FyZF0KcHJvbW8xMiA9IFt4WydyMTInXSBmb3IgeCBpbiBwcm9tb10KcHJvbW8yMyA9IFt4WydyMjMnXSBmb3IgeCBpbiBwcm9tb10KcHJvbW9GaXJzdCA9IFt4WydyMSddIGZvciB4IGluIHByb21vXQojIOaCrOa1rueql+aVsOmHj+aYoOWwhCjlvZPml6XmtqjlgZzmgLvmlbAgLT4g5bCB5p2/L+aZi+e6p+aVsOmHjykKYm9hcmRfY291bnRzID0gW3sndG90YWwnOiB4Wyd0b3RhbCddLCAnczEnOiB4WydzMSddLCAnYjEnOiB4WydiMSddLAogICAgICAgICAgICAgICAgICdzMic6IHhbJ3MyJ10sICdiMic6IHhbJ2IyJ10sICdzMyc6IHhbJ3MzJ10sICdiMyc6IHhbJ2IzJ119IGZvciB4IGluIGJvYXJkXQpwcm9tb19jb3VudHMgPSBbeyd0b3RhbCc6IHhbJ3RvdGFsJ10sICdwMSc6IHhbJ3AxJ10sICdjMic6IHhbJ2MyJ10sCiAgICAgICAgICAgICAgICAgJ3AyJzogeFsncDInXSwgJ2MzJzogeFsnYzMnXSwgJ3MxJzogeFsnczEnXSwgJ2IxJzogeFsnYjEnXX0gZm9yIHggaW4gcHJvbW9dCgpkZWYgamFycihhKToKICAgIHJldHVybiBqc29uLmR1bXBzKGEsIGVuc3VyZV9hc2NpaT1GYWxzZSkKCmRlZiBqc3N0cl9hcnIoYSk6CiAgICAiIiLml6XmnJ/mlbDnu4TnlKjljZXlvJXlj7fpo47moLwsIOS4juWOn+e9kemhteS/neaMgeS4gOiHtCIiIgogICAgcmV0dXJuICdbJyArICcsJy5qb2luKCInJXMnIiAlIHggZm9yIHggaW4gYSkgKyAnXScKCmh0bWwgPSBvcGVuKCdsaW1pdHVwX3ByZW1pdW1fdHJlbmQuaHRtbCcsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQoKZGVmIHJlcGxfYXJyKG5hbWUsIHZhbCwgcXVvdGVkPUZhbHNlKToKICAgIGdsb2JhbCBodG1sCiAgICB2YWxfc3RyID0ganNzdHJfYXJyKHZhbCkgaWYgcXVvdGVkIGVsc2UgamFycih2YWwpCiAgICBodG1sLCBuID0gcmUuc3VibihyJ3ZhciAlcyA9IFxbLio/XF07JyAlIG5hbWUsICd2YXIgJXMgPSAlczsnICUgKG5hbWUsIHZhbF9zdHIpLCBodG1sLCBjb3VudD0xLCBmbGFncz1yZS5TKQogICAgaWYgbiAhPSAxOgogICAgICAgIHByaW50KCforablkYo6ICVzIOabv+aNoiVk5qyhJyAlIChuYW1lLCBuKSkKCmZvciBuYW1lLCB2YWwgaW4gWygncHJlbWl1bUQnLCBwcmVtaXVtRCksICgnbGltaXR1cEQnLCBsaW1pdHVwRCldOgogICAgcmVwbF9hcnIobmFtZSwgdmFsLCBxdW90ZWQ9VHJ1ZSkKZm9yIG5hbWUsIHZhbCBpbiBbKCdib2FyZENvdW50cycsIGJvYXJkX2NvdW50cyksICgncHJvbW9Db3VudHMnLCBwcm9tb19jb3VudHMpXToKICAgIHJlcGxfYXJyKG5hbWUsIHZhbCkKZm9yIG5hbWUsIHZhbCBpbiBbKCdtZWQnLCBtZWQpLCAoJ3N0ZCcsIHN0ZCksICgnbnMnLCBucyksICgnc2VhbFJhdGUnLCBzZWFsUmF0ZSksCiAgICAgICAgICAgICAgICAgICgnYm9hcmRSMScsIGJvYXJkUjEpLCAoJ2JvYXJkUjInLCBib2FyZFIyKSwgKCdib2FyZFIzJywgYm9hcmRSMyksCiAgICAgICAgICAgICAgICAgICgncHJvbW8xMicsIHByb21vMTIpLCAoJ3Byb21vMjMnLCBwcm9tbzIzKSwgKCdwcm9tb0ZpcnN0JywgcHJvbW9GaXJzdCldOgogICAgcmVwbF9hcnIobmFtZSwgdmFsKQoKIyAtLS0tIOWNoeeJhzEgS1BJIC0tLS0KbWVkX3ZhbGlkID0gW3ggZm9yIHggaW4gbWVkIGlmIHggaXMgbm90IE5vbmVdCmF2Z19tZWQgPSBzdGF0aXN0aWNzLm1lYW4obWVkX3ZhbGlkKQpwb3NfZGF5cyA9IHN1bSgxIGZvciB4IGluIG1lZF92YWxpZCBpZiB4ID4gMCkKc3RkX3ZhbGlkID0gW3ggZm9yIHggaW4gc3RkIGlmIHggaXMgbm90IE5vbmVdCnN0ZF9sbywgc3RkX2hpID0gbWluKHN0ZF92YWxpZCksIG1heChzdGRfdmFsaWQpCmxhc3RfbWVkID0gbWVkWy0xXTsgbGFzdF9zdGQgPSBzdGRbLTFdCmh0bWwgPSByZS5zdWIocicoPGRpdltePl0qY2xhc3M9ImxhYiI+NDDml6XkuK3kvY3mlbDlnYflgLw8L2Rpdj48ZGl2W14+XSpjbGFzcz0idmFsIHJlZCI+KVtePF0qKDwvZGl2PiknLAogICAgICAgICAgICAgIGxhbWJkYSBtOiBtLmdyb3VwKDEpICsgJyUrLjJmJSUnICUgYXZnX21lZCArIG0uZ3JvdXAoMiksIGh0bWwsIGNvdW50PTEpCmh0bWwgPSByZS5zdWIocicoPGRpdltePl0qY2xhc3M9ImxhYiI+5Lit5L2N5pWw5Li65q2j55qE5aSp5pWwPC9kaXY+PGRpdltePl0qY2xhc3M9InZhbCI+KVtePF0qKDwvZGl2PiknLAogICAgICAgICAgICAgIGxhbWJkYSBtOiBtLmdyb3VwKDEpICsgJyVkIC8gJWQnICUgKHBvc19kYXlzLCBsZW4obWVkX3ZhbGlkKSkgKyBtLmdyb3VwKDIpLCBodG1sLCBjb3VudD0xKQpodG1sID0gcmUuc3ViKHInKDxkaXZbXj5dKmNsYXNzPSJsYWIiPuaAu+S9k+agh+WHhuW3ruWMuumXtDwvZGl2PjxkaXZbXj5dKmNsYXNzPSJ2YWwgYmx1ZSI+KVtePF0qKDwvZGl2PiknLAogICAgICAgICAgICAgIGxhbWJkYSBtOiBtLmdyb3VwKDEpICsgJyUuMmYg4oCTICUuMmYnICUgKHN0ZF9sbywgc3RkX2hpKSArIG0uZ3JvdXAoMiksIGh0bWwsIGNvdW50PTEpCiMg5pyA5paw5LiA5pelKOaXpeacn+agh+etviArIOaVsOWAvCkKaHRtbCA9IHJlLnN1YihyJyg8ZGl2W14+XSpjbGFzcz0ibGFiIj7mnIDmlrDkuIDml6VcKClbMC05LV0rKFwpPC9kaXY+PGRpdltePl0qY2xhc3M9InZhbCI+KVtePF0qKDxzcGFuW14+XSo+LyDPgyApW148XSooPC9zcGFuPiknLAogICAgICAgICAgICAgIGxhbWJkYSBtOiBtLmdyb3VwKDEpICsgcHJlbWl1bURbLTFdICsgbS5ncm91cCgyKSArICclKy4yZiUlICcgJSBsYXN0X21lZCArIG0uZ3JvdXAoMykgKyAnJS4yZicgJSBsYXN0X3N0ZCArIG0uZ3JvdXAoNCksCiAgICAgICAgICAgICAgaHRtbCwgY291bnQ9MSkKCiMgLS0tLSDljaHniYcyIEtQSSAtLS0tCnNyX3ZhbGlkID0gW3ggZm9yIHggaW4gc2VhbFJhdGUgaWYgeCBpcyBub3QgTm9uZV0KYXZnX3NyID0gc3RhdGlzdGljcy5tZWFuKHNyX3ZhbGlkKQpzcl9sbywgc3JfaGkgPSBtaW4oc3JfdmFsaWQpLCBtYXgoc3JfdmFsaWQpCmhpX2RheSA9IHByZW1pdW1EW3NlYWxSYXRlLmluZGV4KHNyX2hpKV0KbG9fZGF5ID0gcHJlbWl1bURbc2VhbFJhdGUuaW5kZXgoc3JfbG8pXQpodG1sID0gcmUuc3ViKHInKDxkaXZbXj5dKmNsYXNzPSJsYWIiPjQw5pel5bmz5Z2H5bCB5p2/546HPC9kaXY+PGRpdltePl0qY2xhc3M9InZhbCByZWQiPilbXjxdKig8L2Rpdj4pJywKICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICclLjJmJSUnICUgYXZnX3NyICsgbS5ncm91cCgyKSwgaHRtbCwgY291bnQ9MSkKaHRtbCA9IHJlLnN1YihyJyg8ZGl2W14+XSpjbGFzcz0ibGFiIj7lsIHmnb/njofljLrpl7Q8L2Rpdj48ZGl2W14+XSpjbGFzcz0idmFsIGJsdWUiPilbXjxdKig8L2Rpdj4pJywKICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICclLjJmJSUg4oCTICUuMmYlJScgJSAoc3JfbG8sIHNyX2hpKSArIG0uZ3JvdXAoMiksIGh0bWwsIGNvdW50PTEpCmh0bWwgPSByZS5zdWIocicoPGRpdltePl0qY2xhc3M9ImxhYiI+5pyA6auYIFwoKVteKV0qKFwpPC9kaXY+PGRpdltePl0qY2xhc3M9InZhbCByZWQiPilbXjxdKig8L2Rpdj4pJywKICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArIGhpX2RheSArIG0uZ3JvdXAoMikgKyAnJS4yZiUlJyAlIHNyX2hpICsgbS5ncm91cCgzKSwgaHRtbCwgY291bnQ9MSkKaHRtbCA9IHJlLnN1YihyJyg8ZGl2W14+XSpjbGFzcz0ibGFiIj7mnIDkvY4gXCgpW14pXSooXCk8L2Rpdj48ZGl2W14+XSpjbGFzcz0idmFsIj4pW148XSooPC9kaXY+KScsCiAgICAgICAgICAgICAgbGFtYmRhIG06IG0uZ3JvdXAoMSkgKyBsb19kYXkgKyBtLmdyb3VwKDIpICsgJyUuMmYlJScgJSBzcl9sbyArIG0uZ3JvdXAoMyksIGh0bWwsIGNvdW50PTEpCiMg5Y2h54mHMiDlj6PlvoTkuI7or7TmmI4gKOWFqOW4guWcuumdnlNUKQpodG1sID0gcmUuc3ViKHInKOavj+aXpeWwgeadv+eOh1xzKjxzcGFuW14+XSpjbGFzcz0idGFnIltePl0qPilbXjxdKig8L3NwYW4+KScsCiAgICAgICAgICAgICAgbGFtYmRhIG06IG0uZ3JvdXAoMSkgKyAn5YWo5biC5Zy66Z2eU1Tlj6PlvoQnICsgbS5ncm91cCgyKSwgaHRtbCwgY291bnQ9MSkKaHRtbCA9IHJlLnN1YihyJ+WPo+W+hO+8muS4u+advyA9IOayqua3seS4u+adv++8iOWJlOmZpOWIm+S4muadvy/np5HliJvmnb8vU1Qv5YyX5Lqk5omA77yJ77yb5bCB5p2/546HID0gW15cbjxdKueCuOadv+aMh+ebmOS4reinpuWPiua2qOWBnOS9huaUtuebmOacquWwgeS9j+OAgicsCiAgICAgICAgICAgICAgJ+WPo+W+hO+8muWFqOW4guWcuumdnlNUID0g5rKq5rex5Li75p2/L+WIm+S4muadvy/np5HliJvmnb8v5YyX5Lqk5omA77yI5LuF5YmU6ZmkU1TvvInvvJvlsIHmnb/njocgPSDlhajluILlnLrpnZ5TVOa2qOWBnOWutuaVsCDDtyAo5YWo5biC5Zy66Z2eU1TmtqjlgZzlrrbmlbAgKyDlhajluILlnLrpnZ5TVOeCuOadv+WutuaVsCnjgILngrjmnb/mjIfnm5jkuK3op6blj4rmtqjlgZzkvYbmlLbnm5jmnKrlsIHkvY/jgIInLAogICAgICAgICAgICAgIGh0bWwsIGNvdW50PTEpCmhpX3NlYWwgPSBzZWFsW3NlYWxSYXRlLmluZGV4KHNyX2hpKV0KbG9fc2VhbCA9IHNlYWxbc2VhbFJhdGUuaW5kZXgoc3JfbG8pXQpub3RlID0gKCfor7TmmI7vvJrlsIHmnb/njoflj43mmKDlvZPml6XlsIHmnb/otYTph5HnmoTlnZrlhrPnqIvluqbjgIIlcyDovr4gJS4yZiUlIOS4uuWMuumXtOWzsOWAvO+8iOW9k+aXpea2qOWBnCVk5Y+q77yJ77yMJXMg5LuFICUuMmYlJSDkuLrosLflgLzvvIjngrjmnb8lZOWPqiAmZ3Q7IOa2qOWBnCVk5Y+q77yJ77yM5pi+56S65omT5p2/5oOF57uq5Ymn54OI5rOi5Yqo44CCJwogICAgICAgICUgKGhpX2RheSwgc3JfaGksIGhpX3NlYWxbJ2x1J10sIGxvX2RheSwgc3JfbG8sIGxvX3NlYWxbJ2JyZWFrJ10sIGxvX3NlYWxbJ2x1J10pKQpodG1sID0gcmUuc3ViKHIn6K+05piO77ya5bCB5p2/546H5Y+N5pig5b2T5pel5bCB5p2/6LWE6YeR55qE5Z2a5Yaz56iL5bqm44CCW15cbjxdKuWJp+eDiOazouWKqOOAgicsCiAgICAgICAgICAgICAgbGFtYmRhIG06IG5vdGUsIGh0bWwsIGNvdW50PTEpCgojIC0tLS0g5Y2h54mHMyBLUEkgKEpT5YaF56Gs57yW56CBLCAzMTMtMzE56KGMKSAtLS0tCnIxX3ZhbGlkID0gW3ggZm9yIHggaW4gYm9hcmRSMSBpZiB4IGlzIG5vdCBOb25lXQpyMl92YWxpZCA9IFt4IGZvciB4IGluIGJvYXJkUjIgaWYgeCBpcyBub3QgTm9uZV0KcjNfdmFsaWQgPSBbeCBmb3IgeCBpbiBib2FyZFIzIGlmIHggaXMgbm90IE5vbmVdCnAxMl92YWxpZCA9IFt4IGZvciB4IGluIHByb21vMTIgaWYgeCBpcyBub3QgTm9uZV0KcDIzX3ZhbGlkID0gW3ggZm9yIHggaW4gcHJvbW8yMyBpZiB4IGlzIG5vdCBOb25lXQpwZl92YWxpZCA9IFt4IGZvciB4IGluIHByb21vRmlyc3QgaWYgeCBpcyBub3QgTm9uZV0Kc2VhbF9hdmcgPSBbc3RhdGlzdGljcy5tZWFuKHIxX3ZhbGlkKSwgc3RhdGlzdGljcy5tZWFuKHIyX3ZhbGlkKSwgc3RhdGlzdGljcy5tZWFuKHIzX3ZhbGlkKV0KcHJvbW9fYXZnID0gW3N0YXRpc3RpY3MubWVhbihwMTJfdmFsaWQpLCBzdGF0aXN0aWNzLm1lYW4ocDIzX3ZhbGlkKV0KcGZfYXZnID0gc3RhdGlzdGljcy5tZWFuKHBmX3ZhbGlkKSBpZiBwZl92YWxpZCBlbHNlIDAKcDFfYmFzZSA9IHN0YXRpc3RpY3MubWVhbihbeFsncDEnXSBmb3IgeCBpbiBwcm9tb10pCnAyX2Jhc2UgPSBzdGF0aXN0aWNzLm1lYW4oW3hbJ3AyJ10gZm9yIHggaW4gcHJvbW9dKQpzX3RvdGFsID0gc3VtKHhbJ3MxJ10gZm9yIHggaW4gYm9hcmQpOyBiX3RvdGFsID0gc3VtKHhbJ2IxJ10gZm9yIHggaW4gYm9hcmQpCnMxMl90b3RhbCA9IHN1bSh4WydzMiddIGZvciB4IGluIGJvYXJkKTsgYjEyX3RvdGFsID0gc3VtKHhbJ2IyJ10gZm9yIHggaW4gYm9hcmQpCnMyM190b3RhbCA9IHN1bSh4WydzMyddIGZvciB4IGluIGJvYXJkKTsgYjIzX3RvdGFsID0gc3VtKHhbJ2IzJ10gZm9yIHggaW4gYm9hcmQpCmh0bWwgPSByZS5zdWIociIoZ2V0RWxlbWVudEJ5SWRcKCdrcGkxJ1wpXC50ZXh0Q29udGVudCA9ICkoPzppc1NlYWwgXD8gKT8nW14nXSonKD86IDogJ1teJ10qJyk/IiwKICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICJpc1NlYWwgPyAnJS4yZiUlJyA6ICclLjJmJSUnIiAlIChzZWFsX2F2Z1swXSwgcGZfYXZnKSwgaHRtbCwgY291bnQ9MSkKaHRtbCA9IHJlLnN1YihyIihnZXRFbGVtZW50QnlJZFwoJ2twaTInXClcLnRleHRDb250ZW50ID0gaXNTZWFsIFw/ICcpW14nXSooJyA6ICcpW14nXSooJzspIiwKICAgICAgICAgICAgICBsYW1iZGEgbTogbS5ncm91cCgxKSArICclLjJmJSUnICUgc2VhbF9hdmdbMV0gKyBtLmdyb3VwKDIpICsgJyUuMmYlJScgJSBwcm9tb19hdmdbMF0gKyBtLmdyb3VwKDMpLCBodG1sLCBjb3VudD0xKQpodG1sID0gcmUuc3ViKHIiKGdldEVsZW1lbnRCeUlkXCgna3BpMydcKVwudGV4dENvbnRlbnQgPSBpc1NlYWwgXD8gJylbXiddKignIDogJylbXiddKignOykiLAogICAgICAgICAgICAgIGxhbWJkYSBtOiBtLmdyb3VwKDEpICsgJyUuMmYlJScgJSBzZWFsX2F2Z1syXSArIG0uZ3JvdXAoMikgKyAnJS4yZiUlJyAlIHByb21vX2F2Z1sxXSArIG0uZ3JvdXAoMyksIGh0bWwsIGNvdW50PTEpCmh0bWwgPSByZS5zdWIociIoZ2V0RWxlbWVudEJ5SWRcKCdrcGk0J1wpXC50ZXh0Q29udGVudCA9IGlzU2VhbCBcPyAnKVteJ10qKCcgOiAnKVteJ10qKCc7KSIsCiAgICAgICAgICAgICAgbGFtYmRhIG06IG0uZ3JvdXAoMSkgKyAnJWQgLyAlZCAvICVkJyAlIChzX3RvdGFsICsgYl90b3RhbCwgczEyX3RvdGFsICsgYjEyX3RvdGFsLCBzMjNfdG90YWwgKyBiMjNfdG90YWwpICsgbS5ncm91cCgyKSArICflnYfnuqYgJWQgLyAlZCcgJSAocm91bmQocDFfYmFzZSksIHJvdW5kKHAyX2Jhc2UpKSArIG0uZ3JvdXAoMyksIGh0bWwsIGNvdW50PTEpCgojIC0tLS0g5Y+W5pWw5pe254K5IC0tLS0KdG9kYXkgPSBfX2ltcG9ydF9fKCdkYXRldGltZScpLmRhdGV0aW1lLm5vdyhfX2ltcG9ydF9fKCdkYXRldGltZScpLnRpbWV6b25lKF9faW1wb3J0X18oJ2RhdGV0aW1lJykudGltZWRlbHRhKGhvdXJzPTgpKSkuc3RyZnRpbWUoJyVZLSVtLSVkJykKaHRtbCA9IGh0bWwucmVwbGFjZSgn5Y+W5pWw5pe254K5IDIwMjYtMTItMTknLCAn5Y+W5pWw5pe254K5ICcgKyB0b2RheSkKCm9wZW4oJ2xpbWl0dXBfcHJlbWl1bV90cmVuZC5odG1sJywgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShodG1sKQpwcmludCgn5Y2h54mHMS8yLzPlt7Lmm7TmlrAgfCBwcmVtaXVtROacqz0nLCBwcmVtaXVtRFstMV0sICd8IOS4reS9jeWdh+WAvD0lKy4yZiUlJyAlIGF2Z19tZWQsCiAgICAgICd8IOW5s+Wdh+Wwgeadv+eOhz0lLjJmJSUnICUgYXZnX3NyKQo=
+# -*- coding: utf-8 -*-
+"""动态更新网页卡片1/2/3: 数组 + KPI
+数据来自 recalc_core.py 生成的 series/sealrate/board/promotion JSON。
+"""
+import json, re, statistics
+
+def loads(name):
+    return json.load(open(name, encoding='utf-8'))
+
+def md(d):
+    return d[5:]
+
+series = loads('series_40.json')
+seal = loads('sealrate_40.json')
+board = loads('board_sealrate_40.json')
+promo = loads('promotion_40.json')
+
+# ---- 数组 ----
+premiumD = [md(x['T1']) for x in series]
+limitupD = [md(x['T']) for x in series]
+med = [x['median'] for x in series]
+std = [x['pstdev'] for x in series]
+ns = [x['n'] for x in series]
+sealRate = [x['seal_rate'] for x in seal]
+boardR1 = [x['r1'] for x in board]
+boardR2 = [x['r2'] for x in board]
+boardR3 = [x['r3'] for x in board]
+promo12 = [x['r12'] for x in promo]
+promo23 = [x['r23'] for x in promo]
+promoFirst = [x['r1'] for x in promo]
+# 悬浮窗数量映射(当日涨停总数 -> 封板/晋级数量)
+board_counts = [{'total': x['total'], 's1': x['s1'], 'b1': x['b1'],
+                 's2': x['s2'], 'b2': x['b2'], 's3': x['s3'], 'b3': x['b3']} for x in board]
+promo_counts = [{'total': x['total'], 'p1': x['p1'], 'c2': x['c2'],
+                 'p2': x['p2'], 'c3': x['c3'], 's1': x['s1'], 'b1': x['b1']} for x in promo]
+
+def jarr(a):
+    return json.dumps(a, ensure_ascii=False)
+
+def jsstr_arr(a):
+    """日期数组用单引号风格, 与原网页保持一致"""
+    return '[' + ','.join("'%s'" % x for x in a) + ']'
+
+html = open('limitup_premium_trend.html', encoding='utf-8').read()
+
+def repl_arr(name, val, quoted=False):
+    global html
+    val_str = jsstr_arr(val) if quoted else jarr(val)
+    html, n = re.subn(r'var %s = \[.*?\];' % name, 'var %s = %s;' % (name, val_str), html, count=1, flags=re.S)
+    if n != 1:
+        print('警告: %s 替换%d次' % (name, n))
+
+for name, val in [('premiumD', premiumD), ('limitupD', limitupD)]:
+    repl_arr(name, val, quoted=True)
+for name, val in [('boardCounts', board_counts), ('promoCounts', promo_counts)]:
+    repl_arr(name, val)
+for name, val in [('med', med), ('std', std), ('ns', ns), ('sealRate', sealRate),
+                  ('boardR1', boardR1), ('boardR2', boardR2), ('boardR3', boardR3),
+                  ('promo12', promo12), ('promo23', promo23), ('promoFirst', promoFirst)]:
+    repl_arr(name, val)
+
+# ---- 卡片1 KPI ----
+med_valid = [x for x in med if x is not None]
+avg_med = statistics.mean(med_valid)
+pos_days = sum(1 for x in med_valid if x > 0)
+std_valid = [x for x in std if x is not None]
+std_lo, std_hi = min(std_valid), max(std_valid)
+last_med = med[-1]; last_std = std[-1]
+html = re.sub(r'(<div[^>]*class="lab">40日中位数均值</div><div[^>]*class="val red">)[^<]*(</div>)',
+              lambda m: m.group(1) + '%+.2f%%' % avg_med + m.group(2), html, count=1)
+html = re.sub(r'(<div[^>]*class="lab">中位数为正的天数</div><div[^>]*class="val">)[^<]*(</div>)',
+              lambda m: m.group(1) + '%d / %d' % (pos_days, len(med_valid)) + m.group(2), html, count=1)
+html = re.sub(r'(<div[^>]*class="lab">总体标准差区间</div><div[^>]*class="val blue">)[^<]*(</div>)',
+              lambda m: m.group(1) + '%.2f – %.2f' % (std_lo, std_hi) + m.group(2), html, count=1)
+# 最新一日(日期标签 + 数值)
+html = re.sub(r'(<div[^>]*class="lab">最新一日\()[0-9-]+(\)</div><div[^>]*class="val">)[^<]*(<span[^>]*>/ σ )[^<]*(</span>)',
+              lambda m: m.group(1) + premiumD[-1] + m.group(2) + '%+.2f%% ' % last_med + m.group(3) + '%.2f' % last_std + m.group(4),
+              html, count=1)
+
+# ---- 卡片2 KPI ----
+sr_valid = [x for x in sealRate if x is not None]
+avg_sr = statistics.mean(sr_valid)
+sr_lo, sr_hi = min(sr_valid), max(sr_valid)
+hi_day = premiumD[sealRate.index(sr_hi)]
+lo_day = premiumD[sealRate.index(sr_lo)]
+html = re.sub(r'(<div[^>]*class="lab">40日平均封板率</div><div[^>]*class="val red">)[^<]*(</div>)',
+              lambda m: m.group(1) + '%.2f%%' % avg_sr + m.group(2), html, count=1)
+html = re.sub(r'(<div[^>]*class="lab">封板率区间</div><div[^>]*class="val blue">)[^<]*(</div>)',
+              lambda m: m.group(1) + '%.2f%% – %.2f%%' % (sr_lo, sr_hi) + m.group(2), html, count=1)
+html = re.sub(r'(<div[^>]*class="lab">最高 \()[^)]*(\)</div><div[^>]*class="val red">)[^<]*(</div>)',
+              lambda m: m.group(1) + hi_day + m.group(2) + '%.2f%%' % sr_hi + m.group(3), html, count=1)
+html = re.sub(r'(<div[^>]*class="lab">最低 \()[^)]*(\)</div><div[^>]*class="val">)[^<]*(</div>)',
+              lambda m: m.group(1) + lo_day + m.group(2) + '%.2f%%' % sr_lo + m.group(3), html, count=1)
+# 卡片2 口径与说明 (全市场非ST)
+html = re.sub(r'(每日封板率\s*<span[^>]*class="tag"[^>]*>)[^<]*(</span>)',
+              lambda m: m.group(1) + '全市场非ST口径' + m.group(2), html, count=1)
+html = re.sub(r'口径：主板 = 沪深主板（剔除创业板/科创板/ST/北交所）；封板率 = [^\n<]*炸板指盘中触及涨停但收盘未封住。',
+              '口径：全市场非ST = 沪深主板/创业板/科创板/北交所（仅剔除ST）；封板率 = 全市场非ST涨停家数 ÷ (全市场非ST涨停家数 + 全市场非ST炸板家数)。炸板指盘中触及涨停但收盘未封住。',
+              html, count=1)
+hi_seal = seal[sealRate.index(sr_hi)]
+lo_seal = seal[sealRate.index(sr_lo)]
+note = ('说明：封板率反映当日封板资金的坚决程度。%s 达 %.2f%% 为区间峰值（当日涨停%d只），%s 仅 %.2f%% 为谷值（炸板%d只 &gt; 涨停%d只），显示打板情绪剧烈波动。'
+        % (hi_day, sr_hi, hi_seal['lu'], lo_day, sr_lo, lo_seal['break'], lo_seal['lu']))
+html = re.sub(r'说明：封板率反映当日封板资金的坚决程度。[^\n<]*剧烈波动。',
+              lambda m: note, html, count=1)
+
+# ---- 卡片3 KPI (JS内硬编码, 313-319行) ----
+r1_valid = [x for x in boardR1 if x is not None]
+r2_valid = [x for x in boardR2 if x is not None]
+r3_valid = [x for x in boardR3 if x is not None]
+p12_valid = [x for x in promo12 if x is not None]
+p23_valid = [x for x in promo23 if x is not None]
+pf_valid = [x for x in promoFirst if x is not None]
+seal_avg = [statistics.mean(r1_valid), statistics.mean(r2_valid), statistics.mean(r3_valid)]
+promo_avg = [statistics.mean(p12_valid), statistics.mean(p23_valid)]
+pf_avg = statistics.mean(pf_valid) if pf_valid else 0
+p1_base = statistics.mean([x['p1'] for x in promo])
+p2_base = statistics.mean([x['p2'] for x in promo])
+s_total = sum(x['s1'] for x in board); b_total = sum(x['b1'] for x in board)
+s12_total = sum(x['s2'] for x in board); b12_total = sum(x['b2'] for x in board)
+s23_total = sum(x['s3'] for x in board); b23_total = sum(x['b3'] for x in board)
+html = re.sub(r"(getElementById\('kpi1'\)\.textContent = )(?:isSeal \? )?'[^']*'(?: : '[^']*')?",
+              lambda m: m.group(1) + "isSeal ? '%.2f%%' : '%.2f%%'" % (seal_avg[0], pf_avg), html, count=1)
+html = re.sub(r"(getElementById\('kpi2'\)\.textContent = isSeal \? ')[^']*(' : ')[^']*(';)",
+              lambda m: m.group(1) + '%.2f%%' % seal_avg[1] + m.group(2) + '%.2f%%' % promo_avg[0] + m.group(3), html, count=1)
+html = re.sub(r"(getElementById\('kpi3'\)\.textContent = isSeal \? ')[^']*(' : ')[^']*(';)",
+              lambda m: m.group(1) + '%.2f%%' % seal_avg[2] + m.group(2) + '%.2f%%' % promo_avg[1] + m.group(3), html, count=1)
+html = re.sub(r"(getElementById\('kpi4'\)\.textContent = isSeal \? ')[^']*(' : ')[^']*(';)",
+              lambda m: m.group(1) + '%d / %d / %d' % (s_total + b_total, s12_total + b12_total, s23_total + b23_total) + m.group(2) + '均约 %d / %d' % (round(p1_base), round(p2_base)) + m.group(3), html, count=1)
+
+# ---- 取数时点 ----
+today = __import__('datetime').datetime.now(__import__('datetime').timezone(__import__('datetime').timedelta(hours=8))).strftime('%Y-%m-%d')
+html = html.replace('取数时点 2026-12-19', '取数时点 ' + today)
+
+open('limitup_premium_trend.html', 'w', encoding='utf-8').write(html)
+print('卡片1/2/3已更新 | premiumD末=', premiumD[-1], '| 中位均值=%+.2f%%' % avg_med,
+      '| 平均封板率=%.2f%%' % avg_sr)

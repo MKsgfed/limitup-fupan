@@ -1,1 +1,39 @@
-Uk9TVGVtcGxhdGVGb3JtYXRWZXJzaW9uOiAnMjAxNS0wOS0wMScKVHJhbnNmb3JtOiAnQWxpeXVuOjpTZXJ2ZXJsZXNzLTIwMTgtMDQtMDMnClJlc291cmNlczoKICBsaW1pdHVwLXNlcnZpY2U6CiAgICBUeXBlOiAnQWxpeXVuOjpTZXJ2ZXJsZXNzOjpTZXJ2aWNlJwogICAgUHJvcGVydGllczoKICAgICAgRGVzY3JpcHRpb246ICfnn63nur/mg4Xnu6rlpI3nm5jmr4/ml6Xnuq/lhaznvZHmm7TmlrAgKyBIVFRQIOe9kemhteWFpeWPoycKICAgICAgIyDlj6/pgInvvJrmlLnnlKggUkFNIOacjeWKoeinkuiJsiBTVFMg5Yet6K+B77yI5YiZ5peg6ZyA5aGrIEFLL1NL77yJCiAgICAgICMgUm9sZTogJ2FjczpyYW06OllPVVJfQUNDT1VOVF9JRDpyb2xlL2xpbWl0dXAtZmMtb3NzLXJvbGUnCiAgICBsaW1pdHVwLXVwZGF0ZXI6CiAgICAgIFR5cGU6ICdBbGl5dW46OlNlcnZlcmxlc3M6OkZ1bmN0aW9uJwogICAgICBQcm9wZXJ0aWVzOgogICAgICAgIEhhbmRsZXI6IGFsaXl1bl9oYW5kbGVyLmhhbmRsZXIKICAgICAgICBSdW50aW1lOiBweXRob24zLjEwCiAgICAgICAgQ29kZVVyaTogLi8KICAgICAgICBNZW1vcnlTaXplOiA1MTIKICAgICAgICBUaW1lb3V0OiA2MDAKICAgICAgICBFbnZpcm9ubWVudFZhcmlhYmxlczoKICAgICAgICAgIE9TU19CVUNLRVQ6ICd3dWh1ZnVwYW4nCiAgICAgICAgICBPU1NfRU5EUE9JTlQ6ICdvc3MtY24tc2hlbnpoZW4taW50ZXJuYWwuYWxpeXVuY3MuY29tJwogICAgICAgICAgQUxJQkFCQV9DTE9VRF9BQ0NFU1NfS0VZX0lEOiAnWU9VUl9BQ0NFU1NfS0VZX0lEJwogICAgICAgICAgQUxJQkFCQV9DTE9VRF9BQ0NFU1NfS0VZX1NFQ1JFVDogJ1lPVVJfQUNDRVNTX0tFWV9TRUNSRVQnCiAgICAgICAgICBSRUZSRVNIX1RPS0VOOiAnbGltaXR1cDIwMjYnCiAgICAgICAgRXZlbnRzOgogICAgICAgICAgd2ViLWh0dHA6CiAgICAgICAgICAgIFR5cGU6IEhUVFAKICAgICAgICAgICAgUHJvcGVydGllczoKICAgICAgICAgICAgICBBdXRoVHlwZTogQU5PTllNT1VTCiAgICAgICAgICAgICAgTWV0aG9kczogWydHRVQnLCAnSEVBRCddCiAgICAgICAgICB0aW1lci0xNTM1OgogICAgICAgICAgICBUeXBlOiBUaW1lcgogICAgICAgICAgICBQcm9wZXJ0aWVzOgogICAgICAgICAgICAgIENyb25FeHByZXNzaW9uOiAnQ1JPTl9UWj1Bc2lhL1NoYW5naGFpIDAgMzUgMTUgKiAqIDEtNScKICAgICAgICAgICAgICBFbmFibGU6IHRydWUKICAgICAgICAgIHRpbWVyLTE2NDA6CiAgICAgICAgICAgIFR5cGU6IFRpbWVyCiAgICAgICAgICAgIFByb3BlcnRpZXM6CiAgICAgICAgICAgICAgQ3JvbkV4cHJlc3Npb246ICdDUk9OX1RaPUFzaWEvU2hhbmdoYWkgMCA0MCAxNiAqICogMS01JwogICAgICAgICAgICAgIEVuYWJsZTogdHJ1ZQo=
+ROSTemplateFormatVersion: '2015-09-01'
+Transform: 'Aliyun::Serverless-2018-04-03'
+Resources:
+  limitup-service:
+    Type: 'Aliyun::Serverless::Service'
+    Properties:
+      Description: '短线情绪复盘每日纯公网更新 + HTTP 网页入口'
+      # 可选：改用 RAM 服务角色 STS 凭证（则无需填 AK/SK）
+      # Role: 'acs:ram::YOUR_ACCOUNT_ID:role/limitup-fc-oss-role'
+    limitup-updater:
+      Type: 'Aliyun::Serverless::Function'
+      Properties:
+        Handler: aliyun_handler.handler
+        Runtime: python3.10
+        CodeUri: ./
+        MemorySize: 512
+        Timeout: 600
+        EnvironmentVariables:
+          OSS_BUCKET: 'wuhufupan'
+          OSS_ENDPOINT: 'oss-cn-shenzhen-internal.aliyuncs.com'
+          ALIBABA_CLOUD_ACCESS_KEY_ID: 'YOUR_ACCESS_KEY_ID'
+          ALIBABA_CLOUD_ACCESS_KEY_SECRET: 'YOUR_ACCESS_KEY_SECRET'
+          REFRESH_TOKEN: 'limitup2026'
+        Events:
+          web-http:
+            Type: HTTP
+            Properties:
+              AuthType: ANONYMOUS
+              Methods: ['GET', 'HEAD']
+          timer-1535:
+            Type: Timer
+            Properties:
+              CronExpression: 'CRON_TZ=Asia/Shanghai 0 35 15 * * 1-5'
+              Enable: true
+          timer-1640:
+            Type: Timer
+            Properties:
+              CronExpression: 'CRON_TZ=Asia/Shanghai 0 40 16 * * 1-5'
+              Enable: true

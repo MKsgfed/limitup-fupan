@@ -1,1 +1,21 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIi5oqKIGNsb3VkX3JlcG8g5omT5YyF5oiQ6Zi/6YeM5LqRIEZDIOWPr+ebtOaOpeS4iuS8oOeahCB6aXDvvIjmjpLpmaTniYjmnKzmjqfliLbkuI7lvIDlj5HohJrmnKzvvIkiIiIKaW1wb3J0IG9zLCB6aXBmaWxlCgpTUkMgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKT1VUID0gb3MucGF0aC5qb2luKFNSQywgJ2ZjX2J1bmRsZS56aXAnKQpFWENMVURFX0RJUlMgPSB7Jy5naXQnLCAnLmdpdGh1YicsICdfX3B5Y2FjaGVfXycsICdfY2xvdWRfdGVzdCcsICdfYmFrX2twbF9zd2l0Y2gnLCAnX3dobCcsICdfdmVuZG9yJ30KRVhDTFVERV9GSUxFUyA9IHsncGFja19mY196aXAucHknLCAnZmNfYnVuZGxlLnppcCcsICdhbGl5dW5faGFuZGxlcl9vc3MyX2Jhay5weScsICdfdGVzdF9mYzMucHknfQoKbiA9IDAKd2l0aCB6aXBmaWxlLlppcEZpbGUoT1VULCAndycsIHppcGZpbGUuWklQX0RFRkxBVEVELCBjb21wcmVzc2xldmVsPTYpIGFzIHo6CiAgICBmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2FsayhTUkMpOgogICAgICAgIGRpcnNbOl0gPSBbZCBmb3IgZCBpbiBkaXJzIGlmIGQgbm90IGluIEVYQ0xVREVfRElSU10KICAgICAgICBmb3IgZm4gaW4gZmlsZXM6CiAgICAgICAgICAgIGlmIGZuIGluIEVYQ0xVREVfRklMRVMgb3IgZm4uZW5kc3dpdGgoJy5weWMnKToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHAgPSBvcy5wYXRoLmpvaW4ocm9vdCwgZm4pCiAgICAgICAgICAgIHJlbCA9IG9zLnBhdGgucmVscGF0aChwLCBTUkMpLnJlcGxhY2UoJ1xcJywgJy8nKQogICAgICAgICAgICB6LndyaXRlKHAsIHJlbCkKICAgICAgICAgICAgbiArPSAxCnByaW50KCflt7LmiZPljIUgJWQg5Liq5paH5Lu2IC0+ICVzICglLjJmIE1CKScgJSAobiwgT1VULCBvcy5wYXRoLmdldHNpemUoT1VUKSAvIDEwMjQgLyAxMDI0KSkK
+# -*- coding: utf-8 -*-
+"""把 cloud_repo 打包成阿里云 FC 可直接上传的 zip（排除版本控制与开发脚本）"""
+import os, zipfile
+
+SRC = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(SRC, 'fc_bundle.zip')
+EXCLUDE_DIRS = {'.git', '.github', '__pycache__', '_cloud_test', '_bak_kpl_switch', '_whl', '_vendor'}
+EXCLUDE_FILES = {'pack_fc_zip.py', 'fc_bundle.zip', 'aliyun_handler_oss2_bak.py', '_test_fc3.py'}
+
+n = 0
+with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+    for root, dirs, files in os.walk(SRC):
+        dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS]
+        for fn in files:
+            if fn in EXCLUDE_FILES or fn.endswith('.pyc'):
+                continue
+            p = os.path.join(root, fn)
+            rel = os.path.relpath(p, SRC).replace('\\', '/')
+            z.write(p, rel)
+            n += 1
+print('已打包 %d 个文件 -> %s (%.2f MB)' % (n, OUT, os.path.getsize(OUT) / 1024 / 1024))
