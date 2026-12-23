@@ -64,7 +64,7 @@ def em_pool(kind, date8):
          '&dpt=wz.ztzt&Pageindex=0&pagesize=1000&sort=%s&date=%s' % (api, sort, date8))
     j = http_json(u)
     d = (j or {}).get('data') or {}
-    return (d.get('pool') or [], d.get('tc') or 0)
+    return (d.get('pool') or [], d.get('tc') or 0, str(d.get('qdate') or ''))
 
 
 def fmt_time(v):
@@ -78,11 +78,13 @@ def write_pool_files(D):
     """D=YYYY-MM-DD -> pool/break/down_MM-DD.json"""
     d = D[5:]
     date8 = D.replace('-', '')
-    zt, tc = em_pool('ZT', date8)
+    zt, tc, qdate = em_pool('ZT', date8)
     if not tc:
         raise RuntimeError('东财 %s 涨停池为空（非交易日或数据尚未生成）' % D)
-    zb, _ = em_pool('ZB', date8)
-    dt, _ = em_pool('DT', date8)
+    if qdate and qdate != date8:
+        raise RuntimeError('东财实际交易日 %s != 目标 %s（当日未收盘或非交易日，拒绝写入）' % (qdate, date8))
+    zb, _, _ = em_pool('ZB', date8)
+    dt, _, _ = em_pool('DT', date8)
     log('东财池 %s: 涨停%d 炸板%d 跌停%d' % (D, len(zt), len(zb), len(dt)))
 
     pool = [{'thscode': thscode(x['c']), 'ticker': x['c'], 'name': x['n'],
@@ -315,8 +317,9 @@ def append_calendar(cal):
     while cur.date() <= today:
         ds = cur.strftime('%Y-%m-%d')
         if cur.weekday() < 5:
-            _, tc = em_pool('ZT', ds.replace('-', ''))
-            if tc:
+            _, tc, qdate = em_pool('ZT', ds.replace('-', ''))
+            # 东财忽略 date 参数、只返回最近一个交易日；必须用 qdate 校验，避免把未收盘日或节假日误加进日历
+            if tc and qdate == ds.replace('-', '') and datetime.now(TZ).strftime('%Y-%m-%d') >= ds:
                 added.append(ds)
                 cal.append(ds)
         cur += timedelta(days=1)
