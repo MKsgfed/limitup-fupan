@@ -65,8 +65,17 @@ def run_cli(args, output=None):
 
 
 def get_calendar():
-    d = run_cli(['market', 'calendar'], output='cal_probe.json')
-    return [bj(b['date_ms']) for b in d['data']['item']]
+    # 云端无本地同花顺 CLI：直接读取由纯公网页回写的 cal_probe.json
+    if shutil.which('hithink-finance') is None:
+        d = json.load(open('cal_probe.json', encoding='utf-8'))
+        return [bj(b['date_ms']) for b in d['data']['item']]
+    try:
+        d = run_cli(['market', 'calendar'], output='cal_probe.json')
+        return [bj(b['date_ms']) for b in d['data']['item']]
+    except Exception as e:
+        log('  ⚠ CLI 日历不可用(%s)，回退 cal_probe.json' % str(e)[:120])
+        d = json.load(open('cal_probe.json', encoding='utf-8'))
+        return [bj(b['date_ms']) for b in d['data']['item']]
 
 
 def load_pool(d):
