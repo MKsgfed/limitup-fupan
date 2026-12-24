@@ -81,8 +81,8 @@ html = re.sub(r'(<div[^>]*class="lab">最新一日\()[0-9-]+(\)</div><div[^>]*cl
 sr_valid = [x for x in sealRate if x is not None]
 avg_sr = statistics.mean(sr_valid)
 sr_lo, sr_hi = min(sr_valid), max(sr_valid)
-hi_day = premiumD[sealRate.index(sr_hi)]
-lo_day = premiumD[sealRate.index(sr_lo)]
+hi_day = limitupD[sealRate.index(sr_hi)]
+lo_day = limitupD[sealRate.index(sr_lo)]
 html = re.sub(r'(<div[^>]*class="lab">40日平均封板率</div><div[^>]*class="val red">)[^<]*(</div>)',
               lambda m: m.group(1) + '%.2f%%' % avg_sr + m.group(2), html, count=1)
 html = re.sub(r'(<div[^>]*class="lab">封板率区间</div><div[^>]*class="val blue">)[^<]*(</div>)',
