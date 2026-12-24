@@ -1,25 +1,28 @@
 # -*- coding: utf-8 -*-
-"""阿里云函数计算 FC 入口（单文件自包含版）：定时更新 + HTTP 网页入口
+"""阿里云函数计算 FC 入口：定时取数 + 直传 Cloudflare Pages
 
-只依赖 Python 标准库；可直接把本文件全部内容粘贴到 FC 控制台「代码」在线编辑器，
-无需上传 ZIP、无需 oss_mini.py / oss2 / requirements.txt。
+网页固定地址：https://limitup-fupan.pages.dev（不经 GitHub、不经阿里云默认域名）。
+OSS 仅用于保存每日状态（state/），另存一份 index.html 备份。
 
-一个函数挂三类触发器：
-  - 定时 15:35 / 16:40（北京时间）：跑 cloud_daily.py 增量更新，回写 OSS state/ 并发布 index.html
-  - HTTP 匿名 GET：直接返回 OSS 上的 index.html（手机打开 fcapp.run 默认域名即可看页面）
-  - HTTP GET /health：健康检查；/diag：诊断；?refresh=<REFRESH_TOKEN>：手动触发一次更新
+触发器：
+  - Timer 9:26 / 15:35（北京时间）：cloud_daily.py 收盘/全量更新
+  - Timer 9:28 / 16:40（北京时间）：cloud_morning.py 竞价兜底 / 收盘兜底
+  - HTTP GET /health、/diag；?refresh=<REFRESH_TOKEN>&mode=daily|morning 手动触发
 
 环境变量：
-  OSS_BUCKET       Bucket 名（如 wuhufupan）
-  OSS_ENDPOINT     同地域内网 Endpoint（如 oss-cn-shenzhen-internal.aliyuncs.com）
-  REFRESH_TOKEN    可选，设置后允许 ?refresh=<token> 触发更新
-  ALIBABA_CLOUD_ACCESS_KEY_ID / SECRET  可选；不填则用函数 RAM 角色的 STS 临时凭证
+  OSS_BUCKET / OSS_ENDPOINT         OSS 状态存储（用 RAM 角色 STS，勿填无效 AK/SK）
+  CLOUDFLARE_ACCOUNT_ID             Cloudflare 账户 ID
+  CLOUDFLARE_API_TOKEN              Cloudflare Pages: Edit 权限令牌
+  CLOUDFLARE_PROJECT_NAME           默认 limitup-fupan
+  REFRESH_TOKEN                     可选，HTTP 手动触发口令
+  ALIBABA_CLOUD_ACCESS_KEY_ID / SECRET  可选；留空则用函数 RAM 角色 STS
 """
 import base64
 import email.utils
 import hashlib
 import hmac
 import json
+import mimetypes
 import os
 import shutil
 import subprocess
@@ -28,6 +31,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import uuid
 import xml.etree.ElementTree as ET
 
 WORK = '/tmp/limitup_work'
@@ -221,43 +225,25 @@ def http_method_path(event):
     return method, path
 
 
-def read_index(bucket):
-    """从 OSS 读取 index.html；本地代码包 site/index.html 兜底"""
-    try:
-        return bucket.get_object('index.html').read().decode('utf-8', 'replace')
-    except Exception as e:
-        log('OSS 读取 index.html 失败: %s' % str(e)[:200])
-    src = os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__)))
-    local = os.path.join(src, 'site', 'index.html')
-    if os.path.isfile(local):
-        return open(local, encoding='utf-8').read()
-    raise RuntimeError('OSS 与代码包中均无 index.html：' + str(e)[:200])
-
-
 def handle_http(event, context):
     method, path = http_method_path(event)
     query = event.get('queryParameters') or {}
     log('HTTP', method, path)
 
     if path in ('/health', '/healthz'):
-        return resp(200, json.dumps({'ok': True, 'service': 'limitup-premium-trend',
-                                     'mode': 'single-file'}),
+        return resp(200, json.dumps({'ok': True, 'service': 'limitup-updater',
+                                     'page': 'https://limitup-fupan.pages.dev',
+                                     'cf_token': bool(os.environ.get('CLOUDFLARE_API_TOKEN'))}),
                     'application/json; charset=utf-8')
     if path == '/diag':
         info = {'ok': True, 'bucket': os.environ.get('OSS_BUCKET'),
                 'endpoint': os.environ.get('OSS_ENDPOINT'),
                 'has_ak': bool(os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID')),
                 'has_sts': bool(getattr(getattr(context, 'credentials', None), 'access_key_id', None)),
-                'code_dir': os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__))),
-                'files': os.listdir(os.environ.get('FC_CODE_DIR',
-                                                   os.path.dirname(os.path.abspath(__file__))))[:30]}
-        try:
-            b = get_bucket(context)
-            info['oss_index_bytes'] = len(b.get_object('index.html').read())
-            info['oss_get_ok'] = True
-        except Exception as e:
-            info['oss_get_ok'] = False
-            info['oss_get_error'] = str(e)[:300]
+                'cf_account': bool(os.environ.get('CLOUDFLARE_ACCOUNT_ID')),
+                'cf_token': bool(os.environ.get('CLOUDFLARE_API_TOKEN')),
+                'cf_project': os.environ.get('CLOUDFLARE_PROJECT_NAME', 'limitup-fupan'),
+                'code_dir': os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__)))}
         try:
             b = get_bucket(context)
             info['oss_list_count'] = len(list(ObjectIterator(b, prefix='state/')))
@@ -272,7 +258,7 @@ def handle_http(event, context):
         except Exception as e:
             info['oss_put_ok'] = False
             info['oss_put_error'] = str(e)[:300]
-        info['oss_ok'] = info['oss_get_ok'] and info['oss_list_ok'] and info['oss_put_ok']
+        info['oss_ok'] = info['oss_list_ok'] and info['oss_put_ok']
         return resp(200, json.dumps(info, ensure_ascii=False), 'application/json; charset=utf-8')
     if path == '/favicon.ico':
         return resp(204, '')
@@ -282,7 +268,8 @@ def handle_http(event, context):
     token = os.environ.get('REFRESH_TOKEN')
     if token and query.get('refresh') == token:
         try:
-            result = run_update(context)
+            mode = 'morning' if query.get('mode') == 'morning' else 'daily'
+            result = run_update(context, mode)
             return resp(200, json.dumps({'ok': True, **result}, ensure_ascii=False),
                         'application/json; charset=utf-8')
         except Exception as e:
@@ -290,24 +277,124 @@ def handle_http(event, context):
             return resp(500, json.dumps({'ok': False, 'error': str(e)[:400]}, ensure_ascii=False),
                         'application/json; charset=utf-8')
 
-    bucket = get_bucket(context)
-    html = read_index(bucket)
-    return resp(200, '' if method == 'HEAD' else html)
+    return resp(200, 'Cloudflare Pages: https://limitup-fupan.pages.dev\n',
+                'text/plain; charset=utf-8')
 
 
-def run_update(context):
+# ---------------------------------------------------------------------------
+# Cloudflare Pages Direct Upload（纯标准库，无需 blake3 / wrangler）
+# ---------------------------------------------------------------------------
+CF_API = 'https://api.cloudflare.com/client/v4'
+
+
+def _cf_api(method, path, token, payload=None, raw=None, content_type=None):
+    data = raw if raw is not None else (
+        json.dumps(payload).encode('utf-8') if payload is not None else None)
+    headers = {'Authorization': 'Bearer ' + token, 'User-Agent': 'limitup-fc-pages/1.0'}
+    if content_type:
+        headers['Content-Type'] = content_type
+    elif raw is None:
+        headers['Content-Type'] = 'application/json'
+    req = urllib.request.Request(CF_API + path, data=data, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            body = r.read()
+            return json.loads(body) if body else {}
+    except urllib.error.HTTPError as e:
+        raise RuntimeError('Cloudflare %s %s -> HTTP %s: %s'
+                           % (method, path, e.code, e.read().decode('utf-8', 'replace')[:600]))
+
+
+def _cf_multipart(fields, files):
+    boundary = '----limitup' + uuid.uuid4().hex
+    out = bytearray()
+    for name, value in fields.items():
+        out += ('--%s\r\nContent-Disposition: form-data; name="%s"\r\n\r\n%s\r\n'
+                % (boundary, name, value)).encode('utf-8')
+    for name, filename, ctype, data in files:
+        out += ('--%s\r\nContent-Disposition: form-data; name="%s"; filename="%s"\r\n'
+                % (boundary, name, filename)).encode('utf-8')
+        out += ('Content-Type: %s\r\n\r\n' % ctype).encode('utf-8')
+        out += data + b'\r\n'
+    out += ('--%s--\r\n' % boundary).encode('ascii')
+    return bytes(out), 'multipart/form-data; boundary=' + boundary
+
+
+def deploy_cloudflare(site_dir):
+    account = os.environ['CLOUDFLARE_ACCOUNT_ID'].strip()
+    token = os.environ['CLOUDFLARE_API_TOKEN'].strip()
+    project = os.environ.get('CLOUDFLARE_PROJECT_NAME', 'limitup-fupan').strip()
+    assets = {}
+    for root, dirs, files in os.walk(site_dir):
+        dirs[:] = sorted(d for d in dirs if not d.startswith('.'))
+        for fn in sorted(files):
+            p = os.path.join(root, fn)
+            rel = os.path.relpath(p, site_dir).replace('\\', '/')
+            raw = open(p, 'rb').read()
+            ext = os.path.splitext(fn)[1].lstrip('.').lower()
+            try:
+                import blake3
+                h = blake3.blake3(base64.b64encode(raw) + ext.encode('utf-8')).hexdigest()
+            except ImportError:
+                h = hashlib.sha256(base64.b64encode(raw) + ext.encode('utf-8')).hexdigest()
+            assets[rel] = {
+                'key': h[:32], 'raw': raw,
+                'contentType': mimetypes.guess_type(fn)[0] or 'application/octet-stream',
+            }
+    if 'index.html' not in assets:
+        raise RuntimeError('site/index.html 不存在，拒绝部署')
+    manifest = {'/' + rel: a['key'] for rel, a in assets.items()}
+    keys = sorted(set(manifest.values()))
+    jwt = _cf_api('GET', '/accounts/%s/pages/projects/%s/upload-token' % (account, project),
+                  token)['result']['jwt']
+    missing = []
+    for i in range(0, len(keys), 50):
+        missing.extend(_cf_api('POST', '/pages/assets/check-missing', jwt,
+                               {'hashes': keys[i:i + 50]}).get('result') or [])
+    by_key = {}
+    for a in assets.values():
+        by_key.setdefault(a['key'], a)
+    batch, batch_bytes = [], 0
+    for key in sorted(set(missing)):
+        a = by_key[key]
+        item = {'base64': True, 'key': key,
+                'metadata': {'contentType': a['contentType']},
+                'value': base64.b64encode(a['raw']).decode('ascii')}
+        if batch and batch_bytes + len(a['raw']) > 3 * 1024 * 1024:
+            j = _cf_api('POST', '/pages/assets/upload', jwt, batch)
+            if (j.get('result') or {}).get('unsuccessful_keys'):
+                raise RuntimeError('CF 资产上传失败: %s' % j['result']['unsuccessful_keys'])
+            batch, batch_bytes = [], 0
+        batch.append(item)
+        batch_bytes += len(a['raw'])
+    if batch:
+        j = _cf_api('POST', '/pages/assets/upload', jwt, batch)
+        if (j.get('result') or {}).get('unsuccessful_keys'):
+            raise RuntimeError('CF 资产上传失败: %s' % j['result']['unsuccessful_keys'])
+    body, ctype = _cf_multipart(
+        {'manifest': json.dumps(manifest, separators=(',', ':'))},
+        [('_headers', '_headers', 'text/plain', b'/*\n  Cache-Control: no-cache\n')])
+    result = _cf_api('POST', '/accounts/%s/pages/projects/%s/deployments' % (account, project),
+                     token, raw=body, content_type=ctype)['result']
+    url = result.get('url')
+    log('✓ 已发布 Cloudflare Pages:', url)
+    return url
+
+
+def run_update(context, mode='daily'):
     bucket = get_bucket(context)
     t0 = time.time()
     src = os.environ.get('FC_CODE_DIR', os.path.dirname(os.path.abspath(__file__)))
-    if not os.path.isfile(os.path.join(WORK, 'cloud_daily.py')):
-        if not os.path.isfile(os.path.join(src, 'cloud_daily.py')):
-            raise RuntimeError('代码包缺少 cloud_daily.py；当前为单文件网页入口模式，'
-                               '如需自动更新请上传完整 fc_bundle.zip')
-        shutil.copytree(src, WORK, dirs_exist_ok=True,
-                        ignore=shutil.ignore_patterns('.git', '.github', 'aliyun_handler.py'))
-        log('已从代码包初始化工作目录', WORK)
+    if not os.path.isfile(os.path.join(src, 'cloud_daily.py')):
+        raise RuntimeError('代码包缺少 cloud_daily.py，请上传完整 fc_bundle.zip')
+    os.makedirs(WORK, exist_ok=True)
+    # 每次用代码包覆盖 .py 脚本（保证代码更新生效），不覆盖 .json/.csv 状态
+    for fn in os.listdir(src):
+        if fn.endswith('.py') and fn != 'aliyun_handler.py':
+            shutil.copy2(os.path.join(src, fn), os.path.join(WORK, fn))
+    log('工作目录就绪', WORK, 'mode=', mode)
 
-    # 1. 从 OSS state/ 拉取上次运行状态（覆盖代码包种子）；权限不足时仍可用代码包种子继续
+    # 1. 从 OSS state/ 拉取上次运行状态（覆盖代码包种子）
     restored = 0
     try:
         for obj in ObjectIterator(bucket, prefix='state/'):
@@ -322,15 +409,16 @@ def run_update(context):
     except Exception as e:
         log('⚠ 从 OSS 恢复 state/ 失败，改用代码包种子继续:', str(e)[:300])
 
-    # 2. 执行云端每日更新（内部含校验，失败即抛异常，不上传半截数据）
-    r = subprocess.run([sys.executable, 'cloud_daily.py'], cwd=WORK,
+    # 2. 执行更新（内部含校验，失败即抛异常，不上传半截数据）
+    script = 'cloud_morning.py' if mode == 'morning' else 'cloud_daily.py'
+    r = subprocess.run([sys.executable, script], cwd=WORK,
                        capture_output=True, text=True, timeout=540)
     for line in (r.stdout or '').strip().splitlines()[-12:]:
         log(line)
     if r.returncode != 0:
-        raise RuntimeError('cloud_daily.py 失败，未更新 OSS: ' + (r.stderr or r.stdout)[-800:])
+        raise RuntimeError('%s 失败，未发布: %s' % (script, (r.stderr or r.stdout)[-800:]))
 
-    # 3. 把本次变更的文件回写 OSS state/（按 mtime 筛选）
+    # 3. 回写变更文件到 OSS state/
     synced = 0
     for root, dirs, files in os.walk(WORK):
         dirs[:] = [d for d in dirs if d not in ('.git', '.github', '__pycache__', 'site')]
@@ -343,17 +431,20 @@ def run_update(context):
             synced += 1
     log('回写 OSS state/ 文件', synced, '个')
 
-    # 4. 发布页面（HTTP 入口直接从 OSS 读取，不依赖 OSS 公网默认域名）
+    # 4. 直传 Cloudflare Pages（最终唯一网页入口）
     content = open(os.path.join(WORK, 'site', 'index.html'), 'rb').read()
-    bucket.put_object('index.html', content,
-                      headers={'Content-Type': 'text/html; charset=utf-8',
-                               'Cache-Control': 'no-cache, no-store, must-revalidate'})
-    log('✓ 已发布 index.html 到 OSS, 耗时 %.1fs' % (time.time() - t0))
-    return {'status': 'ok', 'synced': synced, 'seconds': round(time.time() - t0, 1)}
+    try:
+        bucket.put_object('index.html', content,
+                          headers={'Content-Type': 'text/html; charset=utf-8',
+                                   'Cache-Control': 'no-cache, no-store, must-revalidate'})
+    except Exception as e:
+        log('⚠ OSS 备份 index.html 失败（不影响 CF 发布）:', str(e)[:200])
+    page_url = deploy_cloudflare(os.path.join(WORK, 'site'))
+    return {'status': 'ok', 'mode': mode, 'synced': synced,
+            'page_url': page_url, 'seconds': round(time.time() - t0, 1)}
 
 
 def handler(event, context):
-    # 兼容 FC 可能以字符串形式传入 JSON 事件的情况
     if isinstance(event, (str, bytes)):
         try:
             event = json.loads(event.decode('utf-8') if isinstance(event, bytes) else event)
@@ -368,4 +459,9 @@ def handler(event, context):
                 {'ok': False, 'error': str(e)[:600],
                  'event_keys': list(event.keys()) if isinstance(event, dict) else str(type(event))},
                 ensure_ascii=False), 'application/json; charset=utf-8')
-    return run_update(context)
+    mode = 'daily'
+    if isinstance(event, dict):
+        trig = str(event.get('triggerName') or event.get('trigger_time') or '')
+        if 'morning' in trig or '928' in trig or '9_28' in trig:
+            mode = 'morning'
+    return run_update(context, mode)
