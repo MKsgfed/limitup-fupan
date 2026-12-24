@@ -191,16 +191,17 @@ def log(*a):
 def get_bucket(context):
     bucket_name = os.environ['OSS_BUCKET']
     endpoint = os.environ['OSS_ENDPOINT']
-    ak = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID')
-    sk = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_SECRET')
-    if ak and sk:
-        auth = Auth(ak, sk)
+    # 优先用函数 RAM 角色的 STS 临时凭证；环境变量 AK/SK 仅作兜底
+    cred = getattr(context, 'credentials', None)
+    if cred and getattr(cred, 'access_key_id', None):
+        auth = StsAuth(cred.access_key_id, cred.access_key_secret,
+                       getattr(cred, 'security_token', None))
     else:
-        cred = getattr(getattr(context, 'credentials', None), 'access_key_id', None)
-        if not cred:
+        ak = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_ID')
+        sk = os.environ.get('ALIBABA_CLOUD_ACCESS_KEY_SECRET')
+        if not (ak and sk):
             raise RuntimeError('缺少 OSS 凭证：请为函数绑定 RAM 角色（含 OSS 权限）')
-        auth = StsAuth(cred, context.credentials.access_key_secret,
-                       context.credentials.security_token)
+        auth = Auth(ak, sk)
     return Bucket(auth, endpoint, bucket_name)
 
 
@@ -388,10 +389,16 @@ def run_update(context, mode='daily'):
     if not os.path.isfile(os.path.join(src, 'cloud_daily.py')):
         raise RuntimeError('代码包缺少 cloud_daily.py，请上传完整 fc_bundle.zip')
     os.makedirs(WORK, exist_ok=True)
-    # 每次用代码包覆盖 .py 脚本（保证代码更新生效），不覆盖 .json/.csv 状态
+    # 每次用代码包覆盖 .py 脚本；缺失的 .json/.csv 种子文件从代码包补齐（不覆盖已有状态）
     for fn in os.listdir(src):
+        sp = os.path.join(src, fn)
+        dp = os.path.join(WORK, fn)
+        if not os.path.isfile(sp):
+            continue
         if fn.endswith('.py') and fn != 'aliyun_handler.py':
-            shutil.copy2(os.path.join(src, fn), os.path.join(WORK, fn))
+            shutil.copy2(sp, dp)
+        elif fn.endswith(('.json', '.csv')) and not os.path.exists(dp):
+            shutil.copy2(sp, dp)
     log('工作目录就绪', WORK, 'mode=', mode)
 
     # 1. 从 OSS state/ 拉取上次运行状态（覆盖代码包种子）
