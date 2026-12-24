@@ -5,7 +5,10 @@ import os, zipfile
 SRC = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(SRC, 'fc_bundle.zip')
 EXCLUDE_DIRS = {'.git', '.github', '__pycache__', '_cloud_test', '_bak_kpl_switch', '_whl', '_vendor'}
-EXCLUDE_FILES = {'pack_fc_zip.py', 'fc_bundle.zip', 'aliyun_handler_oss2_bak.py', '_test_fc3.py'}
+EXCLUDE_FILES = {'pack_fc_zip.py', 'fc_bundle.zip', 'aliyun_handler_oss2_bak.py',
+                 'aliyun_handler_multifile_bak.py', 'deploy_github_pages.py',
+                 'deploy_cloudflare.py', '_test_fc3.py', 'template.yml',
+                 'github_pages_bundle.zip'}
 
 n = 0
 with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
