@@ -175,6 +175,72 @@ def write_auction_file(D, prev_d, two_codes):
     return items
 
 
+def tencent_auction_batch(codes, date_str):
+    """腾讯分时首笔「0930」= 9:25 集合竞价定格价/量（全天可查，不依赖执行时刻）。
+    返回 {code6: (vol股, price, date8)}；仅接受 date_str 当日数据。
+    """
+    want = date_str.replace('-', '')
+    out = {}
+    for code in sorted(set(codes)):
+        sym = ('sh' if code.startswith(('6', '9')) else 'sz') + code
+        u = 'https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=' + sym
+        try:
+            j = http_json(u, headers={'User-Agent': 'Mozilla/5.0'}, timeout=15, retry=2)
+            d = ((j or {}).get('data') or {}).get(sym) or {}
+            dd = d.get('data') or {}
+            rows = dd.get('data') or []
+            if not rows or dd.get('date', '') != want:
+                continue
+            f = rows[0].split()
+            if len(f) < 3 or f[0] != '0930':
+                continue
+            price, vol_hand = float(f[1]), float(f[2])
+            if price <= 0 or vol_hand <= 0:
+                continue
+            out[code] = (vol_hand * 100, price, dd['date'])
+        except Exception:
+            continue
+        time.sleep(0.02)
+    return out
+
+
+def write_auction_file_tencent(D, prev_d, two_codes):
+    """用腾讯分时首笔生成 auction2_MM-DD_b1.json（精确 9:25 竞价量，全天可用）"""
+    d = D[5:]
+    prev_map = {}
+    for f in glob.glob(os.path.join(BASE, 'pool_%s*.json' % prev_d[5:])):
+        try:
+            for x in json.load(open(f, encoding='utf-8'))['data']['item']:
+                if x.get('price_change_ratio_pct') is not None:
+                    prev_map[x['thscode']] = (x['name'],
+                                              x['last_price'] / (1 + x['price_change_ratio_pct'] / 100))
+        except Exception:
+            pass
+    q = tencent_auction_batch([c.split('.')[0] for c in two_codes], D)
+    items = []
+    for code_full in sorted(two_codes):
+        code = code_full.split('.')[0]
+        r = q.get(code)
+        if not r:
+            continue
+        bv, price, _ = r
+        name, prev_close = prev_map.get(code_full, ('', None))
+        if not prev_close:
+            continue
+        ratio = price / prev_close - 1
+        items.append({'thscode': code_full, 'ticker': code, 'name': name, 'warn_type': '', 'warn_name': '竞价异动',
+                      'bid_price': r2(price), 'bid_change_ratio': round(ratio, 6),
+                      'bid_volume': int(round(bv)), 'bid_amount': r2(bv * price)})
+    if len(items) < len(two_codes) * 0.8:
+        raise RuntimeError('腾讯 9:25 竞价取数不足 (%d/%d)，停止更新以免产生半截数据' % (len(items), len(two_codes)))
+    for f in glob.glob(os.path.join(BASE, 'auction2_%s_b*.json' % d)):
+        os.remove(f)
+    json.dump({'data': {'item': items}}, open(os.path.join(BASE, 'auction2_%s_b1.json' % d), 'w', encoding='utf-8'),
+              ensure_ascii=False)
+    log('腾讯竞价 %s: %d / %d 只' % (D, len(items), len(two_codes)))
+    return items
+
+
 def sina_auction_batch(codes, date_str):
     """9:25~9:30 新浪实时行情：今开=9:25竞价价、累计成交量(股)=9:25竞价量。
     返回 {code6: (vol股, open价, 昨收)}；仅接受 date_str 当日数据。
