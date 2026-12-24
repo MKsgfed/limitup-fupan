@@ -266,13 +266,34 @@ def replace_html(s, adjs_dates, adjs_vals, adjs_signals, score, checks, today, p
         raise RuntimeError('找不到出手条件徽章')
     s = re.sub(r'(<span[^>]*class="shoot-sub"[^>]*>)[^<]*要素对照(</span>)',
                lambda m: m.group(1) + '十项要素对照' + m.group(2), s, count=1)
-    # 3) 条件行(兼容旧7行->新9行及 data-page-node-id 属性, 固定10空格缩进幂等)
-    pat = re.compile(r'(?:[ \t]*<div[^>]*class="shoot-row"[^>]*>.*?</div>[ \t]*\r?\n)+')
-    m = pat.search(s)
-    if not m:
-        raise RuntimeError('找不到出手条件行')
-    rows_html = '\n'.join('          ' + shoot_row(*c) for c in checks) + '\n'
-    s = s[:m.start()] + rows_html + s[m.end():]
+    # 3) 条件行(兼容旧7行->新9行及 data-page-node-id 属性, 固定10空格缩进幂等;
+    #    兼容 2026-12-24 两列 shoot-cols 布局)
+    sc = re.search(r'<div[^>]*class="shoot-cols"[^>]*>', s)
+    if sc:
+        depth, j = 0, None
+        for t in re.finditer(r'<div\b|</div>', s[sc.start():]):
+            depth += 1 if t.group(0) == '<div' else -1
+            if depth == 0:
+                j = sc.start() + t.end()
+                break
+        if j is None:
+            raise RuntimeError('shoot-cols 结构不完整')
+        left = '\n'.join('          ' + shoot_row(*c) for c in checks[:5]) + '\n'
+        right = '\n'.join('          ' + shoot_row(*c) for c in checks[5:]) + '\n'
+        block = ('          <div class="shoot-cols">\n'
+                 '            <div class="shoot-col">\n' + left +
+                 '            </div>\n'
+                 '            <div class="shoot-col">\n' + right +
+                 '            </div>\n'
+                 '          </div>')
+        s = s[:sc.start()] + block + s[j:]
+    else:
+        pat = re.compile(r'(?:[ \t]*<div[^>]*class="shoot-row"[^>]*>.*?</div>[ \t]*\r?\n)+')
+        m = pat.search(s)
+        if not m:
+            raise RuntimeError('找不到出手条件行')
+        rows_html = '\n'.join('          ' + shoot_row(*c) for c in checks) + '\n'
+        s = s[:m.start()] + rows_html + s[m.end():]
 
     # 2b) 1号卡顶部标题：打勾数 >= 5 时显示「出击」, 否则「9要素」
     title_html = '<span class="shoot-signal">出击</span>' if score >= 5 else '9要素'
@@ -286,11 +307,11 @@ def replace_html(s, adjs_dates, adjs_vals, adjs_signals, score, checks, today, p
         r'(<div[^>]*class="board-row"[^>]*><span[^>]*>昨日\()\d{2}-\d{2}(\)</span><b[^>]*>)\d+( 只</b></div>\s*'
         r'<div[^>]*class="board-row"[^>]*><span[^>]*>今日\()\d{2}-\d{2}(\)</span><b[^>]*class="red"[^>]*>)\d+( 只</b></div>)', re.S)
     bm = bpat.search(s)
-    if not bm:
-        raise RuntimeError('找不到两连板小卡')
-    repl = (bm.group(1) + prev + bm.group(2) + str(tp_prev) + bm.group(3) +
-            today + bm.group(4) + str(tp_today) + bm.group(5))
-    s = s[:bm.start()] + repl + s[bm.end():]
+    if bm:
+        # 两连板小卡存在则同步(2026-12-24 布局改版后该 KPI 卡已按批注移除, 缺省跳过)
+        repl = (bm.group(1) + prev + bm.group(2) + str(tp_prev) + bm.group(3) +
+                today + bm.group(4) + str(tp_today) + bm.group(5))
+        s = s[:bm.start()] + repl + s[bm.end():]
     return s
 
 
