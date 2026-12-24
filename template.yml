@@ -4,9 +4,9 @@ Resources:
   limitup-service:
     Type: 'Aliyun::Serverless::Service'
     Properties:
-      Description: '短线情绪复盘每日纯公网更新 + HTTP 网页入口'
-      # 可选：改用 RAM 服务角色 STS 凭证（则无需填 AK/SK）
-      # Role: 'acs:ram::YOUR_ACCOUNT_ID:role/limitup-fc-oss-role'
+      Description: '短线情绪复盘：定时取数并直传 Cloudflare Pages'
+      # 绑定含 OSS 读写权限的 RAM 角色；不要填无效 AK/SK
+      Role: 'acs:ram::YOUR_ACCOUNT_ID:role/limitup-fc-oss-role'
     limitup-updater:
       Type: 'Aliyun::Serverless::Function'
       Properties:
@@ -18,8 +18,9 @@ Resources:
         EnvironmentVariables:
           OSS_BUCKET: 'wuhufupan'
           OSS_ENDPOINT: 'oss-cn-shenzhen-internal.aliyuncs.com'
-          ALIBABA_CLOUD_ACCESS_KEY_ID: 'YOUR_ACCESS_KEY_ID'
-          ALIBABA_CLOUD_ACCESS_KEY_SECRET: 'YOUR_ACCESS_KEY_SECRET'
+          CLOUDFLARE_ACCOUNT_ID: '17c2e2d6eb8d2fcafe91b148c148f00b'
+          CLOUDFLARE_API_TOKEN: 'YOUR_CLOUDFLARE_API_TOKEN'
+          CLOUDFLARE_PROJECT_NAME: 'limitup-fupan'
           REFRESH_TOKEN: 'limitup2026'
         Events:
           web-http:
@@ -27,6 +28,16 @@ Resources:
             Properties:
               AuthType: ANONYMOUS
               Methods: ['GET', 'HEAD']
+          timer-morning-926:
+            Type: Timer
+            Properties:
+              CronExpression: 'CRON_TZ=Asia/Shanghai 0 26 9 * * 1-5'
+              Enable: true
+          timer-morning-928:
+            Type: Timer
+            Properties:
+              CronExpression: 'CRON_TZ=Asia/Shanghai 0 28 9 * * 1-5'
+              Enable: true
           timer-1535:
             Type: Timer
             Properties:
