@@ -374,7 +374,8 @@ def deploy_cloudflare(site_dir):
             raise RuntimeError('CF 资产上传失败: %s' % j['result']['unsuccessful_keys'])
     body, ctype = _cf_multipart(
         {'manifest': json.dumps(manifest, separators=(',', ':'))},
-        [('_headers', '_headers', 'text/plain', b'/*\n  Cache-Control: no-cache\n')])
+        [('_headers', '_headers', 'text/plain',
+          b'/*\n  Cache-Control: no-cache, no-store, must-revalidate, max-age=0\n')])
     result = _cf_api('POST', '/accounts/%s/pages/projects/%s/deployments' % (account, project),
                      token, raw=body, content_type=ctype)['result']
     url = result.get('url')
