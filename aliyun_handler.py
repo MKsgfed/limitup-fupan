@@ -389,7 +389,13 @@ def run_update(context, mode='daily'):
     if not os.path.isfile(os.path.join(src, 'cloud_daily.py')):
         raise RuntimeError('代码包缺少 cloud_daily.py，请上传完整 fc_bundle.zip')
     os.makedirs(WORK, exist_ok=True)
-    # 每次用代码包覆盖 .py 脚本；缺失的 .json/.csv 种子文件从代码包补齐（不覆盖已有状态）
+    # 首次启动：从代码包整包初始化（含所有 .json/.csv/.html/site 种子），随后由 OSS state/ 覆盖
+    if not os.path.isfile(os.path.join(WORK, 'limitup_premium_trend.html')):
+        shutil.copytree(src, WORK, dirs_exist_ok=True,
+                        ignore=shutil.ignore_patterns('.git', '.github', '__pycache__',
+                                                      '*.zip', 'aliyun_handler.py'))
+        log('已从代码包初始化工作目录', WORK)
+    # 每次用代码包覆盖 .py 脚本；缺失的 .json/.csv/.html 种子从代码包补齐（不覆盖已有状态）
     for fn in os.listdir(src):
         sp = os.path.join(src, fn)
         dp = os.path.join(WORK, fn)
@@ -397,7 +403,7 @@ def run_update(context, mode='daily'):
             continue
         if fn.endswith('.py') and fn != 'aliyun_handler.py':
             shutil.copy2(sp, dp)
-        elif fn.endswith(('.json', '.csv')) and not os.path.exists(dp):
+        elif fn.endswith(('.json', '.csv', '.html')) and not os.path.exists(dp):
             shutil.copy2(sp, dp)
     log('工作目录就绪', WORK, 'mode=', mode)
 
