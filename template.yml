@@ -31,20 +31,20 @@ Resources:
           timer-morning-926:
             Type: Timer
             Properties:
-              CronExpression: 'CRON_TZ=Asia/Shanghai 0 26 9 * * 1-5'
+              CronExpression: 'CRON_TZ=Asia/Shanghai 20 25 9 * * 1-5'
               Enable: true
           timer-morning-928:
             Type: Timer
             Properties:
-              CronExpression: 'CRON_TZ=Asia/Shanghai 0 28 9 * * 1-5'
+              CronExpression: 'CRON_TZ=Asia/Shanghai 0 26 9 * * 1-5'
               Enable: true
           timer-1535:
             Type: Timer
             Properties:
-              CronExpression: 'CRON_TZ=Asia/Shanghai 0 35 15 * * 1-5'
+              CronExpression: 'CRON_TZ=Asia/Shanghai 20 34 15 * * 1-5'
               Enable: true
           timer-1640:
             Type: Timer
             Properties:
-              CronExpression: 'CRON_TZ=Asia/Shanghai 0 40 16 * * 1-5'
+              CronExpression: 'CRON_TZ=Asia/Shanghai 20 39 16 * * 1-5'
               Enable: true
