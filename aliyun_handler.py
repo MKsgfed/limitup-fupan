@@ -459,9 +459,7 @@ def handler(event, context):
                 {'ok': False, 'error': str(e)[:600],
                  'event_keys': list(event.keys()) if isinstance(event, dict) else str(type(event))},
                 ensure_ascii=False), 'application/json; charset=utf-8')
-    mode = 'daily'
-    if isinstance(event, dict):
-        trig = str(event.get('triggerName') or event.get('trigger_time') or '')
-        if 'morning' in trig or '928' in trig or '9_28' in trig:
-            mode = 'morning'
+    # 按北京时间判定模式：12 点前只跑竞价晨更，12 点后跑收盘全量
+    bj_hour = (time.gmtime(time.time() + 8 * 3600)).tm_hour
+    mode = 'morning' if bj_hour < 12 else 'daily'
     return run_update(context, mode)
