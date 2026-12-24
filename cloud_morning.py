@@ -57,14 +57,24 @@ def premium_metrics(D, T):
     if not pool:
         log('✗ %s 主板涨停池为空' % T)
         return None
-    qmap = cf.tencent_auction_batch([x['ticker'] for x in pool], D)
+    # 首选开盘啦 9:25 首笔价（免登录 POST w35，与本地同口径）；不足时腾讯兜底
     pcts = []
     for x in pool:
-        r = qmap.get(x['ticker'])
-        op = r[1] if r else None
+        res = cf.kpl_auction(x['ticker'])
+        op = res[1] if res else None
         prev = x.get('last_price')
         if op and prev and op > 0 and prev > 0:
             pcts.append((op / prev - 1) * 100)
+    if len(pcts) < max(5, len(pool) * 0.8):
+        log('  开盘啦溢价样本不足 (%d/%d)，改用腾讯分时首笔兜底' % (len(pcts), len(pool)))
+        qmap = cf.tencent_auction_batch([x['ticker'] for x in pool], D)
+        pcts = []
+        for x in pool:
+            r = qmap.get(x['ticker'])
+            op = r[1] if r else None
+            prev = x.get('last_price')
+            if op and prev and op > 0 and prev > 0:
+                pcts.append((op / prev - 1) * 100)
     if len(pcts) < max(5, len(pool) * 0.8):
         log('✗ %s 开盘溢价有效样本不足 (%d/%d)，拒绝写入' % (D, len(pcts), len(pool)))
         return None
@@ -97,18 +107,17 @@ def main():
     log('=== 盘前 9:25 更新开始：%s（前一交易日 %s）===' % (D, T))
 
     # 1) 9:25 竞价异动文件（与本地同花顺 auction2 字段兼容）
-    # 首选腾讯分时首笔「0930」= 9:25 集合竞价定格价/量，全天可查、不受 Actions 调度延迟影响；
-    # 备用新浪实时行情（仅 9:25~9:30 窗口）与开盘啦分时首笔。
+    # 首选开盘啦 POST w35 分时首笔「09:30」= 9:25 集合竞价（免登录、与本地同口径）；
+    # 备用腾讯分时首笔（全天可查）与新浪实时行情（仅 9:25~9:30 窗口）。
     now_m = now.hour * 60 + now.minute
     codes = twoplus_codes(D, T)
-    fallbacks = []
+    fallbacks = [lambda: cf.write_auction_file_tencent(D, T, codes)]
     if 9 * 60 + 25 <= now_m < 9 * 60 + 30:
         fallbacks.append(lambda: cf.write_auction_file_sina(D, T, codes))
-    fallbacks.append(lambda: cf.write_auction_file(D, T, codes))
     try:
-        cf.write_auction_file_tencent(D, T, codes)
+        cf.write_auction_file(D, T, codes)
     except Exception as e:
-        log('  ⚠ 腾讯竞价失败(%s)，尝试备用源' % str(e)[:100])
+        log('  ⚠ 开盘啦竞价失败(%s)，尝试备用源' % str(e)[:100])
         for fb in fallbacks:
             try:
                 fb()
