@@ -44,7 +44,7 @@ def twoplus_codes(D, T):
     return sorted(codes)
 
 
-def premium_metrics(D, T, use_sina=False):
+def premium_metrics(D, T):
     """昨日涨停主板股在 D 日的开盘溢价（9:25 竞价价 / 昨收 - 1）"""
     pool, seen = [], set()
     for f in glob.glob(os.path.join(BASE, 'pool_%s*.json' % T[5:])):
@@ -57,15 +57,11 @@ def premium_metrics(D, T, use_sina=False):
     if not pool:
         log('✗ %s 主板涨停池为空' % T)
         return None
-    qmap = cf.sina_auction_batch([x['ticker'] for x in pool], D) if use_sina else {}
+    qmap = cf.tencent_auction_batch([x['ticker'] for x in pool], D)
     pcts = []
     for x in pool:
-        if use_sina:
-            r = qmap.get(x['ticker'])
-            op = r[1] if r else None
-        else:
-            res = cf.kpl_auction(x['ticker'])
-            op = res[1] if res else None
+        r = qmap.get(x['ticker'])
+        op = r[1] if r else None
         prev = x.get('last_price')
         if op and prev and op > 0 and prev > 0:
             pcts.append((op / prev - 1) * 100)
@@ -101,17 +97,26 @@ def main():
     log('=== 盘前 9:25 更新开始：%s（前一交易日 %s）===' % (D, T))
 
     # 1) 9:25 竞价异动文件（与本地同花顺 auction2 字段兼容）
-    # 9:25~9:30 用新浪实时行情（今开+累计成交量即竞价定格值，秒级稳定）；
-    # 若 Actions 调度延迟超出该窗口，尝试开盘啦分时首笔兜底（仍精确对应 9:25）
+    # 首选腾讯分时首笔「0930」= 9:25 集合竞价定格价/量，全天可查、不受 Actions 调度延迟影响；
+    # 备用新浪实时行情（仅 9:25~9:30 窗口）与开盘啦分时首笔。
     now_m = now.hour * 60 + now.minute
-    use_sina = 9 * 60 + 25 <= now_m < 9 * 60 + 30
     codes = twoplus_codes(D, T)
-    if use_sina:
-        log('新浪 9:25 竞价窗口取数 (%s)' % now.strftime('%H:%M'))
-        cf.write_auction_file_sina(D, T, codes)
-    else:
-        log('当前 %s 不在 9:25~9:30 窗口，改用开盘啦分时首笔兜底' % now.strftime('%H:%M'))
-        cf.write_auction_file(D, T, codes)
+    fallbacks = []
+    if 9 * 60 + 25 <= now_m < 9 * 60 + 30:
+        fallbacks.append(lambda: cf.write_auction_file_sina(D, T, codes))
+    fallbacks.append(lambda: cf.write_auction_file(D, T, codes))
+    try:
+        cf.write_auction_file_tencent(D, T, codes)
+    except Exception as e:
+        log('  ⚠ 腾讯竞价失败(%s)，尝试备用源' % str(e)[:100])
+        for fb in fallbacks:
+            try:
+                fb()
+                break
+            except Exception as e2:
+                log('  ⚠ 备用源失败(%s)' % str(e2)[:100])
+        else:
+            raise RuntimeError('%s 全部竞价数据源均取数不足，停止更新以免产生半截数据' % D)
 
     # 2) 竞价三指标（复用本地同口径计算函数）
     from _shadow_kpl_fetch import ensure_cache
@@ -127,7 +132,7 @@ def main():
         (D[5:], au['spread'], au['median'], au['std'], au['detail']))
 
     # 3) 昨日涨停开盘溢价
-    pm = premium_metrics(D, T, use_sina)
+    pm = premium_metrics(D, T)
     if not pm:
         raise RuntimeError('%s 开盘溢价样本不足，停止更新以免产生半截数据' % D)
 
