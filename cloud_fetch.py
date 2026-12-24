@@ -4,7 +4,7 @@
 无本地种子依赖，无连接器依赖，仅需 Python 3 标准库。
 被 cloud_daily.py 调用；也可单独运行 --date YYYY-MM-DD 验证单日取数。
 """
-import urllib.request, urllib.parse, json, os, glob, time, sys
+import urllib.request, urllib.parse, json, os, glob, re, time, sys
 from datetime import datetime, timezone, timedelta
 from decimal import Decimal, ROUND_HALF_UP
 
@@ -172,6 +172,76 @@ def write_auction_file(D, prev_d, two_codes):
     json.dump({'data': {'item': items}}, open(os.path.join(BASE, 'auction2_%s_b1.json' % d), 'w', encoding='utf-8'),
               ensure_ascii=False)
     log('竞价 %s: %d / %d 只' % (D, len(items), len(two_codes)))
+    return items
+
+
+def sina_auction_batch(codes, date_str):
+    """9:25~9:30 新浪实时行情：今开=9:25竞价价、累计成交量(股)=9:25竞价量。
+    返回 {code6: (vol股, open价, 昨收)}；仅接受 date_str 当日数据。
+    """
+    syms = [('sh' if c.startswith(('6', '9')) else 'sz') + c for c in sorted(set(codes))]
+    out = {}
+    want = date_str.replace('-', '')
+    for i in range(0, len(syms), 60):
+        u = 'https://hq.sinajs.cn/list=' + ','.join(syms[i:i + 60])
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0',
+                                                     'Referer': 'https://finance.sina.com.cn/'})
+            txt = urllib.request.urlopen(req, timeout=15).read().decode('gbk', 'replace')
+        except Exception as e:
+            log('新浪行情请求失败: %s' % str(e)[:120])
+            continue
+        for line in txt.splitlines():
+            m = re.match(r'var hq_str_(s[hz]\d{6})="([^"]*)"', line.strip())
+            if not m:
+                continue
+            f = m.group(2).split(',')
+            if len(f) < 31:
+                continue
+            try:
+                op, prev, vol = float(f[1]), float(f[2]), float(f[8])
+            except Exception:
+                continue
+            if op <= 0 or vol <= 0 or f[30].replace('-', '') != want:
+                continue
+            out[m.group(1)[2:]] = (vol, op, prev)
+    return out
+
+
+def write_auction_file_sina(D, prev_d, two_codes):
+    """9:25~9:30 窗口内用新浪实时行情生成 auction2_MM-DD_b1.json（秒级可用，不依赖开盘啦分时）"""
+    d = D[5:]
+    prev_map = {}
+    for f in glob.glob(os.path.join(BASE, 'pool_%s*.json' % prev_d[5:])):
+        try:
+            for x in json.load(open(f, encoding='utf-8'))['data']['item']:
+                if x.get('price_change_ratio_pct') is not None:
+                    prev_map[x['thscode']] = (x['name'],
+                                              x['last_price'] / (1 + x['price_change_ratio_pct'] / 100))
+        except Exception:
+            pass
+    q = sina_auction_batch([c.split('.')[0] for c in two_codes], D)
+    items = []
+    for code_full in sorted(two_codes):
+        code = code_full.split('.')[0]
+        r = q.get(code)
+        if not r:
+            continue
+        bv, price, _ = r
+        name, prev_close = prev_map.get(code_full, ('', None))
+        if not prev_close:
+            continue
+        ratio = price / prev_close - 1
+        items.append({'thscode': code_full, 'ticker': code, 'name': name, 'warn_type': '', 'warn_name': '竞价异动',
+                      'bid_price': r2(price), 'bid_change_ratio': round(ratio, 6),
+                      'bid_volume': int(round(bv)), 'bid_amount': r2(bv * price)})
+    if len(items) < len(two_codes) * 0.8:
+        raise RuntimeError('新浪 9:25 竞价取数不足 (%d/%d)，停止更新以免产生半截数据' % (len(items), len(two_codes)))
+    for f in glob.glob(os.path.join(BASE, 'auction2_%s_b*.json' % d)):
+        os.remove(f)
+    json.dump({'data': {'item': items}}, open(os.path.join(BASE, 'auction2_%s_b1.json' % d), 'w', encoding='utf-8'),
+              ensure_ascii=False)
+    log('新浪竞价 %s: %d / %d 只' % (D, len(items), len(two_codes)))
     return items
 
 
