@@ -9,24 +9,24 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: cloudflare-pages
   cancel-in-progress: false
 
 jobs:
   morning-update:
     runs-on: ubuntu-latest
     environment:
-      name: github-pages
+      name: cloudflare-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: 安装 Cloudflare 资产哈希依赖
+        run: pip install blake3
       - name: 9:25 盘前取数并重算
         run: python cloud_morning.py
       - name: 持久化当日状态与页面
@@ -38,9 +38,10 @@ jobs:
             git commit -m "morning update $(TZ=Asia/Shanghai date +%F)"
             git push
           fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        name: 发布到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PROJECT_NAME: ${{ secrets.CLOUDFLARE_PROJECT_NAME || 'limitup-fupan' }}
+        run: python deploy_cloudflare.py
