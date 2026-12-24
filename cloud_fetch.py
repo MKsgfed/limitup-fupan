@@ -113,18 +113,30 @@ def write_pool_files(D):
 
 
 # ---------- 2. 开盘啦 9:25 竞价量/涨幅 + 实际流通市值 ----------
+KPL_IOS_UA = 'lhb/5.21.5 (com.kaipanla.www; build:0; iOS 18.6.2) Alamofire/4.9.1'
+
+
 def kpl_auction(code, date_str=None):
-    """GetStockTrend 首笔「09:30」= 9:25 集合竞价；返回 (bid_volume股, bid_price, raw_first)"""
-    q = {'a': 'GetStockTrend', 'c': code, 'DeviceType': '2', 'PhoneOSNew': '2',
-         'VerSion': '5.11.0.2', 'apiv': 'w38', 'st': '100', 'IP': ''}
-    u = 'https://apphq.longhuvip.com/w1/api/index.php?' + urllib.parse.urlencode(q)
-    j = http_json(u, headers={'User-Agent': KPL_UA, 'Referer': 'https://www.kaipanla.com/'}, retry=2)
-    L = (j or {}).get('list') or []
+    """开盘啦 GetStockTrend 首笔「09:30」= 9:25 集合竞价；返回 (bid_volume股, bid_price, raw_first)
+    免登录；必须用 POST 表单 + iOS w35 参数（GET w38 会恒返空 list:[]）。
+    """
+    u = 'https://apphq.longhuvip.com/w1/api/index.php'
+    body = ('c=StockL2Data&a=GetStockTrend&StockID=%s&apiv=w35&PhoneOSNew=1' % code).encode('ascii')
+    h = {'User-Agent': KPL_IOS_UA, 'X-Requested-With': 'X_Requested_With',
+         'Content-Type': 'application/x-www-form-urlencoded'}
+    try:
+        req = urllib.request.Request(u, data=body, headers=h)
+        j = json.loads(urllib.request.urlopen(req, timeout=15).read().decode('utf-8', 'replace'))
+    except Exception:
+        return None
+    L = (j or {}).get('trend') or []
     if not L:
         return None
     first = L[0]
     try:
-        # 分时首笔: [时间, 价格, 均价, 成交量(手), 成交额, ...]（已验证精确到手）
+        # 分时首笔: [时间, 价格, 均价, 成交量(手), ...]（已验证精确到手）
+        if str(first[0]) != '09:30':
+            return None
         vol_hand = float(first[3])
         price = float(first[1])
         if vol_hand <= 0 or price <= 0:
