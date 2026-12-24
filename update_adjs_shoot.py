@@ -35,7 +35,7 @@ HTML = 'limitup_premium_trend.html'
 ADJS_CSV = 'adjs_raw.csv'
 ADJS_JSON = 'adjs_series.json'
 NASDAQ_JSON = 'nasdaq_raw.json'
-KEEP_ADJS = 58          # ADJS 柱状图保留交易日数
+KEEP_ADJS = 50          # ADJS 柱状图保留交易日数
 MB_PREFIX = ('600', '601', '603', '605', '000', '001', '002', '003')
 
 
