@@ -17,7 +17,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(BASE)
 HTML = 'limitup_premium_trend.html'
 WINDOW = 40
-ADJS_KEEP = 58
+ADJS_KEEP = 50
 QUIET = '--quiet' in sys.argv[1:]
 
 results = []   # (ok, 分类, 说明)
