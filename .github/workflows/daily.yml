@@ -1,10 +1,7 @@
 name: 短线情绪复盘每日更新
 
 on:
-  schedule:
-    # UTC 7:35 / 8:40 = 北京时间 15:35 / 16:40（工作日），第二次为兜底
-    - cron: '35 7 * * 1-5'
-    - cron: '40 8 * * 1-5'
+  # 定时已迁移至阿里云函数计算；此处仅保留手动兜底
   workflow_dispatch:
 
 permissions:
