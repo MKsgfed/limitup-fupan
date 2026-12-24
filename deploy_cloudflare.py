@@ -146,7 +146,7 @@ def deploy(account, token, project):
     print("[CF] 资产上传完成")
 
     # 4. 创建生产部署；index.html 不缓存，确保更新后立刻可见
-    headers_data = b"/*\n  Cache-Control: no-cache\n"
+    headers_data = b"/*\n  Cache-Control: no-cache, no-store, must-revalidate, max-age=0\n"
     body, ctype = multipart(
         {"manifest": json.dumps(manifest, separators=(",", ":"))},
         [("_headers", "_headers", "text/plain", headers_data)],
